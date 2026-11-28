@@ -3,60 +3,60 @@
 ## Current Investigation
 
 Case ID:
-BID-2026-6162
+BID-2026-9409
 
 Operation:
 Coordinated Biomedical Systems Intrusion
 
 Classification:
-Biological Research Intelligence Collection
+Supply Chain Security Investigation
 
 Threat Family:
-Clinical Research Data Manipulation
+Access Control Record Manipulation
 
 Current Phase:
 Operational Recovery
 
 Status:
-RESOLVED
+Open
 
 ---
 
 ## Protected Environment
 
 Platform:
-Laboratory Control Network
+Medical Research Laboratory
 
 Device:
-Network Security Appliance
+Genome Analysis Workstation
 
 Vendor:
 Cisco
 
 Security Zone:
-Secure Laboratory
+Protected Research Segment
 
 ---
 
 ## Investigation Metrics
 
 Investigations Recorded:
-154
+155
 
 Evidence Collected:
-43
+38
 
 Indicators Identified:
-14
+15
 
 Affected Assets:
-7
+20
 
 Confidence:
-85%
+89%
 
 Risk Score:
-61
+63
 
 ---
 

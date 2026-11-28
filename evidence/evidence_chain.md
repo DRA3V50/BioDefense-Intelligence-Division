@@ -1,18 +1,18 @@
 # Evidence Chain Analysis
 
-**Generated:** 2026-11-28 03:21 UTC
+**Generated:** 2026-11-28 14:13 UTC
 
-**Case ID:** BID-2026-6162
+**Case ID:** BID-2026-9409
 
-**Classification:** Biological Research Intelligence Collection
+**Classification:** Supply Chain Security Investigation
 
-**Threat Family:** Clinical Research Data Manipulation
+**Threat Family:** Access Control Record Manipulation
 
 **Severity:** MODERATE
 
 **Priority:** ELEVATED
 
-**Case Confidence:** 85%
+**Case Confidence:** 89%
 
 ---
 
@@ -26,82 +26,20 @@ evidence correlations, and the active case assessment.
 
 ## Evidence Chain Summary
 
-- **Evidence records reviewed:** 43
-- **Correlation records reviewed:** 43
-- **Investigative findings:** 11
+- **Evidence records reviewed:** 38
+- **Correlation records reviewed:** 38
+- **Investigative findings:** 12
 
 ---
 
-## Finding 1: Containment Verification
+## Finding 1: Known Threat Actor Indicator
 
-**Confidence:** 89
-
-### Supporting Evidence
-
-- **BID-2026-6162-EV-0001** — Containment Validation Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0025** — Containment Validation Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0029** — Containment Validation Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0042** — Containment Validation Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-
-### Investigative Reasoning
-
-The finding was generated from available evidence correlation records. Additional analyst review is required.
-
-### Analyst Assessment
-
-The listed evidence supports further review of **Containment Verification** within
-investigation **BID-2026-6162**. Evidence integrity, source reliability, and
-chain-of-custody records should be verified before final attribution.
-
----
-
-## Finding 2: Research Workstation Compromise
-
-**Confidence:** 87
+**Confidence:** 93
 
 ### Supporting Evidence
 
-- **BID-2026-6162-EV-0002** — Research Workstation Event Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0003** — Research Workstation Event Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0020** — Research Workstation Event Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0036** — Research Workstation Event Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-
-### Investigative Reasoning
-
-The finding was generated from available evidence correlation records. Additional analyst review is required.
-
-### Analyst Assessment
-
-The listed evidence supports further review of **Research Workstation Compromise** within
-investigation **BID-2026-6162**. Evidence integrity, source reliability, and
-chain-of-custody records should be verified before final attribution.
-
----
-
-## Finding 3: Known Threat Actor Indicator
-
-**Confidence:** 83
-
-### Supporting Evidence
-
-- **BID-2026-6162-EV-0004** — Threat Intelligence Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0006** — Threat Intelligence Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0010** — Threat Intelligence Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0030** — Threat Intelligence Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0041** — Threat Intelligence Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
+- **BID-2026-9409-EV-0001** — Threat Intelligence Record  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
 
 ### Investigative Reasoning
 
@@ -110,166 +48,25 @@ The finding was generated from available evidence correlation records. Additiona
 ### Analyst Assessment
 
 The listed evidence supports further review of **Known Threat Actor Indicator** within
-investigation **BID-2026-6162**. Evidence integrity, source reliability, and
+investigation **BID-2026-9409**. Evidence integrity, source reliability, and
 chain-of-custody records should be verified before final attribution.
 
 ---
 
-## Finding 4: Biosecurity Policy Violation
+## Finding 2: Research Data Integrity Anomaly
 
-**Confidence:** 99
-
-### Supporting Evidence
-
-- **BID-2026-6162-EV-0005** — Biosecurity Audit Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0014** — Biosecurity Audit Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0015** — Biosecurity Audit Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-
-### Investigative Reasoning
-
-The finding was generated from available evidence correlation records. Additional analyst review is required.
-
-### Analyst Assessment
-
-The listed evidence supports further review of **Biosecurity Policy Violation** within
-investigation **BID-2026-6162**. Evidence integrity, source reliability, and
-chain-of-custody records should be verified before final attribution.
-
----
-
-## Finding 5: Laboratory System Modification
-
-**Confidence:** 80
+**Confidence:** 81
 
 ### Supporting Evidence
 
-- **BID-2026-6162-EV-0007** — Laboratory System Configuration  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0012** — Laboratory System Configuration  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0022** — Laboratory System Configuration  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-
-### Investigative Reasoning
-
-The finding was generated from available evidence correlation records. Additional analyst review is required.
-
-### Analyst Assessment
-
-The listed evidence supports further review of **Laboratory System Modification** within
-investigation **BID-2026-6162**. Evidence integrity, source reliability, and
-chain-of-custody records should be verified before final attribution.
-
----
-
-## Finding 6: Credential Misuse
-
-**Confidence:** 91
-
-### Supporting Evidence
-
-- **BID-2026-6162-EV-0008** — Authentication Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0011** — Authentication Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0013** — Authentication Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0021** — Authentication Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0026** — Authentication Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0031** — Authentication Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0040** — Authentication Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-
-### Investigative Reasoning
-
-The finding was generated from available evidence correlation records. Additional analyst review is required.
-
-### Analyst Assessment
-
-The listed evidence supports further review of **Credential Misuse** within
-investigation **BID-2026-6162**. Evidence integrity, source reliability, and
-chain-of-custody records should be verified before final attribution.
-
----
-
-## Finding 7: Suspicious Network Activity
-
-**Confidence:** 94
-
-### Supporting Evidence
-
-- **BID-2026-6162-EV-0009** — Firewall Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0016** — Firewall Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0018** — Firewall Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0024** — Firewall Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0037** — Firewall Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0038** — Firewall Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-
-### Investigative Reasoning
-
-The finding was generated from available evidence correlation records. Additional analyst review is required.
-
-### Analyst Assessment
-
-The listed evidence supports further review of **Suspicious Network Activity** within
-investigation **BID-2026-6162**. Evidence integrity, source reliability, and
-chain-of-custody records should be verified before final attribution.
-
----
-
-## Finding 8: Unauthorized Facility Access
-
-**Confidence:** 86
-
-### Supporting Evidence
-
-- **BID-2026-6162-EV-0017** — Access Control Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0039** — Access Control Log  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-
-### Investigative Reasoning
-
-The finding was generated from available evidence correlation records. Additional analyst review is required.
-
-### Analyst Assessment
-
-The listed evidence supports further review of **Unauthorized Facility Access** within
-investigation **BID-2026-6162**. Evidence integrity, source reliability, and
-chain-of-custody records should be verified before final attribution.
-
----
-
-## Finding 9: Research Data Integrity Anomaly
-
-**Confidence:** 86
-
-### Supporting Evidence
-
-- **BID-2026-6162-EV-0019** — Research Data Integrity Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0023** — Research Data Integrity Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0027** — Research Data Integrity Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0028** — Research Data Integrity Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0032** — Research Data Integrity Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0035** — Research Data Integrity Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
+- **BID-2026-9409-EV-0002** — Research Data Integrity Record  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0008** — Research Data Integrity Record  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0016** — Research Data Integrity Record  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0020** — Research Data Integrity Record  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
 
 ### Investigative Reasoning
 
@@ -278,21 +75,21 @@ The finding was generated from available evidence correlation records. Additiona
 ### Analyst Assessment
 
 The listed evidence supports further review of **Research Data Integrity Anomaly** within
-investigation **BID-2026-6162**. Evidence integrity, source reliability, and
+investigation **BID-2026-9409**. Evidence integrity, source reliability, and
 chain-of-custody records should be verified before final attribution.
 
 ---
 
-## Finding 10: Command-and-Control Communication
+## Finding 3: Command-and-Control Communication
 
-**Confidence:** 81
+**Confidence:** 82
 
 ### Supporting Evidence
 
-- **BID-2026-6162-EV-0033** — Network Connection Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
-- **BID-2026-6162-EV-0043** — Network Connection Record  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
+- **BID-2026-9409-EV-0003** — Network Connection Record  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0023** — Network Connection Record  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
 
 ### Investigative Reasoning
 
@@ -301,19 +98,133 @@ The finding was generated from available evidence correlation records. Additiona
 ### Analyst Assessment
 
 The listed evidence supports further review of **Command-and-Control Communication** within
-investigation **BID-2026-6162**. Evidence integrity, source reliability, and
+investigation **BID-2026-9409**. Evidence integrity, source reliability, and
 chain-of-custody records should be verified before final attribution.
 
 ---
 
-## Finding 11: Analyst Intelligence Assessment
+## Finding 4: Suspicious Network Activity
 
-**Confidence:** 80
+**Confidence:** 86
 
 ### Supporting Evidence
 
-- **BID-2026-6162-EV-0034** — Analyst Observation  
-  Source: **Network Security Appliance** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Reviewed**
+- **BID-2026-9409-EV-0004** — Firewall Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0014** — Firewall Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0027** — Firewall Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0036** — Firewall Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+
+### Investigative Reasoning
+
+The finding was generated from available evidence correlation records. Additional analyst review is required.
+
+### Analyst Assessment
+
+The listed evidence supports further review of **Suspicious Network Activity** within
+investigation **BID-2026-9409**. Evidence integrity, source reliability, and
+chain-of-custody records should be verified before final attribution.
+
+---
+
+## Finding 5: Laboratory System Modification
+
+**Confidence:** 89
+
+### Supporting Evidence
+
+- **BID-2026-9409-EV-0005** — Laboratory System Configuration  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0013** — Laboratory System Configuration  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0034** — Laboratory System Configuration  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+
+### Investigative Reasoning
+
+The finding was generated from available evidence correlation records. Additional analyst review is required.
+
+### Analyst Assessment
+
+The listed evidence supports further review of **Laboratory System Modification** within
+investigation **BID-2026-9409**. Evidence integrity, source reliability, and
+chain-of-custody records should be verified before final attribution.
+
+---
+
+## Finding 6: Unauthorized Facility Access
+
+**Confidence:** 91
+
+### Supporting Evidence
+
+- **BID-2026-9409-EV-0006** — Access Control Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0007** — Access Control Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0012** — Access Control Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0019** — Access Control Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0025** — Access Control Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0035** — Access Control Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+
+### Investigative Reasoning
+
+The finding was generated from available evidence correlation records. Additional analyst review is required.
+
+### Analyst Assessment
+
+The listed evidence supports further review of **Unauthorized Facility Access** within
+investigation **BID-2026-9409**. Evidence integrity, source reliability, and
+chain-of-custody records should be verified before final attribution.
+
+---
+
+## Finding 7: Containment Verification
+
+**Confidence:** 83
+
+### Supporting Evidence
+
+- **BID-2026-9409-EV-0009** — Containment Validation Record  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0015** — Containment Validation Record  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0024** — Containment Validation Record  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0038** — Containment Validation Record  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+
+### Investigative Reasoning
+
+The finding was generated from available evidence correlation records. Additional analyst review is required.
+
+### Analyst Assessment
+
+The listed evidence supports further review of **Containment Verification** within
+investigation **BID-2026-9409**. Evidence integrity, source reliability, and
+chain-of-custody records should be verified before final attribution.
+
+---
+
+## Finding 8: Analyst Intelligence Assessment
+
+**Confidence:** 88
+
+### Supporting Evidence
+
+- **BID-2026-9409-EV-0010** — Analyst Observation  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0018** — Analyst Observation  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0022** — Analyst Observation  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
 
 ### Investigative Reasoning
 
@@ -322,7 +233,105 @@ The finding was generated from available evidence correlation records. Additiona
 ### Analyst Assessment
 
 The listed evidence supports further review of **Analyst Intelligence Assessment** within
-investigation **BID-2026-6162**. Evidence integrity, source reliability, and
+investigation **BID-2026-9409**. Evidence integrity, source reliability, and
+chain-of-custody records should be verified before final attribution.
+
+---
+
+## Finding 9: Research Workstation Compromise
+
+**Confidence:** 85
+
+### Supporting Evidence
+
+- **BID-2026-9409-EV-0011** — Research Workstation Event Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0017** — Research Workstation Event Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0028** — Research Workstation Event Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0033** — Research Workstation Event Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+
+### Investigative Reasoning
+
+The finding was generated from available evidence correlation records. Additional analyst review is required.
+
+### Analyst Assessment
+
+The listed evidence supports further review of **Research Workstation Compromise** within
+investigation **BID-2026-9409**. Evidence integrity, source reliability, and
+chain-of-custody records should be verified before final attribution.
+
+---
+
+## Finding 10: Laboratory Information System Anomaly
+
+**Confidence:** 85
+
+### Supporting Evidence
+
+- **BID-2026-9409-EV-0021** — Laboratory Information System Audit Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0026** — Laboratory Information System Audit Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0030** — Laboratory Information System Audit Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+
+### Investigative Reasoning
+
+The finding was generated from available evidence correlation records. Additional analyst review is required.
+
+### Analyst Assessment
+
+The listed evidence supports further review of **Laboratory Information System Anomaly** within
+investigation **BID-2026-9409**. Evidence integrity, source reliability, and
+chain-of-custody records should be verified before final attribution.
+
+---
+
+## Finding 11: Credential Misuse
+
+**Confidence:** 95
+
+### Supporting Evidence
+
+- **BID-2026-9409-EV-0029** — Authentication Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0037** — Authentication Log  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+
+### Investigative Reasoning
+
+The finding was generated from available evidence correlation records. Additional analyst review is required.
+
+### Analyst Assessment
+
+The listed evidence supports further review of **Credential Misuse** within
+investigation **BID-2026-9409**. Evidence integrity, source reliability, and
+chain-of-custody records should be verified before final attribution.
+
+---
+
+## Finding 12: Biosecurity Policy Violation
+
+**Confidence:** 90
+
+### Supporting Evidence
+
+- **BID-2026-9409-EV-0031** — Biosecurity Audit Record  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+- **BID-2026-9409-EV-0032** — Biosecurity Audit Record  
+  Source: **Genome Analysis Workstation** | Vendor: **Cisco** | Integrity: **Verified** | Review: **Pending Analyst Review**
+
+### Investigative Reasoning
+
+The finding was generated from available evidence correlation records. Additional analyst review is required.
+
+### Analyst Assessment
+
+The listed evidence supports further review of **Biosecurity Policy Violation** within
+investigation **BID-2026-9409**. Evidence integrity, source reliability, and
 chain-of-custody records should be verified before final attribution.
 
 ---

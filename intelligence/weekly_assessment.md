@@ -2,15 +2,15 @@
 
 ## Investigation Overview
 
-Case ID: BID-2026-6162
+Case ID: BID-2026-9409
 
 Operation: Coordinated Biomedical Systems Intrusion
 
-Classification: Biological Research Intelligence Collection
+Classification: Supply Chain Security Investigation
 
-Threat Family: Clinical Research Data Manipulation
+Threat Family: Access Control Record Manipulation
 
-Current Status: RESOLVED
+Current Status: Open
 
 Containment Phase: Operational Recovery
 
@@ -18,9 +18,9 @@ Containment Phase: Operational Recovery
 
 ## Executive Assessment
 
-Evidence correlation remains in progress across collected artifacts.
+Current evidence supports continued investigative activity.
 
-Correlated records suggest a multi-stage intrusion affecting research, evidence, or laboratory support infrastructure.
+Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
 
 ---
 
@@ -30,19 +30,19 @@ Priority:
 ELEVATED
 
 Risk Score:
-61
+63
 
 Confidence:
-85%
+89%
 
 Affected Assets:
-7
+20
 
 Evidence Collected:
-43
+38
 
 Indicators Recorded:
-14
+15
 
 ---
 
@@ -56,8 +56,8 @@ Verify recovery controls and prepare the final operational assessment.
 
 Lead Investigator:
 
-Analyst Team Bravo
+National Response Cell
 
 Date:
 
-2026-11-21
+2026-11-28

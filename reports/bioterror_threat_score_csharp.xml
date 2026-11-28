@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <BioterrorThreatAssessment>
-  <GeneratedAt>2026-11-28 03:21 UTC</GeneratedAt>
+  <GeneratedAt>2026-11-28 14:13 UTC</GeneratedAt>
   <Engine>
     <Name>BioDefense C# Bioterror Threat Scoring Engine</Name>
     <Version>1.1.0</Version>
@@ -8,82 +8,74 @@
     <ScoringModel>Risk-Anchored Saturating Evidence Model</ScoringModel>
   </Engine>
   <Investigation>
-    <CaseId>BID-2026-6162</CaseId>
-    <CaseRevision>18</CaseRevision>
+    <CaseId>BID-2026-9409</CaseId>
+    <CaseRevision>2</CaseRevision>
     <CampaignId>BDC-2026-001</CampaignId>
     <Operation>Coordinated Biomedical Systems Intrusion</Operation>
-    <Classification>Biological Research Intelligence Collection</Classification>
-    <ThreatFamily>Clinical Research Data Manipulation</ThreatFamily>
+    <Classification>Supply Chain Security Investigation</Classification>
+    <ThreatFamily>Access Control Record Manipulation</ThreatFamily>
     <Severity>MODERATE</Severity>
     <Priority>ELEVATED</Priority>
-    <RiskScore>61</RiskScore>
-    <Confidence>85</Confidence>
+    <RiskScore>63</RiskScore>
+    <Confidence>89</Confidence>
     <ContainmentPhase>Operational Recovery</ContainmentPhase>
-    <AffectedPlatform>Laboratory Control Network</AffectedPlatform>
-    <AffectedAssets>7</AffectedAssets>
+    <AffectedPlatform>Medical Research Laboratory</AffectedPlatform>
+    <AffectedAssets>20</AffectedAssets>
   </Investigation>
   <Assessment>
-    <OverallScore>50</OverallScore>
+    <OverallScore>51</OverallScore>
     <OverallLevel>ELEVATED</OverallLevel>
     <Dimensions>
       <Dimension Name="ThreatActorIntent">
-        <Score>40</Score>
+        <Score>36</Score>
         <Level>GUARDED</Level>
       </Dimension>
       <Dimension Name="ThreatActorCapability">
-        <Score>37</Score>
+        <Score>36</Score>
         <Level>GUARDED</Level>
       </Dimension>
       <Dimension Name="BiologicalTargetValue">
-        <Score>33</Score>
+        <Score>34</Score>
         <Level>GUARDED</Level>
       </Dimension>
       <Dimension Name="LaboratoryAndSpecimenImpact">
-        <Score>34</Score>
-        <Level>GUARDED</Level>
-      </Dimension>
-      <Dimension Name="PublicHealthRisk">
         <Score>37</Score>
         <Level>GUARDED</Level>
       </Dimension>
+      <Dimension Name="PublicHealthRisk">
+        <Score>39</Score>
+        <Level>GUARDED</Level>
+      </Dimension>
       <Dimension Name="CyberToPhysicalEscalation">
-        <Score>34</Score>
+        <Score>39</Score>
         <Level>GUARDED</Level>
       </Dimension>
       <Dimension Name="AttributionConfidence">
-        <Score>73</Score>
+        <Score>71</Score>
         <Level>MODERATE</Level>
       </Dimension>
       <Dimension Name="ContainmentConfidence">
-        <Score>82</Score>
+        <Score>84</Score>
         <Level>MODERATE</Level>
       </Dimension>
     </Dimensions>
   </Assessment>
   <EvidenceBasis>
-    <EvidenceRecords>43</EvidenceRecords>
-    <CorrelationRecords>43</CorrelationRecords>
-    <IntegrityVerifiedRecords>43</IntegrityVerifiedRecords>
-    <PendingAnalystReview>0</PendingAnalystReview>
+    <EvidenceRecords>38</EvidenceRecords>
+    <CorrelationRecords>38</CorrelationRecords>
+    <IntegrityVerifiedRecords>38</IntegrityVerifiedRecords>
+    <PendingAnalystReview>38</PendingAnalystReview>
     <PriorityFindings>
       <Finding>
-        <Name>Credential Misuse</Name>
-        <Correlations>7</Correlations>
-      </Finding>
-      <Finding>
-        <Name>Research Data Integrity Anomaly</Name>
+        <Name>Unauthorized Facility Access</Name>
         <Correlations>6</Correlations>
-      </Finding>
-      <Finding>
-        <Name>Suspicious Network Activity</Name>
-        <Correlations>6</Correlations>
-      </Finding>
-      <Finding>
-        <Name>Known Threat Actor Indicator</Name>
-        <Correlations>5</Correlations>
       </Finding>
       <Finding>
         <Name>Containment Verification</Name>
+        <Correlations>4</Correlations>
+      </Finding>
+      <Finding>
+        <Name>Research Data Integrity Anomaly</Name>
         <Correlations>4</Correlations>
       </Finding>
       <Finding>
@@ -91,7 +83,15 @@
         <Correlations>4</Correlations>
       </Finding>
       <Finding>
-        <Name>Biosecurity Policy Violation</Name>
+        <Name>Suspicious Network Activity</Name>
+        <Correlations>4</Correlations>
+      </Finding>
+      <Finding>
+        <Name>Analyst Intelligence Assessment</Name>
+        <Correlations>3</Correlations>
+      </Finding>
+      <Finding>
+        <Name>Laboratory Information System Anomaly</Name>
         <Correlations>3</Correlations>
       </Finding>
       <Finding>
@@ -99,15 +99,19 @@
         <Correlations>3</Correlations>
       </Finding>
       <Finding>
+        <Name>Biosecurity Policy Violation</Name>
+        <Correlations>2</Correlations>
+      </Finding>
+      <Finding>
         <Name>Command-and-Control Communication</Name>
         <Correlations>2</Correlations>
       </Finding>
       <Finding>
-        <Name>Unauthorized Facility Access</Name>
+        <Name>Credential Misuse</Name>
         <Correlations>2</Correlations>
       </Finding>
       <Finding>
-        <Name>Analyst Intelligence Assessment</Name>
+        <Name>Known Threat Actor Indicator</Name>
         <Correlations>1</Correlations>
       </Finding>
     </PriorityFindings>

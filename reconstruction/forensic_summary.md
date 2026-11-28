@@ -4,12 +4,12 @@
 
 | Item | Value |
 |------|-------|
-| Case ID | BID-2026-6162 |
+| Case ID | BID-2026-9409 |
 | Operation | Coordinated Biomedical Systems Intrusion |
-| Classification | Biological Research Intelligence Collection |
-| Threat Family | Clinical Research Data Manipulation |
+| Classification | Supply Chain Security Investigation |
+| Threat Family | Access Control Record Manipulation |
 | Severity | MODERATE |
-| Status | RESOLVED |
+| Status | Open |
 
 ---
 
@@ -17,10 +17,10 @@
 
 | Property | Value |
 |----------|-------|
-| Platform | Laboratory Control Network |
-| Device | Network Security Appliance |
+| Platform | Medical Research Laboratory |
+| Device | Genome Analysis Workstation |
 | Vendor | Cisco |
-| Security Zone | Secure Laboratory |
+| Security Zone | Protected Research Segment |
 
 ---
 
@@ -28,23 +28,23 @@
 
 | Metric | Value |
 |--------|------:|
-| Risk Score | 61 |
-| Confidence | 85% |
-| Evidence Collected | 43 |
-| Indicators Identified | 14 |
-| Affected Assets | 7 |
+| Risk Score | 63 |
+| Confidence | 89% |
+| Evidence Collected | 38 |
+| Indicators Identified | 15 |
+| Affected Assets | 20 |
 
 ---
 
 # Lead Investigator
 
-**Analyst Team Bravo**
+**National Response Cell**
 
 ---
 
 # Executive Assessment
 
-Correlated records suggest a multi-stage intrusion affecting research, evidence, or laboratory support infrastructure.
+Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
 
 ---
 
@@ -85,7 +85,7 @@ Current Phase:
 
 Current Status:
 
-**RESOLVED**
+**Open**
 
 Priority:
 

@@ -1,19 +1,19 @@
 
 # Exposure Timeline Reconstruction
 
-## 2026-11-21
+## 2026-11-28
 
 ### Case Opened
-Case ID: BID-2026-6162
+Case ID: BID-2026-9409
 
 ### Classification
-Biological Research Intelligence Collection
+Supply Chain Security Investigation
 
 ### Initial Assessment
-Correlated records suggest a multi-stage intrusion affecting research, evidence, or laboratory support infrastructure.
+Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
 
 ### Current Status
-RESOLVED
+Open
 
 ### Severity
 MODERATE

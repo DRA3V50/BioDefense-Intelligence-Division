@@ -1,0 +1,12 @@
+{
+  "case_id": "BID-2026-9409",
+  "artifact_type": "Laboratory System Configuration",
+  "generated_at": "2026-11-28T14:13:23Z",
+  "platform": "Medical Research Laboratory",
+  "vendor": "Cisco",
+  "device": "Genome Analysis Workstation",
+  "baseline_version": "2.1.6",
+  "zone": "Protected Research Segment",
+  "security_state": "Under Investigation",
+  "configuration_integrity": "Pending Analyst Validation"
+}

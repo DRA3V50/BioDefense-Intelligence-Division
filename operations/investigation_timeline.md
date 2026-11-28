@@ -2,21 +2,21 @@
 
 **Operation:** Coordinated Biomedical Systems Intrusion
 
-**Case ID:** BID-2026-6162
+**Case ID:** BID-2026-9409
 
-**Generated:** 2026-11-28 03:21 UTC
+**Generated:** 2026-11-28 14:13 UTC
 
 ---
 
 | Timestamp | Event | Description |
 |---|---|---|
-| 2026-11-27 21:21 UTC | Initial Detection | Potential activity associated with Clinical Research Data Manipulation was detected. |
-| 2026-11-27 22:21 UTC | Case Opened | Investigation BID-2026-6162 was opened and assigned to Analyst Team Bravo. |
-| 2026-11-27 23:21 UTC | Initial Access Reviewed | Analysts identified the suspected initial access vector as Compromised Credentials. |
-| 2026-11-28 00:21 UTC | Evidence Collection | 43 evidence items and 14 indicators were associated with the active investigation. |
-| 2026-11-28 01:21 UTC | Containment Assessment | Containment was assessed at HIGH. |
-| 2026-11-28 02:21 UTC | Operational Review | Correlated records suggest a multi-stage intrusion affecting research, evidence, or laboratory support infrastructure. |
-| 2026-11-28 03:21 UTC | Current Priority | Verify recovery controls and prepare the final operational assessment. |
+| 2026-11-28 08:13 UTC | Initial Detection | Potential activity associated with Access Control Record Manipulation was detected. |
+| 2026-11-28 09:13 UTC | Case Opened | Investigation BID-2026-9409 was opened and assigned to National Response Cell. |
+| 2026-11-28 10:13 UTC | Initial Access Reviewed | Analysts identified the suspected initial access vector as Exposed Remote Service. |
+| 2026-11-28 11:13 UTC | Evidence Collection | 38 evidence items and 15 indicators were associated with the active investigation. |
+| 2026-11-28 12:13 UTC | Containment Assessment | Containment was assessed at HIGH. |
+| 2026-11-28 13:13 UTC | Operational Review | Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems. |
+| 2026-11-28 14:13 UTC | Current Priority | Verify recovery controls and prepare the final operational assessment. |
 
 ---
 
@@ -26,7 +26,7 @@
 
 **Priority:** ELEVATED
 
-**Confidence:** 85%
+**Confidence:** 89%
 
 **Campaign Phase:** Operational Recovery
 

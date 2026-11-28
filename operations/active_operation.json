@@ -12,10 +12,10 @@
     "affected_facilities": 11,
     "affected_states": 3,
     "confirmed_intrusions": 21,
-    "active_cases": 148,
-    "evidence_collected": 101392,
+    "active_cases": 149,
+    "evidence_collected": 101430,
     "digital_artifacts": 151,
-    "ioc_count": 65201,
+    "ioc_count": 65216,
     "laboratories_under_review": [
         "Federal Biomedical Laboratory",
         "National Pathogen Research Center",

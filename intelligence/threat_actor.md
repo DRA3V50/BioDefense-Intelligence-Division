@@ -1,49 +1,49 @@
 # Threat Actor Intelligence Profile
 
 ## Threat Designation
-Clinical Research Data Manipulation
+Access Control Record Manipulation
 
 ---
 
 ## Primary Alias
-Ghost Genome
+Vector-9
 
 ---
 
 ## Attribution
-Multiple Regions
+Foreign Intelligence Interest
 
 ---
 
 ## Observed Motivation
-Medical Infrastructure Disruption
+Disruption of Biosecurity Operations
 
 ---
 
 ## Operational Sophistication
-Nation-State Level
+Advanced
 
 ---
 
 ## Confidence
-85%
+89%
 
 ---
 
 ## Observed Techniques
-- Compromised Credentials
-- Command and Control
-- Covert Remote Access Tooling
-- Privilege Escalation
-- Credential Abuse
+- Exposed Remote Service
 - Concealed Internal Movement
+- Research Data Exfiltration
+- Credential Abuse
+- Supply Chain Compromise
+- Laboratory Data Manipulation
 
 ---
 
 ## Reviewing Analyst
-Analyst Team Bravo
+National Response Cell
 
-**Analyst Note:** Pattern of access suggests familiarity with internal lab procedures.
+**Analyst Note:** Cross-referencing this actor against prior containment cases for overlap.
 
 ---
 
@@ -53,7 +53,7 @@ Coordinated Biomedical Systems Intrusion
 ---
 
 ## Primary Target
-Biological Research Intelligence Collection
+Supply Chain Security Investigation
 
 ---
 
