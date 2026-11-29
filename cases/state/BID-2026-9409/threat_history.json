@@ -25,7 +25,19 @@
       "source": "C# BioterrorThreatScoringEngine",
       "report_path": "reports/bioterror_threat_score_csharp.json",
       "source_key": "BID-2026-9409|3|51|ELEVATED"
+    },
+    {
+      "case_id": "BID-2026-9409",
+      "campaign_id": "BDC-2026-001",
+      "case_revision": 4,
+      "timestamp": "2026-11-29T14:16:00Z",
+      "score": 51,
+      "canonical_classification": "ELEVATED",
+      "display_level_for_subsystem_06": "MEDIUM",
+      "source": "C# BioterrorThreatScoringEngine",
+      "report_path": "reports/bioterror_threat_score_csharp.json",
+      "source_key": "BID-2026-9409|4|51|ELEVATED"
     }
   ],
-  "updated_at": "2026-11-29T02:06:44Z"
+  "updated_at": "2026-11-29T14:16:30Z"
 }
