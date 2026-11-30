@@ -375,7 +375,8 @@
       "integrity_status": "Verified",
       "sha256": "e2f2c867ed03bb13fb63998a7b619f31485311bbe31e4bec80c98026eb0ad27c",
       "classification": "Supply Chain Security Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-11-30T16:57:23Z"
     },
     {
       "evidence_id": "BID-2026-9409-EV-0023",
@@ -391,7 +392,8 @@
       "integrity_status": "Verified",
       "sha256": "fb993083c145aa6f587a88afa5d35307e55fe9728096758331716845c8cccde0",
       "classification": "Supply Chain Security Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-11-30T16:57:23Z"
     },
     {
       "evidence_id": "BID-2026-9409-EV-0024",
@@ -407,7 +409,8 @@
       "integrity_status": "Verified",
       "sha256": "e813508cf5e92cbf64b335671d022b809766167b6d1cd0cba36cf03a31c2b679",
       "classification": "Supply Chain Security Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-11-30T16:57:23Z"
     },
     {
       "evidence_id": "BID-2026-9409-EV-0025",
@@ -423,7 +426,8 @@
       "integrity_status": "Verified",
       "sha256": "e63c1ee5027a3f4017110e1cd38a78ace0537b8521e4e47032725165406ac7bf",
       "classification": "Supply Chain Security Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-11-30T16:57:23Z"
     },
     {
       "evidence_id": "BID-2026-9409-EV-0026",
@@ -439,7 +443,8 @@
       "integrity_status": "Verified",
       "sha256": "bc9229b748e314339b6faf18961c9204cc3cdd2b0ea85a4626231a7b3492dbfd",
       "classification": "Supply Chain Security Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-11-30T16:57:23Z"
     },
     {
       "evidence_id": "BID-2026-9409-EV-0027",
@@ -455,7 +460,8 @@
       "integrity_status": "Verified",
       "sha256": "3a307d111d8c4615a5ab35a3133298e48e66b9c7f619d24087691b81420ce903",
       "classification": "Supply Chain Security Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-11-30T16:57:23Z"
     },
     {
       "evidence_id": "BID-2026-9409-EV-0028",
@@ -471,7 +477,8 @@
       "integrity_status": "Verified",
       "sha256": "7ccdac67a54e7dcaf125b7e04879615a519db64184ab1b6f364c1574a975f68e",
       "classification": "Supply Chain Security Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-11-30T16:57:23Z"
     },
     {
       "evidence_id": "BID-2026-9409-EV-0029",
@@ -635,11 +642,11 @@
     }
   ],
   "lifecycle_processing": {
-    "reviewed_count": 21,
+    "reviewed_count": 28,
     "total_evidence_count": 38,
     "last_review_batch_size": 7,
-    "last_reviewed_at": "2026-11-30T02:45:48Z",
+    "last_reviewed_at": "2026-11-30T16:57:23Z",
     "last_updated_by": "process_active_case_stage"
   },
-  "updated_at": "2026-11-30T02:45:48Z"
+  "updated_at": "2026-11-30T16:57:23Z"
 }

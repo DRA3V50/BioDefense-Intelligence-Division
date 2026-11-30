@@ -16,11 +16,11 @@ Supply Chain Security Investigation
 | Category | Observation |
 |----------|-------------|
 | Infrastructure | Firewall policy deviation identified |
-| Identity | Credential reuse detected across isolated research segments |
-| Research Storage | Unauthorized access to protected genomic repository |
-| Database | Protected biomedical dataset queried outside normal operating hours |
-| System Log | Unexpected privilege escalation recorded |
-| Endpoint Activity | Unsigned executable observed within laboratory environment |
+| Network Artifact | Suspicious outbound TLS session to untrusted infrastructure |
+| Device | Protected workstation entered evidence preservation mode |
+| Cloud | Restricted research archive synchronized to unauthorized destination |
+| Network | Unexpected east-west traffic between laboratory VLANs |
+| PowerShell | Encoded administrative command execution detected |
 
 
 ---

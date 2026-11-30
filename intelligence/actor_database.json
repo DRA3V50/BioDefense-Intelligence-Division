@@ -164,7 +164,7 @@
             "name": "Access Control Record Manipulation",
             "first_seen": "2026-08-03",
             "last_seen": "2026-11-30",
-            "cases": 20,
+            "cases": 21,
             "severity": "MODERATE",
             "confidence": 89
         },
