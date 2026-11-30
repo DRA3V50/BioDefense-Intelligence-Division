@@ -1,122 +1,122 @@
 {
   "schema_version": 1,
   "case_id": "BID-2026-9409",
-  "state_revision": 4,
+  "state_revision": 5,
   "telemetry_source": "SIMULATED",
   "measurement_status": "SIMULATED",
-  "source_fingerprint": "54fac9fc0a29bad51c12cab3f744fdeec4337a9d00e30ea0c9b6fbbd2ffef917",
+  "source_fingerprint": "af4ee86f97302a88147a638be32493a4b11de8a96a1bfded1eff9e732d93fa8b",
   "subsystems": {
     "evidence_pipeline": {
       "status": "NOMINAL",
-      "health": 92,
+      "health": 95,
       "led_state": "STEADY",
-      "led_intensity": 0.92
+      "led_intensity": 0.95
     },
     "correlation_engine": {
-      "status": "NOMINAL",
-      "health": 92,
-      "led_state": "STEADY",
-      "led_intensity": 0.92
-    },
-    "case_store": {
       "status": "NOMINAL",
       "health": 91,
       "led_state": "STEADY",
       "led_intensity": 0.91
     },
+    "case_store": {
+      "status": "NOMINAL",
+      "health": 88,
+      "led_state": "STEADY",
+      "led_intensity": 0.88
+    },
     "threat_assessment": {
       "status": "NOMINAL",
-      "health": 89,
+      "health": 86,
       "led_state": "STEADY",
-      "led_intensity": 0.89
+      "led_intensity": 0.86
     }
   },
   "telemetry": {
     "cpu_percent": {
       "unit": "percent",
       "samples": [
-        60,
-        62,
-        63,
-        63,
-        63,
-        63,
-        60,
-        62,
-        59,
-        61,
-        59,
-        58
+        44,
+        45,
+        42,
+        41,
+        44,
+        42,
+        44,
+        42,
+        41,
+        40,
+        43,
+        41
       ]
     },
     "memory_percent": {
       "unit": "percent",
       "samples": [
-        71,
-        72,
-        72,
-        72,
-        72,
-        69,
-        71,
-        68,
-        70,
-        68,
-        67,
-        70
+        42,
+        39,
+        38,
+        41,
+        39,
+        41,
+        39,
+        38,
+        37,
+        40,
+        38,
+        41
       ]
     },
     "network_percent": {
       "unit": "percent",
       "samples": [
-        61,
-        61,
-        61,
-        61,
-        58,
-        60,
-        57,
-        59,
-        57,
-        56,
-        59,
-        60
+        53,
+        52,
+        55,
+        53,
+        55,
+        53,
+        52,
+        51,
+        54,
+        52,
+        55,
+        56
       ]
     },
     "disk_percent": {
       "unit": "percent",
       "samples": [
-        47,
-        47,
-        47,
-        44,
         46,
-        43,
-        45,
-        43,
-        42,
-        45,
+        49,
+        47,
+        49,
+        47,
         46,
-        43
+        45,
+        48,
+        46,
+        49,
+        50,
+        51
       ]
     },
     "queue_depth": {
       "unit": "count",
       "samples": [
-        10,
-        10,
         7,
-        9,
-        6,
-        8,
-        6,
         5,
+        7,
+        5,
+        4,
+        3,
+        6,
+        4,
+        7,
         8,
         9,
-        6,
-        8
+        6
       ]
     }
   },
-  "updated_at": "2026-11-29T14:16:30Z"
+  "updated_at": "2026-11-30T02:45:50Z"
 }
