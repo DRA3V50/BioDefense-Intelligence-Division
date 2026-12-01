@@ -2,7 +2,7 @@
 
 ## Bioterror Threat Assessment
 
-**Generated:** 2026-11-30 16:57 UTC
+**Generated:** 2026-12-01 09:58 UTC
 
 ---
 
@@ -77,7 +77,7 @@ The active Supply Chain Security Investigation concerns suspected Access Control
 
 **Integrity-Verified Records:** 38
 
-**Pending Analyst Review:** 10
+**Pending Analyst Review:** 3
 
 ### Priority Findings
 

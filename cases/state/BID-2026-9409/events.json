@@ -79,7 +79,20 @@
       "zone": "Protected Research Segment",
       "intensity": 45,
       "idempotency_key": "evidence-review-28-of-38"
+    },
+    {
+      "event_id": "BID-2026-9409-EVT-0007",
+      "case_id": "BID-2026-9409",
+      "sequence": 7,
+      "timestamp": "2026-12-01T09:58:33Z",
+      "event_type": "EVIDENCE_REVIEW_PROGRESS",
+      "message": "Evidence review progress: 35/38 reviewed",
+      "severity": "MODERATE",
+      "source": "process_active_case_stage",
+      "zone": "Protected Research Segment",
+      "intensity": 45,
+      "idempotency_key": "evidence-review-35-of-38"
     }
   ],
-  "updated_at": "2026-11-30T16:57:23Z"
+  "updated_at": "2026-12-01T09:58:33Z"
 }
