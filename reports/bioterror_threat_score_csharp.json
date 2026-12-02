@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01 09:58 UTC",
+  "generatedAt": "2026-12-02 11:50 UTC",
   "engine": {
     "name": "BioDefense C# Bioterror Threat Scoring Engine",
     "version": "1.1.0",
@@ -8,7 +8,7 @@
   },
   "investigation": {
     "caseId": "BID-2026-9409",
-    "caseRevision": 7,
+    "caseRevision": 9,
     "campaignId": "BDC-2026-001",
     "operation": "Coordinated Biomedical Systems Intrusion",
     "classification": "Supply Chain Security Investigation",
@@ -63,7 +63,7 @@
     "evidenceRecords": 38,
     "correlationRecords": 38,
     "integrityVerifiedRecords": 38,
-    "pendingAnalystReview": 3,
+    "pendingAnalystReview": 0,
     "priorityFindings": [
       {
         "finding": "Unauthorized Facility Access",

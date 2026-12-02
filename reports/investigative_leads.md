@@ -2,7 +2,7 @@
 
 ## Investigative Leads and Intelligence Gaps
 
-**Generated:** 2026-12-01 09:58 UTC
+**Generated:** 2026-12-02 11:50 UTC
 
 ---
 
@@ -236,7 +236,6 @@ The intrusion may be intended to collect protected biomedical, genomic, laborato
 - The investigation has not confirmed whether physical specimens or laboratory processes were affected.
 - The threat actor's final objective—espionage, sabotage, disruption, or attack preparation—remains under assessment.
 - Public-health consequences cannot be determined without validated biological-impact evidence.
-- 3 evidence records remain pending analyst review.
 
 ---
 
