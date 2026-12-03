@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "case_id": "BID-2026-9409",
-  "state_revision": 9,
+  "state_revision": 10,
   "nodes": [
     {
       "node_id": "case:BID-2026-9409",
@@ -96,6 +96,6 @@
       }
     }
   ],
-  "source_fingerprint": "bb70e3ea1649283a3f96182619fda02b358d11c14e69dff83275b11560bee74d",
-  "updated_at": "2026-12-02T11:50:10Z"
+  "source_fingerprint": "f0ee9e8e58991bc712f79ea3d8ca6d49721dba7ea230b7d7f4f595fa9ba3cdc6",
+  "updated_at": "2026-12-03T15:54:26Z"
 }

@@ -73,7 +73,15 @@
       "source_event_id": "BID-2026-9409-EVT-0009",
       "event_type": "WORKFLOW_STAGE_CHANGED",
       "source": "derived_case_event"
+    },
+    {
+      "case_id": "BID-2026-9409",
+      "timestamp": "2026-12-03T15:54:25Z",
+      "value": 58,
+      "source_event_id": "BID-2026-9409-EVT-0010",
+      "event_type": "CORRELATION_VALIDATION_PROGRESS",
+      "source": "derived_case_event"
     }
   ],
-  "updated_at": "2026-12-02T11:50:08Z"
+  "updated_at": "2026-12-03T15:54:25Z"
 }
