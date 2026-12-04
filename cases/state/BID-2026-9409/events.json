@@ -131,7 +131,20 @@
       "zone": "Protected Research Segment",
       "intensity": 58,
       "idempotency_key": "correlation-validation-13-of-38"
+    },
+    {
+      "event_id": "BID-2026-9409-EVT-0011",
+      "case_id": "BID-2026-9409",
+      "sequence": 11,
+      "timestamp": "2026-12-04T10:42:15Z",
+      "event_type": "CORRELATION_VALIDATION_PROGRESS",
+      "message": "Correlation validation progress: 26/38 validated",
+      "severity": "MODERATE",
+      "source": "process_active_case_stage",
+      "zone": "Protected Research Segment",
+      "intensity": 58,
+      "idempotency_key": "correlation-validation-26-of-38"
     }
   ],
-  "updated_at": "2026-12-03T15:54:25Z"
+  "updated_at": "2026-12-04T10:42:15Z"
 }

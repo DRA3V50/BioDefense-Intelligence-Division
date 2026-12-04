@@ -1,6 +1,6 @@
 # BioDefense Command Brief
 
-**Generated:** 2026-12-03 15:54 UTC
+**Generated:** 2026-12-04 10:42 UTC
 
 ---
 

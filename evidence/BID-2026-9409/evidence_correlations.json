@@ -155,7 +155,8 @@
       "related_indicator": "IOC-2026-8735",
       "finding": "Suspicious Network Activity",
       "confidence": 89,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T10:42:15Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -165,7 +166,8 @@
       "related_indicator": "IOC-2026-1035",
       "finding": "Containment Verification",
       "confidence": 83,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T10:42:15Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -175,7 +177,8 @@
       "related_indicator": "IOC-2026-1908",
       "finding": "Research Data Integrity Anomaly",
       "confidence": 92,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T10:42:15Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -185,7 +188,8 @@
       "related_indicator": "IOC-2026-6788",
       "finding": "Research Workstation Compromise",
       "confidence": 90,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T10:42:15Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -195,7 +199,8 @@
       "related_indicator": "IOC-2026-6060",
       "finding": "Analyst Intelligence Assessment",
       "confidence": 81,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T10:42:15Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -205,7 +210,8 @@
       "related_indicator": "IOC-2026-6710",
       "finding": "Unauthorized Facility Access",
       "confidence": 86,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T10:42:15Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -215,7 +221,8 @@
       "related_indicator": "IOC-2026-9355",
       "finding": "Research Data Integrity Anomaly",
       "confidence": 91,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T10:42:15Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -225,7 +232,8 @@
       "related_indicator": "IOC-2026-4629",
       "finding": "Laboratory Information System Anomaly",
       "confidence": 85,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T10:42:15Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -235,7 +243,8 @@
       "related_indicator": "IOC-2026-1096",
       "finding": "Analyst Intelligence Assessment",
       "confidence": 98,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T10:42:15Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -245,7 +254,8 @@
       "related_indicator": "IOC-2026-5683",
       "finding": "Command-and-Control Communication",
       "confidence": 84,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T10:42:15Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -255,7 +265,8 @@
       "related_indicator": "IOC-2026-8300",
       "finding": "Containment Verification",
       "confidence": 87,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T10:42:15Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -265,7 +276,8 @@
       "related_indicator": "IOC-2026-4027",
       "finding": "Unauthorized Facility Access",
       "confidence": 87,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T10:42:15Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -275,7 +287,8 @@
       "related_indicator": "IOC-2026-2315",
       "finding": "Laboratory Information System Anomaly",
       "confidence": 87,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T10:42:15Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -399,11 +412,11 @@
     }
   ],
   "lifecycle_processing": {
-    "validated_count": 13,
+    "validated_count": 26,
     "total_correlation_count": 38,
     "last_validation_batch_size": 13,
-    "last_validated_at": "2026-12-03T15:54:25Z",
+    "last_validated_at": "2026-12-04T10:42:15Z",
     "last_updated_by": "process_active_case_stage"
   },
-  "updated_at": "2026-12-03T15:54:25Z"
+  "updated_at": "2026-12-04T10:42:15Z"
 }
