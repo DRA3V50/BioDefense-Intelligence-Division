@@ -298,7 +298,8 @@
       "related_indicator": "IOC-2026-7346",
       "finding": "Suspicious Network Activity",
       "confidence": 81,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T21:31:57Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -308,7 +309,8 @@
       "related_indicator": "IOC-2026-1104",
       "finding": "Research Workstation Compromise",
       "confidence": 84,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T21:31:57Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -318,7 +320,8 @@
       "related_indicator": "IOC-2026-6022",
       "finding": "Credential Misuse",
       "confidence": 95,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T21:31:57Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -328,7 +331,8 @@
       "related_indicator": "IOC-2026-4297",
       "finding": "Laboratory Information System Anomaly",
       "confidence": 97,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T21:31:57Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -338,7 +342,8 @@
       "related_indicator": "IOC-2026-7494",
       "finding": "Biosecurity Policy Violation",
       "confidence": 90,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T21:31:57Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -348,7 +353,8 @@
       "related_indicator": "IOC-2026-8242",
       "finding": "Biosecurity Policy Violation",
       "confidence": 88,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T21:31:57Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -358,7 +364,8 @@
       "related_indicator": "IOC-2026-3800",
       "finding": "Research Workstation Compromise",
       "confidence": 80,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T21:31:57Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -368,7 +375,8 @@
       "related_indicator": "IOC-2026-6073",
       "finding": "Laboratory System Modification",
       "confidence": 82,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T21:31:57Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -378,7 +386,8 @@
       "related_indicator": "IOC-2026-8103",
       "finding": "Unauthorized Facility Access",
       "confidence": 95,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T21:31:57Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -388,7 +397,8 @@
       "related_indicator": "IOC-2026-3992",
       "finding": "Suspicious Network Activity",
       "confidence": 91,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T21:31:57Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -398,7 +408,8 @@
       "related_indicator": "IOC-2026-5698",
       "finding": "Credential Misuse",
       "confidence": 83,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T21:31:57Z"
     },
     {
       "case_id": "BID-2026-9409",
@@ -408,15 +419,16 @@
       "related_indicator": "IOC-2026-3182",
       "finding": "Containment Verification",
       "confidence": 91,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-04T21:31:57Z"
     }
   ],
   "lifecycle_processing": {
-    "validated_count": 26,
+    "validated_count": 38,
     "total_correlation_count": 38,
-    "last_validation_batch_size": 13,
-    "last_validated_at": "2026-12-04T10:42:15Z",
+    "last_validation_batch_size": 12,
+    "last_validated_at": "2026-12-04T21:31:57Z",
     "last_updated_by": "process_active_case_stage"
   },
-  "updated_at": "2026-12-04T10:42:15Z"
+  "updated_at": "2026-12-04T21:31:57Z"
 }
