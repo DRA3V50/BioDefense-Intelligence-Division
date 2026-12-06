@@ -2,7 +2,7 @@
 
 ## Cyber-Biothreat Investigation Report
 
-**Generated:** 2026-12-06 02:22 UTC
+**Generated:** 2026-12-06 14:28 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 
 **Case ID:** BID-2026-9409
 
-**Case Status:** Open
+**Case Status:** RESOLVED
 
 **Priority:** ELEVATED
 

@@ -10,7 +10,7 @@ Classification: Supply Chain Security Investigation
 
 Threat Family: Access Control Record Manipulation
 
-Current Status: Open
+Current Status: RESOLVED
 
 Containment Phase: Operational Recovery
 
@@ -18,7 +18,7 @@ Containment Phase: Operational Recovery
 
 ## Executive Assessment
 
-Observed indicators remain consistent with the current operational assessment.
+Analysts continue evaluating recovered indicators for operational significance.
 
 Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
 

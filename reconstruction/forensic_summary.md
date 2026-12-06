@@ -9,7 +9,7 @@
 | Classification | Supply Chain Security Investigation |
 | Threat Family | Access Control Record Manipulation |
 | Severity | MODERATE |
-| Status | Open |
+| Status | RESOLVED |
 
 ---
 
@@ -85,7 +85,7 @@ Current Phase:
 
 Current Status:
 
-**Open**
+**RESOLVED**
 
 Priority:
 

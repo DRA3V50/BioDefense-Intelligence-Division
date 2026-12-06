@@ -2,7 +2,7 @@
 
 ## Forensic Summary
 
-**Generated:** 2026-12-06 02:21 UTC
+**Generated:** 2026-12-06 14:26 UTC
 
 ---
 
@@ -24,7 +24,7 @@
 
 **Lead Analyst:** National Response Cell
 
-**Investigation Status:** Open
+**Investigation Status:** RESOLVED
 
 **Containment Phase:** Operational Recovery
 

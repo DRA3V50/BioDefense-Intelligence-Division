@@ -145,7 +145,31 @@
       "source": "C# BioterrorThreatScoringEngine",
       "report_path": "reports/bioterror_threat_score_csharp.json",
       "source_key": "BID-2026-9409|15|51|ELEVATED"
+    },
+    {
+      "case_id": "BID-2026-9409",
+      "campaign_id": "BDC-2026-001",
+      "case_revision": 17,
+      "timestamp": "2026-12-06T14:26:00Z",
+      "score": 51,
+      "canonical_classification": "ELEVATED",
+      "display_level_for_subsystem_06": "MEDIUM",
+      "source": "C# BioterrorThreatScoringEngine",
+      "report_path": "reports/bioterror_threat_score_csharp.json",
+      "source_key": "BID-2026-9409|17|51|ELEVATED"
+    },
+    {
+      "case_id": "BID-2026-9409",
+      "campaign_id": "BDC-2026-001",
+      "case_revision": 18,
+      "timestamp": "2026-12-06T14:26:00Z",
+      "score": 51,
+      "canonical_classification": "ELEVATED",
+      "display_level_for_subsystem_06": "MEDIUM",
+      "source": "C# BioterrorThreatScoringEngine",
+      "report_path": "reports/bioterror_threat_score_csharp.json",
+      "source_key": "BID-2026-9409|18|51|ELEVATED"
     }
   ],
-  "updated_at": "2026-12-06T02:21:17Z"
+  "updated_at": "2026-12-06T14:26:44Z"
 }
