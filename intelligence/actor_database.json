@@ -163,8 +163,8 @@
         {
             "name": "Access Control Record Manipulation",
             "first_seen": "2026-08-03",
-            "last_seen": "2026-12-05",
-            "cases": 27,
+            "last_seen": "2026-12-06",
+            "cases": 28,
             "severity": "MODERATE",
             "confidence": 89
         },
