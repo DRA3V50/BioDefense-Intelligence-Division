@@ -3,60 +3,60 @@
 ## Current Investigation
 
 Case ID:
-BID-2026-9409
+BID-2026-9966
 
 Operation:
 Coordinated Biomedical Systems Intrusion
 
 Classification:
-Supply Chain Security Investigation
+Specimen Management Security Review
 
 Threat Family:
-Access Control Record Manipulation
+Evidence Repository Manipulation
 
 Current Phase:
 Operational Recovery
 
 Status:
-RESOLVED
+Field Coordination
 
 ---
 
 ## Protected Environment
 
 Platform:
-Medical Research Laboratory
+Federal Investigation Network
 
 Device:
-Genome Analysis Workstation
+Access Control Server
 
 Vendor:
-Cisco
+Palo Alto Networks
 
 Security Zone:
-Protected Research Segment
+Secure Laboratory
 
 ---
 
 ## Investigation Metrics
 
 Investigations Recorded:
-155
+156
 
 Evidence Collected:
-38
+76
 
 Indicators Identified:
-15
+18
 
 Affected Assets:
-20
+19
 
 Confidence:
-89%
+93%
 
 Risk Score:
-63
+51
 
 ---
 

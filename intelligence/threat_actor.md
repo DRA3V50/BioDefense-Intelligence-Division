@@ -1,49 +1,49 @@
 # Threat Actor Intelligence Profile
 
 ## Threat Designation
-Access Control Record Manipulation
+Evidence Repository Manipulation
 
 ---
 
 ## Primary Alias
-Vector-9
+Project Chimera
 
 ---
 
 ## Attribution
-Foreign Intelligence Interest
+Unattributed
 
 ---
 
 ## Observed Motivation
-Disruption of Biosecurity Operations
+Strategic Intelligence Collection
 
 ---
 
 ## Operational Sophistication
-Advanced
+Nation-State Level
 
 ---
 
 ## Confidence
-89%
+93%
 
 ---
 
 ## Observed Techniques
-- Exposed Remote Service
-- Concealed Internal Movement
-- Research Data Exfiltration
-- Credential Abuse
-- Supply Chain Compromise
+- Phishing
+- Biosecurity System Tampering
+- Encrypted Data Staging
+- Laboratory Network Reconnaissance
 - Laboratory Data Manipulation
+- Credential Abuse
 
 ---
 
 ## Reviewing Analyst
-National Response Cell
+Joint Cyber Investigation Unit
 
-**Analyst Note:** Cross-referencing this actor against prior containment cases for overlap.
+**Analyst Note:** Pattern of access suggests familiarity with internal lab procedures.
 
 ---
 
@@ -53,9 +53,9 @@ Coordinated Biomedical Systems Intrusion
 ---
 
 ## Primary Target
-Supply Chain Security Investigation
+Specimen Management Security Review
 
 ---
 
 ## Last Updated
-2026-12-06
+2026-12-07

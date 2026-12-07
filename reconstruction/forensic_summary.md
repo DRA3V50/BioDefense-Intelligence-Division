@@ -4,12 +4,12 @@
 
 | Item | Value |
 |------|-------|
-| Case ID | BID-2026-9409 |
+| Case ID | BID-2026-9966 |
 | Operation | Coordinated Biomedical Systems Intrusion |
-| Classification | Supply Chain Security Investigation |
-| Threat Family | Access Control Record Manipulation |
+| Classification | Specimen Management Security Review |
+| Threat Family | Evidence Repository Manipulation |
 | Severity | MODERATE |
-| Status | RESOLVED |
+| Status | Field Coordination |
 
 ---
 
@@ -17,10 +17,10 @@
 
 | Property | Value |
 |----------|-------|
-| Platform | Medical Research Laboratory |
-| Device | Genome Analysis Workstation |
-| Vendor | Cisco |
-| Security Zone | Protected Research Segment |
+| Platform | Federal Investigation Network |
+| Device | Access Control Server |
+| Vendor | Palo Alto Networks |
+| Security Zone | Secure Laboratory |
 
 ---
 
@@ -28,23 +28,23 @@
 
 | Metric | Value |
 |--------|------:|
-| Risk Score | 63 |
-| Confidence | 89% |
-| Evidence Collected | 38 |
-| Indicators Identified | 15 |
-| Affected Assets | 20 |
+| Risk Score | 51 |
+| Confidence | 93% |
+| Evidence Collected | 76 |
+| Indicators Identified | 18 |
+| Affected Assets | 19 |
 
 ---
 
 # Lead Investigator
 
-**National Response Cell**
+**Joint Cyber Investigation Unit**
 
 ---
 
 # Executive Assessment
 
-Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
+Available evidence supports expanded review of access records, system changes, and related investigative indicators.
 
 ---
 
@@ -85,7 +85,7 @@ Current Phase:
 
 Current Status:
 
-**RESOLVED**
+**Field Coordination**
 
 Priority:
 

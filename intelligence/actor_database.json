@@ -147,10 +147,10 @@
         {
             "name": "Evidence Repository Manipulation",
             "first_seen": "2026-08-03",
-            "last_seen": "2026-10-13",
-            "cases": 18,
-            "severity": "HIGH",
-            "confidence": 91
+            "last_seen": "2026-12-07",
+            "cases": 19,
+            "severity": "MODERATE",
+            "confidence": 93
         },
         {
             "name": "Laboratory Information System Compromise",

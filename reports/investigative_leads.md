@@ -2,37 +2,37 @@
 
 ## Investigative Leads and Intelligence Gaps
 
-**Generated:** 2026-12-06 14:26 UTC
+**Generated:** 2026-12-07 02:36 UTC
 
 ---
 
 ## Active Investigation
 
-**Case ID:** BID-2026-9409
+**Case ID:** BID-2026-9966
 
 **Operation:** Coordinated Biomedical Systems Intrusion
 
 **Campaign ID:** BDC-2026-001
 
-**Classification:** Supply Chain Security Investigation
+**Classification:** Specimen Management Security Review
 
-**Threat Family:** Access Control Record Manipulation
+**Threat Family:** Evidence Repository Manipulation
 
 **Severity:** MODERATE
 
-**Risk Score:** 63
+**Risk Score:** 51
 
-**Lead Analyst:** National Response Cell
+**Lead Analyst:** Joint Cyber Investigation Unit
 
-**Evidence Records Reviewed:** 38
+**Evidence Records Reviewed:** 76
 
-**Correlation Records Reviewed:** 38
+**Correlation Records Reviewed:** 76
 
 ---
 
 ## Current Analyst Assessment
 
-Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
+Available evidence supports expanded review of access records, system changes, and related investigative indicators.
 
 This report distinguishes investigative leads and analytical hypotheses from confirmed findings. No hypothesis should be treated as final attribution without supporting evidence.
 
@@ -42,7 +42,7 @@ This report distinguishes investigative leads and analytical hypotheses from con
 
 ### Lead 1: Credential and Identity Compromise
 
-**Supporting Correlations:** 2
+**Supporting Correlations:** 8
 
 Investigators should determine whether compromised credentials were obtained externally, reused from an earlier breach, or provided by an insider.
 
@@ -52,14 +52,20 @@ Investigators should determine whether compromised credentials were obtained ext
 
 **Supporting Evidence:**
 
-- `BID-2026-9409-EV-0029` — Authentication Log; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0037` — Authentication Log; source: Genome Analysis Workstation; integrity: Verified
+- `BID-2026-9966-EV-0032` — Authentication Log; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0048` — Authentication Log; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0049` — Authentication Log; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0055` — Authentication Log; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0058` — Authentication Log; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0061` — Authentication Log; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0066` — Authentication Log; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0073` — Authentication Log; source: Access Control Server; integrity: Verified
 
 **Key Question:** Which account was first compromised, and how was access obtained?
 
 ### Lead 2: Possible Insider or Facility-Assisted Access
 
-**Supporting Correlations:** 6
+**Supporting Correlations:** 3
 
 Access-control and facility evidence may indicate insider assistance, unauthorized physical entry, or misuse of legitimate laboratory privileges.
 
@@ -69,18 +75,15 @@ Access-control and facility evidence may indicate insider assistance, unauthoriz
 
 **Supporting Evidence:**
 
-- `BID-2026-9409-EV-0006` — Access Control Log; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0007` — Access Control Log; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0012` — Access Control Log; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0019` — Access Control Log; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0025` — Access Control Log; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0035` — Access Control Log; source: Genome Analysis Workstation; integrity: Verified
+- `BID-2026-9966-EV-0015` — Access Control Log; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0022` — Access Control Log; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0057` — Access Control Log; source: Access Control Server; integrity: Verified
 
 **Key Question:** Did an employee, contractor, or trusted partner facilitate the intrusion?
 
 ### Lead 3: Laboratory-System Modification
 
-**Supporting Correlations:** 6
+**Supporting Correlations:** 11
 
 Laboratory-system changes require validation to determine whether configuration, workflow, specimen, or research records were altered.
 
@@ -91,18 +94,20 @@ Laboratory-system changes require validation to determine whether configuration,
 
 **Supporting Evidence:**
 
-- `BID-2026-9409-EV-0005` — Laboratory System Configuration; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0013` — Laboratory System Configuration; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0034` — Laboratory System Configuration; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0021` — Laboratory Information System Audit Log; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0026` — Laboratory Information System Audit Log; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0030` — Laboratory Information System Audit Log; source: Genome Analysis Workstation; integrity: Verified
+- `BID-2026-9966-EV-0002` — Laboratory System Configuration; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0013` — Laboratory System Configuration; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0014` — Laboratory System Configuration; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0024` — Laboratory System Configuration; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0045` — Laboratory System Configuration; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0047` — Laboratory System Configuration; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0072` — Laboratory System Configuration; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0075` — Laboratory System Configuration; source: Access Control Server; integrity: Verified
 
 **Key Question:** Were the laboratory changes operational, administrative, or intended to affect protected biological research?
 
 ### Lead 4: Research or Genomic Data Integrity
 
-**Supporting Correlations:** 4
+**Supporting Correlations:** 8
 
 Research-data anomalies should be examined for unauthorized modification, deletion, manipulation, or intelligence collection.
 
@@ -112,16 +117,20 @@ Research-data anomalies should be examined for unauthorized modification, deleti
 
 **Supporting Evidence:**
 
-- `BID-2026-9409-EV-0002` — Research Data Integrity Record; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0008` — Research Data Integrity Record; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0016` — Research Data Integrity Record; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0020` — Research Data Integrity Record; source: Genome Analysis Workstation; integrity: Verified
+- `BID-2026-9966-EV-0003` — Research Data Integrity Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0009` — Research Data Integrity Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0010` — Research Data Integrity Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0035` — Research Data Integrity Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0038` — Research Data Integrity Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0043` — Research Data Integrity Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0051` — Research Data Integrity Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0059` — Research Data Integrity Record; source: Access Control Server; integrity: Verified
 
 **Key Question:** Were protected research records changed, copied, or prepared for exfiltration?
 
 ### Lead 5: Command-and-Control and External Infrastructure
 
-**Supporting Correlations:** 6
+**Supporting Correlations:** 20
 
 Network correlations may identify external infrastructure, persistent access, data staging, or communication with a coordinated threat actor.
 
@@ -132,18 +141,20 @@ Network correlations may identify external infrastructure, persistent access, da
 
 **Supporting Evidence:**
 
-- `BID-2026-9409-EV-0003` — Network Connection Record; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0023` — Network Connection Record; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0004` — Firewall Log; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0014` — Firewall Log; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0027` — Firewall Log; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0036` — Firewall Log; source: Genome Analysis Workstation; integrity: Verified
+- `BID-2026-9966-EV-0001` — Network Connection Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0008` — Network Connection Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0017` — Network Connection Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0020` — Network Connection Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0023` — Network Connection Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0029` — Network Connection Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0034` — Network Connection Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0036` — Network Connection Record; source: Access Control Server; integrity: Verified
 
 **Key Question:** Does the external infrastructure connect this case to prior Operation Black Eclipse investigations?
 
 ### Lead 6: Known Threat Actor Association
 
-**Supporting Correlations:** 1
+**Supporting Correlations:** 3
 
 Threat-intelligence indicators should be validated before being used for attribution or campaign linkage.
 
@@ -153,13 +164,15 @@ Threat-intelligence indicators should be validated before being used for attribu
 
 **Supporting Evidence:**
 
-- `BID-2026-9409-EV-0001` — Threat Intelligence Record; source: Genome Analysis Workstation; integrity: Verified
+- `BID-2026-9966-EV-0004` — Threat Intelligence Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0056` — Threat Intelligence Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0064` — Threat Intelligence Record; source: Access Control Server; integrity: Verified
 
 **Key Question:** Are the actor indicators independently corroborated by forensic evidence?
 
 ### Lead 7: Biosecurity-Control Bypass
 
-**Supporting Correlations:** 6
+**Supporting Correlations:** 7
 
 Biosecurity-control findings require review to determine whether cyber access could affect protected laboratory operations or support cyber-to-physical escalation.
 
@@ -170,12 +183,13 @@ Biosecurity-control findings require review to determine whether cyber access co
 
 **Supporting Evidence:**
 
-- `BID-2026-9409-EV-0009` — Containment Validation Record; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0015` — Containment Validation Record; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0024` — Containment Validation Record; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0038` — Containment Validation Record; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0031` — Biosecurity Audit Record; source: Genome Analysis Workstation; integrity: Verified
-- `BID-2026-9409-EV-0032` — Biosecurity Audit Record; source: Genome Analysis Workstation; integrity: Verified
+- `BID-2026-9966-EV-0005` — Containment Validation Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0019` — Containment Validation Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0050` — Containment Validation Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0076` — Containment Validation Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0018` — Biosecurity Audit Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0031` — Biosecurity Audit Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9966-EV-0040` — Biosecurity Audit Record; source: Access Control Server; integrity: Verified
 
 **Key Question:** Were biosecurity controls bypassed intentionally, and did the bypass affect physical laboratory processes?
 
@@ -185,36 +199,36 @@ Biosecurity-control findings require review to determine whether cyber access co
 
 | Hypothesis | Analytical Score | Confidence |
 |------------|-----------------:|------------|
-| Laboratory-System Sabotage | 68 | MODERATE |
-| Preparation for a Cyber-Enabled Biological Attack | 60 | MODERATE |
-| Insider-Facilitated Compromise | 59 | MODERATE |
-| Biomedical Research Espionage | 54 | MODERATE |
+| Biomedical Research Espionage | 95 | HIGH |
+| Laboratory-System Sabotage | 95 | HIGH |
+| Insider-Facilitated Compromise | 70 | HIGH |
+| Preparation for a Cyber-Enabled Biological Attack | 70 | HIGH |
 
 ### Hypothesis Assessments
 
+#### Biomedical Research Espionage
+
+**Confidence:** HIGH
+
+The intrusion may be intended to collect protected biomedical, genomic, laboratory, or research intelligence.
+
 #### Laboratory-System Sabotage
 
-**Confidence:** MODERATE
+**Confidence:** HIGH
 
 The activity may be intended to alter laboratory systems, research records, operational configurations, or protected biosecurity processes.
 
-#### Preparation for a Cyber-Enabled Biological Attack
-
-**Confidence:** MODERATE
-
-The activity may represent reconnaissance, access development, control bypass, or preparation for later cyber-to-physical escalation. This hypothesis requires direct supporting evidence before escalation.
-
 #### Insider-Facilitated Compromise
 
-**Confidence:** MODERATE
+**Confidence:** HIGH
 
 A trusted employee, contractor, partner, or compromised authorized account may have facilitated access.
 
-#### Biomedical Research Espionage
+#### Preparation for a Cyber-Enabled Biological Attack
 
-**Confidence:** MODERATE
+**Confidence:** HIGH
 
-The intrusion may be intended to collect protected biomedical, genomic, laboratory, or research intelligence.
+The activity may represent reconnaissance, access development, control bypass, or preparation for later cyber-to-physical escalation. This hypothesis requires direct supporting evidence before escalation.
 
 ---
 
@@ -222,11 +236,11 @@ The intrusion may be intended to collect protected biomedical, genomic, laborato
 
 | Related Case | Classification | Severity | Link Basis |
 |--------------|----------------|----------|------------|
-| BID-2026-8272 | Research Facility Intrusion Investigation | HIGH | matching threat family |
-| BID-2026-2862 | Supply Chain Security Investigation | HIGH | matching classification |
-| BID-2026-2218 | Supply Chain Security Investigation | HIGH | matching classification |
-| BID-2026-9800 | Supply Chain Security Investigation | MODERATE | matching classification |
-| BID-2026-7336 | Cyber-Biothreat Intelligence Review | HIGH | matching threat family |
+| BID-2026-2862 | Supply Chain Security Investigation | HIGH | matching threat family |
+| BID-2026-1222 | Specimen Management Security Review | LOW | matching classification |
+| BID-2026-7240 | Biomedical Infrastructure Investigation | MODERATE | matching threat family |
+| BID-2026-5282 | Specimen Management Security Review | CRITICAL | matching classification |
+| BID-2026-1158 | Medical Device Security Assessment | HIGH | matching threat family |
 
 ---
 
@@ -236,6 +250,7 @@ The intrusion may be intended to collect protected biomedical, genomic, laborato
 - The investigation has not confirmed whether physical specimens or laboratory processes were affected.
 - The threat actor's final objective—espionage, sabotage, disruption, or attack preparation—remains under assessment.
 - Public-health consequences cannot be determined without validated biological-impact evidence.
+- 76 evidence records remain pending analyst review.
 
 ---
 
@@ -272,10 +287,10 @@ The intrusion may be intended to collect protected biomedical, genomic, laborato
 - [Command Brief](../operations/command_brief.md)
 - [Investigation Timeline](../operations/investigation_timeline.md)
 - [Evidence Chain Analysis](../evidence/evidence_chain.md)
-- [Evidence Manifest](../evidence/BID-2026-9409/evidence_manifest.json)
-- [Evidence Correlations](../evidence/BID-2026-9409/evidence_correlations.json)
-- [Chain of Custody](../evidence/BID-2026-9409/chain_of_custody.md)
-- [Forensic Summary](../evidence/BID-2026-9409/forensic_summary.md)
+- [Evidence Manifest](../evidence/BID-2026-9966/evidence_manifest.json)
+- [Evidence Correlations](../evidence/BID-2026-9966/evidence_correlations.json)
+- [Chain of Custody](../evidence/BID-2026-9966/chain_of_custody.md)
+- [Forensic Summary](../evidence/BID-2026-9966/forensic_summary.md)
 
 ---
 

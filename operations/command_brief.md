@@ -1,6 +1,6 @@
 # BioDefense Command Brief
 
-**Generated:** 2026-12-06 14:26 UTC
+**Generated:** 2026-12-07 02:36 UTC
 
 ---
 
@@ -18,29 +18,29 @@
 
 ## Active Investigation
 
-**Case ID:** BID-2026-9409
+**Case ID:** BID-2026-9966
 
-**Classification:** Supply Chain Security Investigation
+**Classification:** Specimen Management Security Review
 
 **Severity:** MODERATE
 
-**Threat Family:** Access Control Record Manipulation
+**Threat Family:** Evidence Repository Manipulation
 
-**Confidence:** 89%
+**Confidence:** 93%
 
 ---
 
 ## Investigation Summary
 
-Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
+Available evidence supports expanded review of access records, system changes, and related investigative indicators.
 
 ---
 
 ## Evidence Summary
 
-Evidence Collected: **38**
+Evidence Collected: **76**
 
-Indicators: **15**
+Indicators: **18**
 
 Priority: **ELEVATED**
 
@@ -49,10 +49,10 @@ Priority: **ELEVATED**
 ## Current Response
 
 Lead Analyst:
-**National Response Cell**
+**Joint Cyber Investigation Unit**
 
 Initial Access:
-**Exposed Remote Service**
+**Phishing**
 
 Recommended Action:
 **Verify recovery controls and prepare the final operational assessment.**
@@ -62,25 +62,25 @@ Recommended Action:
 ## Campaign Status
 
 Active Cases:
-**148**
+**149**
 
 Confirmed Intrusions:
 **21**
 
 Total Evidence:
-**101430**
+**101506**
 
 Total Indicators:
-**65216**
+**65234**
 
 ---
 
 ## Operational Highlights
 
-- 38 evidence items are associated with the active investigation.
-- 15 indicators are currently linked to the case.
+- 76 evidence items are associated with the active investigation.
+- 18 indicators are currently linked to the case.
 - Containment remains at **HIGH**.
-- Analyst confidence is **89%**.
+- Analyst confidence is **93%**.
 - Current investigation priority is **ELEVATED**.
 
 ---

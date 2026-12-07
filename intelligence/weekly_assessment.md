@@ -2,15 +2,15 @@
 
 ## Investigation Overview
 
-Case ID: BID-2026-9409
+Case ID: BID-2026-9966
 
 Operation: Coordinated Biomedical Systems Intrusion
 
-Classification: Supply Chain Security Investigation
+Classification: Specimen Management Security Review
 
-Threat Family: Access Control Record Manipulation
+Threat Family: Evidence Repository Manipulation
 
-Current Status: RESOLVED
+Current Status: Field Coordination
 
 Containment Phase: Operational Recovery
 
@@ -20,7 +20,7 @@ Containment Phase: Operational Recovery
 
 Analysts continue evaluating recovered indicators for operational significance.
 
-Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
+Available evidence supports expanded review of access records, system changes, and related investigative indicators.
 
 ---
 
@@ -30,19 +30,19 @@ Priority:
 ELEVATED
 
 Risk Score:
-63
+51
 
 Confidence:
-89%
+93%
 
 Affected Assets:
-20
+19
 
 Evidence Collected:
-38
+76
 
 Indicators Recorded:
-15
+18
 
 ---
 
@@ -56,8 +56,8 @@ Verify recovery controls and prepare the final operational assessment.
 
 Lead Investigator:
 
-National Response Cell
+Joint Cyber Investigation Unit
 
 Date:
 
-2026-11-28
+2026-12-07

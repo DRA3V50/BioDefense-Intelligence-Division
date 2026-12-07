@@ -1,19 +1,19 @@
 
 # Exposure Timeline Reconstruction
 
-## 2026-11-28
+## 2026-12-07
 
 ### Case Opened
-Case ID: BID-2026-9409
+Case ID: BID-2026-9966
 
 ### Classification
-Supply Chain Security Investigation
+Specimen Management Security Review
 
 ### Initial Assessment
-Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
+Available evidence supports expanded review of access records, system changes, and related investigative indicators.
 
 ### Current Status
-RESOLVED
+Field Coordination
 
 ### Severity
 MODERATE
