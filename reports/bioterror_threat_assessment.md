@@ -2,7 +2,7 @@
 
 ## Bioterror Threat Assessment
 
-**Generated:** 2026-12-09 00:08 UTC
+**Generated:** 2026-12-09 18:59 UTC
 
 ---
 
@@ -78,7 +78,7 @@ The active Specimen Management Security Review concerns suspected Evidence Repos
 
 **Integrity-Verified Records:** 76
 
-**Pending Analyst Review:** 37
+**Pending Analyst Review:** 24
 
 ### Priority Findings
 
