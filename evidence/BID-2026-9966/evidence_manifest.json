@@ -460,7 +460,8 @@
       "integrity_status": "Verified",
       "sha256": "fa80e70bb36d28f09436cd9de3c37e5077e0b50e8439600e218dd2b70c362e0a",
       "classification": "Specimen Management Security Review",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-09T00:08:22Z"
     },
     {
       "evidence_id": "BID-2026-9966-EV-0028",
@@ -476,7 +477,8 @@
       "integrity_status": "Verified",
       "sha256": "8f5485abbfdf795b0485712536e4d16af577de2596ca6b8dbcdd60ae5f92f9d1",
       "classification": "Specimen Management Security Review",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-09T00:08:22Z"
     },
     {
       "evidence_id": "BID-2026-9966-EV-0029",
@@ -492,7 +494,8 @@
       "integrity_status": "Verified",
       "sha256": "f86b88a9e80237d51db5ac17ab9b41e998c70b6e09dd5715e07e0e802dbcfd60",
       "classification": "Specimen Management Security Review",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-09T00:08:22Z"
     },
     {
       "evidence_id": "BID-2026-9966-EV-0030",
@@ -508,7 +511,8 @@
       "integrity_status": "Verified",
       "sha256": "fe206979c91d9e369229c2ba7fe5992b4eb59015abc4cfe8e2815612e9de0e30",
       "classification": "Specimen Management Security Review",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-09T00:08:22Z"
     },
     {
       "evidence_id": "BID-2026-9966-EV-0031",
@@ -524,7 +528,8 @@
       "integrity_status": "Verified",
       "sha256": "9318a140d1cbc111e1eaf861d84f18586b85272591a016d7b8e0f38a3de07b27",
       "classification": "Specimen Management Security Review",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-09T00:08:22Z"
     },
     {
       "evidence_id": "BID-2026-9966-EV-0032",
@@ -540,7 +545,8 @@
       "integrity_status": "Verified",
       "sha256": "20df6431108da412b47496157e443b08d823ac228a6be7914e8017cba0438453",
       "classification": "Specimen Management Security Review",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-09T00:08:22Z"
     },
     {
       "evidence_id": "BID-2026-9966-EV-0033",
@@ -556,7 +562,8 @@
       "integrity_status": "Verified",
       "sha256": "b44c20a4590da36d0d30de548e5627dea56a30131336c8e404a960cf220bb8d6",
       "classification": "Specimen Management Security Review",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-09T00:08:22Z"
     },
     {
       "evidence_id": "BID-2026-9966-EV-0034",
@@ -572,7 +579,8 @@
       "integrity_status": "Verified",
       "sha256": "55842a3fd861d3a86074f74e93f7512ef43ebc475017948ffa3a6307d7f74a01",
       "classification": "Specimen Management Security Review",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-09T00:08:22Z"
     },
     {
       "evidence_id": "BID-2026-9966-EV-0035",
@@ -588,7 +596,8 @@
       "integrity_status": "Verified",
       "sha256": "81a2c92643e3e1caaa423d56e188d0784097ad609f1c3a600d6904776148a933",
       "classification": "Specimen Management Security Review",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-09T00:08:22Z"
     },
     {
       "evidence_id": "BID-2026-9966-EV-0036",
@@ -604,7 +613,8 @@
       "integrity_status": "Verified",
       "sha256": "610ea1a0fcc35090ee8347d1913603d4ddeb1505c2ae38b605cb22c225637367",
       "classification": "Specimen Management Security Review",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-09T00:08:22Z"
     },
     {
       "evidence_id": "BID-2026-9966-EV-0037",
@@ -620,7 +630,8 @@
       "integrity_status": "Verified",
       "sha256": "48e04975d4a552cbd57fee405a1740ca8f5c96408582827d419fb3ff39bc84b4",
       "classification": "Specimen Management Security Review",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-09T00:08:22Z"
     },
     {
       "evidence_id": "BID-2026-9966-EV-0038",
@@ -636,7 +647,8 @@
       "integrity_status": "Verified",
       "sha256": "6039443dab951ef362e14667b6e29b9d89ad4550883942d6dbbadc532139c8eb",
       "classification": "Specimen Management Security Review",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-09T00:08:22Z"
     },
     {
       "evidence_id": "BID-2026-9966-EV-0039",
@@ -652,7 +664,8 @@
       "integrity_status": "Verified",
       "sha256": "234320dfb2feab7f10c61b5147a1727e792cfbf847e9a54ad0143b0104b720fd",
       "classification": "Specimen Management Security Review",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-09T00:08:22Z"
     },
     {
       "evidence_id": "BID-2026-9966-EV-0040",
@@ -1248,11 +1261,11 @@
     }
   ],
   "lifecycle_processing": {
-    "reviewed_count": 26,
+    "reviewed_count": 39,
     "total_evidence_count": 76,
     "last_review_batch_size": 13,
-    "last_reviewed_at": "2026-12-08T07:09:33Z",
+    "last_reviewed_at": "2026-12-09T00:08:22Z",
     "last_updated_by": "process_active_case_stage"
   },
-  "updated_at": "2026-12-08T07:09:33Z"
+  "updated_at": "2026-12-09T00:08:22Z"
 }

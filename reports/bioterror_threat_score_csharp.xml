@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <BioterrorThreatAssessment>
-  <GeneratedAt>2026-12-08 07:09 UTC</GeneratedAt>
+  <GeneratedAt>2026-12-09 00:08 UTC</GeneratedAt>
   <Engine>
     <Name>BioDefense C# Bioterror Threat Scoring Engine</Name>
     <Version>1.1.0</Version>
@@ -9,7 +9,7 @@
   </Engine>
   <Investigation>
     <CaseId>BID-2026-9966</CaseId>
-    <CaseRevision>4</CaseRevision>
+    <CaseRevision>5</CaseRevision>
     <CampaignId>BDC-2026-001</CampaignId>
     <Operation>Coordinated Biomedical Systems Intrusion</Operation>
     <Classification>Specimen Management Security Review</Classification>
@@ -64,7 +64,7 @@
     <EvidenceRecords>76</EvidenceRecords>
     <CorrelationRecords>76</CorrelationRecords>
     <IntegrityVerifiedRecords>76</IntegrityVerifiedRecords>
-    <PendingAnalystReview>50</PendingAnalystReview>
+    <PendingAnalystReview>37</PendingAnalystReview>
     <PriorityFindings>
       <Finding>
         <Name>Command-and-Control Communication</Name>
