@@ -58,4 +58,4 @@ Specimen Management Security Review
 ---
 
 ## Last Updated
-2026-12-09
+2026-12-10
