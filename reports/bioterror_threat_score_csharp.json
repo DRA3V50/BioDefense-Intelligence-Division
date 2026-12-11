@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10 09:35 UTC",
+  "generatedAt": "2026-12-11 06:38 UTC",
   "engine": {
     "name": "BioDefense C# Bioterror Threat Scoring Engine",
     "version": "1.1.0",
@@ -8,7 +8,7 @@
   },
   "investigation": {
     "caseId": "BID-2026-9966",
-    "caseRevision": 7,
+    "caseRevision": 9,
     "campaignId": "BDC-2026-001",
     "operation": "Coordinated Biomedical Systems Intrusion",
     "classification": "Specimen Management Security Review",
@@ -63,7 +63,7 @@
     "evidenceRecords": 76,
     "correlationRecords": 76,
     "integrityVerifiedRecords": 76,
-    "pendingAnalystReview": 11,
+    "pendingAnalystReview": 0,
     "priorityFindings": [
       {
         "finding": "Command-and-Control Communication",
