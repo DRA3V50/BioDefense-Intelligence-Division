@@ -147,8 +147,8 @@
         {
             "name": "Evidence Repository Manipulation",
             "first_seen": "2026-08-03",
-            "last_seen": "2026-12-11",
-            "cases": 25,
+            "last_seen": "2026-12-12",
+            "cases": 26,
             "severity": "MODERATE",
             "confidence": 93
         },
