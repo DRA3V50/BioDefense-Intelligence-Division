@@ -81,7 +81,15 @@
       "source_event_id": "BID-2026-9966-EVT-0010",
       "event_type": "CORRELATION_VALIDATION_PROGRESS",
       "source": "derived_case_event"
+    },
+    {
+      "case_id": "BID-2026-9966",
+      "timestamp": "2026-12-13T05:15:37Z",
+      "value": 58,
+      "source_event_id": "BID-2026-9966-EVT-0011",
+      "event_type": "CORRELATION_VALIDATION_PROGRESS",
+      "source": "derived_case_event"
     }
   ],
-  "updated_at": "2026-12-12T06:37:36Z"
+  "updated_at": "2026-12-13T05:15:37Z"
 }
