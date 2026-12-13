@@ -144,7 +144,33 @@
       "zone": "Secure Laboratory",
       "intensity": 58,
       "idempotency_key": "correlation-validation-52-of-76"
+    },
+    {
+      "event_id": "BID-2026-9966-EVT-0012",
+      "case_id": "BID-2026-9966",
+      "sequence": 12,
+      "timestamp": "2026-12-13T19:57:55Z",
+      "event_type": "CORRELATION_VALIDATION_PROGRESS",
+      "message": "Correlation validation progress: 76/76 validated",
+      "severity": "MODERATE",
+      "source": "process_active_case_stage",
+      "zone": "Secure Laboratory",
+      "intensity": 58,
+      "idempotency_key": "correlation-validation-76-of-76"
+    },
+    {
+      "event_id": "BID-2026-9966-EVT-0013",
+      "case_id": "BID-2026-9966",
+      "sequence": 13,
+      "timestamp": "2026-12-13T19:57:55Z",
+      "event_type": "WORKFLOW_STAGE_CHANGED",
+      "message": "Workflow advanced to ASSESSMENT: all correlations are validated against evidence.",
+      "severity": "MODERATE",
+      "source": "case_lifecycle",
+      "zone": "Secure Laboratory",
+      "intensity": 70,
+      "idempotency_key": "revision-13-WORKFLOW_STAGE_CHANGED"
     }
   ],
-  "updated_at": "2026-12-13T05:15:37Z"
+  "updated_at": "2026-12-13T19:57:55Z"
 }
