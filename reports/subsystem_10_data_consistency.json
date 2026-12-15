@@ -106,7 +106,7 @@
     "BID-2026-9966-EV-0075",
     "BID-2026-9966-EV-0076"
   ],
-  "current_stage": "ASSESSMENT",
+  "current_stage": "PROBLEM_REVIEW",
   "deployed_png_metadata": {
     "dimensions": [
       1727,
@@ -114,7 +114,7 @@
     ],
     "format": "PNG"
   },
-  "event_count": 14,
+  "event_count": 15,
   "event_ids": [
     "BID-2026-9966-EVT-0001",
     "BID-2026-9966-EVT-0002",
@@ -129,7 +129,8 @@
     "BID-2026-9966-EVT-0011",
     "BID-2026-9966-EVT-0012",
     "BID-2026-9966-EVT-0013",
-    "BID-2026-9966-EVT-0014"
+    "BID-2026-9966-EVT-0014",
+    "BID-2026-9966-EVT-0015"
   ],
   "evidence_count": 76,
   "evidence_ids": [
@@ -228,7 +229,7 @@
   "lifecycle_status": "ACTIVE",
   "priority": "ELEVATED",
   "renderer_consistency": {
-    "anomaly_history_samples": 14,
+    "anomaly_history_samples": 15,
     "authoritative_source_map": {
       "campaign_id": "dashboard.shared.campaign_id / operation_context.campaign_id",
       "case_id": "dashboard.shared.case_id",
@@ -250,8 +251,8 @@
     "canonical_threat_classification": "ELEVATED",
     "case_id": "BID-2026-9966",
     "correlation_count_derived_from_relationships": 76,
-    "current_stage": "ASSESSMENT",
-    "event_intensity_samples": 14,
+    "current_stage": "PROBLEM_REVIEW",
+    "event_intensity_samples": 15,
     "evidence_count": 76,
     "feed_event_case_ids_match": true,
     "integration_count_derived_from_persisted_sources": 3,
@@ -299,31 +300,31 @@
       "state_revision": true,
       "updated_at": true
     },
-    "state_revision": 14,
+    "state_revision": 15,
     "subsystem_06_display_level": "MEDIUM",
     "system_status_source": "SIMULATED",
     "threat_score": 46,
-    "updated_at": "2026-12-14T09:33:03Z"
+    "updated_at": "2026-12-15T10:50:59Z"
   },
   "schema_version": 1,
   "severity": "MODERATE",
   "source_hashes": {
-    "active_case": "1ddd63e72257ede1103bc64c0d9b64953b84119daeb3ae14164a7c8e9b486a91",
-    "active_operation": "efb08e5605b31d3df15140ca9bb129c627a8b39ff2b1400b62ed667c1c552022",
-    "anomaly_history": "2ddbdf959102eab2125a5cfe2f4f987bbae5e3d48380f85bf970c86851fec9b3",
-    "candidate_gif": "5bb5a4f4fefaaf9242e8864870e1043aa7b3e382f1091c01bd7838ad9d5ce7ee",
-    "candidate_png": "77cb693c468c269c4416dae3ca924231cc4631b56c601fb2e91759b651c1bdb8",
-    "candidate_qc": "b383a322cdc75b37f68ed6a74d70c84a4d85360f3d77091a7b23cedc9e8efcbb",
-    "csharp_report": "5d61750be16e2e3612dc08e4276bcfeaaff08d0508346f50b54a99312130e4c2",
-    "events": "040c081ce57d1f0bfb1d1765d7c5038467fc262433bd6809b7aeb98195b0673d",
+    "active_case": "da6dff9b8f0abd7b5b5adbf637ce26a3494193e49cc71bbac698c0b50d5beae2",
+    "active_operation": "121fa5616ea54693aab3246fbe50176ef86a1cb300b3cd67aad559d7e3e61447",
+    "anomaly_history": "5b16d79116ec975c4612871e620056bdaee5864afd763bea3749bfb91cb32612",
+    "candidate_gif": "111fca05bcc6855f80efabdae9fe79672d4b4eba3fabb784a34c53c0f4afc86e",
+    "candidate_png": "79d617d5349cc8110d41340695a64510fe1702683529d772600d6ab7f1f94e75",
+    "candidate_qc": "22caf7cdfe3eb49548f8b70381c124a1b434289a9d597aae589ac47368fe1037",
+    "csharp_report": "44e25762f8431ba142995163b83f112607ad283af7e70b001e7c1df2dd001b0a",
+    "events": "13c0724e23998d0df3866c8d301eb05fd3d8618e2a632f4e07cd324448978a49",
     "evidence_correlations": "cb2731a9c2b02ac6f0f3265d5b2306c938cbbb5a1db37a70a34e02489c01f2af",
     "evidence_manifest": "8c69ae1a0561e56dbd118d3ca4e44160c16939de4e4671654d8c00c7166d3dac",
-    "production_gif": "5bb5a4f4fefaaf9242e8864870e1043aa7b3e382f1091c01bd7838ad9d5ce7ee",
-    "production_png": "77cb693c468c269c4416dae3ca924231cc4631b56c601fb2e91759b651c1bdb8",
-    "relationships": "aee8fae4baa01be1298e88a90cb23837ceea9ce3ff62d2b4f63d7380af6f347c",
-    "system_status": "1ea66423c4cb9a25d8affc7f58b1e19e00d7bb2e117e0e52cc9b63d47948b936",
-    "threat_history": "9dba6cff41be4efe809c50722726fe2396d8b3c6f07dcd32872ff7ae89c056d9"
+    "production_gif": "111fca05bcc6855f80efabdae9fe79672d4b4eba3fabb784a34c53c0f4afc86e",
+    "production_png": "79d617d5349cc8110d41340695a64510fe1702683529d772600d6ab7f1f94e75",
+    "relationships": "f202954fbd5aae5ab3717d7940cb8e4dfaed0c8ec3c801be39bceb8cbd68ab52",
+    "system_status": "475c7a6285bd5188f80b24ed07b630dd2a041d1f6a09388809a4177527690c21",
+    "threat_history": "a56d100137d6b77a5a4c9346c32bd9cf79b79fafc4d3336c92496121246fc648"
   },
-  "state_revision": 14,
+  "state_revision": 15,
   "threat_score": 46
 }
