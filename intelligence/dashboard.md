@@ -9,7 +9,7 @@
 | Classification | Specimen Management Security Review |
 | Threat Family | Evidence Repository Manipulation |
 | Severity | MODERATE |
-| Status | Field Coordination |
+| Status | RESOLVED |
 | Phase | Operational Recovery |
 
 ---

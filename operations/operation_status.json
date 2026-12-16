@@ -3,8 +3,8 @@
     "operation": "Coordinated Biomedical Systems Intrusion",
     "campaign_phase": "Operational Recovery",
     "total_cases": 156,
-    "active_cases": 149,
-    "closed_cases": 7,
+    "active_cases": 148,
+    "closed_cases": 8,
     "low_cases": 33,
     "moderate_cases": 54,
     "high_cases": 48,
@@ -16,5 +16,5 @@
     "ioc_count": 65234,
     "containment_level": "HIGH",
     "average_confidence": 89.7,
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-16"
 }

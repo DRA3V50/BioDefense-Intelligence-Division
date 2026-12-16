@@ -13,7 +13,7 @@ Specimen Management Security Review
 Available evidence supports expanded review of access records, system changes, and related investigative indicators.
 
 ### Current Status
-Field Coordination
+RESOLVED
 
 ### Severity
 MODERATE
