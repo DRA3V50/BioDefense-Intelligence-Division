@@ -2,45 +2,45 @@
 
 ## Bioterror Threat Assessment
 
-**Generated:** 2026-12-16 06:41 UTC
+**Generated:** 2026-12-16 21:44 UTC
 
 ---
 
 ## Active Investigation
 
-**Case ID:** BID-2026-9966
+**Case ID:** BID-2026-7605
 
 **Campaign ID:** BDC-2026-001
 
 **Operation:** Coordinated Biomedical Systems Intrusion
 
-**Classification:** Specimen Management Security Review
+**Classification:** Biocontainment Network Investigation
 
-**Threat Family:** Evidence Repository Manipulation
+**Threat Family:** Medical Device Communications Interference
 
-**Severity:** MODERATE
+**Severity:** CRITICAL
 
-**Priority:** ELEVATED
+**Priority:** CRITICAL
 
-**Risk Score:** 51
+**Risk Score:** 89
 
-**Assessment Confidence:** 93%
+**Assessment Confidence:** 91%
 
 **Containment Phase:** Operational Recovery
 
-**Affected Platform:** Federal Investigation Network
+**Affected Platform:** Protected Research Network
 
-**Affected Assets:** 19
+**Affected Assets:** 58
 
 ---
 
 ## Executive Assessment
 
-The active Specimen Management Security Review concerns suspected Evidence Repository Manipulation. The calculated overall bioterror threat score is **87/100 (CRITICAL)**. The strongest risk drivers are threat actor intent, threat actor capability, biological target value. This assessment supports defensive prioritization and investigative planning; it does not establish that a biological agent was released or that a physical bioterror event occurred.
+The active Biocontainment Network Investigation concerns suspected Medical Device Communications Interference. The calculated overall bioterror threat score is **99/100 (CRITICAL)**. The strongest risk drivers are threat actor intent, threat actor capability, biological target value. This assessment supports defensive prioritization and investigative planning; it does not establish that a biological agent was released or that a physical bioterror event occurred.
 
 **Overall Bioterror Threat Level:** CRITICAL
 
-**Overall Bioterror Threat Score:** 87/100
+**Overall Bioterror Threat Score:** 99/100
 
 ---
 
@@ -51,17 +51,17 @@ The active Specimen Management Security Review concerns suspected Evidence Repos
 | Threat Actor Intent | 100/100 | CRITICAL |
 | Threat Actor Capability | 100/100 | CRITICAL |
 | Biological Target Value | 100/100 | CRITICAL |
-| Laboratory and Specimen Impact | 91/100 | CRITICAL |
-| Public-Health Risk | 70/100 | HIGH |
-| Cyber-to-Physical Escalation | 87/100 | CRITICAL |
-| Attribution Confidence | 86/100 | HIGH |
-| Containment Confidence | 97/100 | HIGH |
+| Laboratory and Specimen Impact | 100/100 | CRITICAL |
+| Public-Health Risk | 100/100 | CRITICAL |
+| Cyber-to-Physical Escalation | 100/100 | CRITICAL |
+| Attribution Confidence | 95/100 | HIGH |
+| Containment Confidence | 96/100 | HIGH |
 
 ---
 
 ## Key Intelligence Judgments
 
-- The investigation currently centers on **Evidence Repository Manipulation**.
+- The investigation currently centers on **Medical Device Communications Interference**.
 - The targeted environment has high intelligence or operational value because it supports protected laboratory, biomedical, genomic, or specimen-related activity.
 - The available evidence indicates a capable actor with access sufficient to affect multiple cyber-biosecurity systems or data sources.
 - The evidence supports elevated public-health review, but direct biological impact still requires validated non-cyber evidence.
@@ -72,28 +72,28 @@ The active Specimen Management Security Review concerns suspected Evidence Repos
 
 ## Evidence Basis
 
-**Evidence Records Reviewed:** 76
+**Evidence Records Reviewed:** 286
 
-**Correlation Records Reviewed:** 76
+**Correlation Records Reviewed:** 286
 
-**Integrity-Verified Records:** 76
+**Integrity-Verified Records:** 286
 
-**Pending Analyst Review:** 0
+**Pending Analyst Review:** 286
 
 ### Priority Findings
 
-- **Command-and-Control Communication:** 15
-- **Laboratory System Modification:** 8
-- **Research Data Integrity Anomaly:** 8
-- **Analyst Intelligence Assessment:** 8
-- **Research Workstation Compromise:** 8
-- **Credential Misuse:** 8
-- **Suspicious Network Activity:** 5
-- **Containment Verification:** 4
-- **Known Threat Actor Indicator:** 3
-- **Laboratory Information System Anomaly:** 3
-- **Unauthorized Facility Access:** 3
-- **Biosecurity Policy Violation:** 3
+- **Analyst Intelligence Assessment:** 31
+- **Research Data Integrity Anomaly:** 30
+- **Known Threat Actor Indicator:** 28
+- **Biosecurity Policy Violation:** 27
+- **Containment Verification:** 26
+- **Laboratory System Modification:** 24
+- **Research Workstation Compromise:** 23
+- **Command-and-Control Communication:** 22
+- **Laboratory Information System Anomaly:** 21
+- **Suspicious Network Activity:** 21
+- **Credential Misuse:** 17
+- **Unauthorized Facility Access:** 16
 
 ---
 
@@ -111,7 +111,7 @@ The intent and capability scores are analytical estimates derived from the activ
 
 **Biological Target Value:** 100/100 (CRITICAL)
 
-**Laboratory and Specimen Impact:** 91/100 (CRITICAL)
+**Laboratory and Specimen Impact:** 100/100 (CRITICAL)
 
 Analysts should determine whether cyber activity affected protected research records, genomic information, laboratory configurations, specimen-tracking systems, or operational biosecurity controls.
 
@@ -119,9 +119,9 @@ Analysts should determine whether cyber activity affected protected research rec
 
 ## Public-Health and Cyber-to-Physical Risk
 
-**Public-Health Risk:** 70/100 (HIGH)
+**Public-Health Risk:** 100/100 (CRITICAL)
 
-**Cyber-to-Physical Escalation:** 87/100 (CRITICAL)
+**Cyber-to-Physical Escalation:** 100/100 (CRITICAL)
 
 No conclusion regarding biological-agent release, specimen compromise, or public-health impact should be made unless it is directly supported by validated evidence.
 
@@ -129,9 +129,9 @@ No conclusion regarding biological-agent release, specimen compromise, or public
 
 ## Attribution and Containment Confidence
 
-**Attribution Confidence:** 86/100 (HIGH)
+**Attribution Confidence:** 95/100 (HIGH)
 
-**Containment Confidence:** 97/100 (HIGH)
+**Containment Confidence:** 96/100 (HIGH)
 
 Attribution and containment confidence should be reassessed as additional evidence is reviewed and recovery controls are validated.
 
@@ -156,10 +156,10 @@ Attribution and containment confidence should be reassessed as additional eviden
 - [Command Brief](../operations/command_brief.md)
 - [Investigation Timeline](../operations/investigation_timeline.md)
 - [Evidence Chain Analysis](../evidence/evidence_chain.md)
-- [Evidence Manifest](../evidence/BID-2026-9966/evidence_manifest.json)
-- [Evidence Correlations](../evidence/BID-2026-9966/evidence_correlations.json)
-- [Chain of Custody](../evidence/BID-2026-9966/chain_of_custody.md)
-- [Forensic Summary](../evidence/BID-2026-9966/forensic_summary.md)
+- [Evidence Manifest](../evidence/BID-2026-7605/evidence_manifest.json)
+- [Evidence Correlations](../evidence/BID-2026-7605/evidence_correlations.json)
+- [Chain of Custody](../evidence/BID-2026-7605/chain_of_custody.md)
+- [Forensic Summary](../evidence/BID-2026-7605/forensic_summary.md)
 
 ---
 

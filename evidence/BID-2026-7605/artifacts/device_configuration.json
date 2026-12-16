@@ -1,0 +1,12 @@
+{
+  "case_id": "BID-2026-7605",
+  "artifact_type": "Laboratory System Configuration",
+  "generated_at": "2026-12-16T21:44:40Z",
+  "platform": "Protected Research Network",
+  "vendor": "VMware",
+  "device": "Evidence Repository",
+  "baseline_version": "3.4.7",
+  "zone": "Evidence Network",
+  "security_state": "Under Investigation",
+  "configuration_integrity": "Pending Analyst Validation"
+}

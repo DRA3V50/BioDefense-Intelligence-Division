@@ -1,21 +1,21 @@
 
 # Exposure Timeline Reconstruction
 
-## 2026-12-07
+## 2026-12-16
 
 ### Case Opened
-Case ID: BID-2026-9966
+Case ID: BID-2026-7605
 
 ### Classification
-Specimen Management Security Review
+Biocontainment Network Investigation
 
 ### Initial Assessment
-Available evidence supports expanded review of access records, system changes, and related investigative indicators.
+Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
 
 ### Current Status
-RESOLVED
+Evidence Collection
 
 ### Severity
-MODERATE
+CRITICAL
 
 ---

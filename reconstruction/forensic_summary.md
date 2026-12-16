@@ -4,12 +4,12 @@
 
 | Item | Value |
 |------|-------|
-| Case ID | BID-2026-9966 |
+| Case ID | BID-2026-7605 |
 | Operation | Coordinated Biomedical Systems Intrusion |
-| Classification | Specimen Management Security Review |
-| Threat Family | Evidence Repository Manipulation |
-| Severity | MODERATE |
-| Status | RESOLVED |
+| Classification | Biocontainment Network Investigation |
+| Threat Family | Medical Device Communications Interference |
+| Severity | CRITICAL |
+| Status | Evidence Collection |
 
 ---
 
@@ -17,10 +17,10 @@
 
 | Property | Value |
 |----------|-------|
-| Platform | Federal Investigation Network |
-| Device | Access Control Server |
-| Vendor | Palo Alto Networks |
-| Security Zone | Secure Laboratory |
+| Platform | Protected Research Network |
+| Device | Evidence Repository |
+| Vendor | VMware |
+| Security Zone | Evidence Network |
 
 ---
 
@@ -28,23 +28,23 @@
 
 | Metric | Value |
 |--------|------:|
-| Risk Score | 51 |
-| Confidence | 93% |
-| Evidence Collected | 76 |
-| Indicators Identified | 18 |
-| Affected Assets | 19 |
+| Risk Score | 89 |
+| Confidence | 91% |
+| Evidence Collected | 286 |
+| Indicators Identified | 67 |
+| Affected Assets | 58 |
 
 ---
 
 # Lead Investigator
 
-**Joint Cyber Investigation Unit**
+**Analyst Team Delta**
 
 ---
 
 # Executive Assessment
 
-Available evidence supports expanded review of access records, system changes, and related investigative indicators.
+Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
 
 ---
 
@@ -85,11 +85,11 @@ Current Phase:
 
 Current Status:
 
-**RESOLVED**
+**Evidence Collection**
 
 Priority:
 
-**ELEVATED**
+**CRITICAL**
 
 Recommended Action:
 

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "case_id": "BID-2026-7605",
+  "state_revision": 2,
+  "nodes": [
+    {
+      "node_id": "case:BID-2026-7605",
+      "node_type": "case",
+      "label": "BID-2026-7605"
+    },
+    {
+      "node_id": "campaign:BDC-2026-001",
+      "node_type": "campaign",
+      "label": "BDC-2026-001"
+    },
+    {
+      "node_id": "platform:Protected Research Network",
+      "node_type": "platform",
+      "label": "Protected Research Network"
+    },
+    {
+      "node_id": "zone:Evidence Network",
+      "node_type": "network_zone",
+      "label": "Evidence Network"
+    },
+    {
+      "node_id": "evidence:BID-2026-7605",
+      "node_type": "evidence_collection",
+      "label": "Evidence Collection"
+    },
+    {
+      "node_id": "correlations:BID-2026-7605",
+      "node_type": "correlation_set",
+      "label": "Evidence Correlations"
+    },
+    {
+      "node_id": "threat:BID-2026-7605",
+      "node_type": "threat_assessment",
+      "label": "C# Threat Assessment"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "BID-2026-7605-REL-1e01eac54e395fcb",
+      "case_id": "BID-2026-7605",
+      "source": "case:BID-2026-7605",
+      "target": "campaign:BDC-2026-001",
+      "relationship_type": "BELONGS_TO",
+      "attributes": {}
+    },
+    {
+      "relationship_id": "BID-2026-7605-REL-d5e25990ac821066",
+      "case_id": "BID-2026-7605",
+      "source": "case:BID-2026-7605",
+      "target": "platform:Protected Research Network",
+      "relationship_type": "AFFECTS_PLATFORM",
+      "attributes": {}
+    },
+    {
+      "relationship_id": "BID-2026-7605-REL-a9bbcf364aad46b6",
+      "case_id": "BID-2026-7605",
+      "source": "case:BID-2026-7605",
+      "target": "zone:Evidence Network",
+      "relationship_type": "OBSERVED_IN_ZONE",
+      "attributes": {}
+    },
+    {
+      "relationship_id": "BID-2026-7605-REL-0276824423a4d923",
+      "case_id": "BID-2026-7605",
+      "source": "case:BID-2026-7605",
+      "target": "evidence:BID-2026-7605",
+      "relationship_type": "HAS_EVIDENCE",
+      "attributes": {
+        "count": 286
+      }
+    },
+    {
+      "relationship_id": "BID-2026-7605-REL-d8fff09418bc72d2",
+      "case_id": "BID-2026-7605",
+      "source": "case:BID-2026-7605",
+      "target": "correlations:BID-2026-7605",
+      "relationship_type": "HAS_CORRELATIONS",
+      "attributes": {
+        "count": 286
+      }
+    },
+    {
+      "relationship_id": "BID-2026-7605-REL-480047e97c292569",
+      "case_id": "BID-2026-7605",
+      "source": "case:BID-2026-7605",
+      "target": "threat:BID-2026-7605",
+      "relationship_type": "HAS_THREAT_ASSESSMENT",
+      "attributes": {
+        "score": 81,
+        "classification": "HIGH"
+      }
+    }
+  ],
+  "source_fingerprint": "33219ce79f1dabee3074c79b4f3af78b3bd4214a0bd984f7a8cd5c763db0cf5a",
+  "updated_at": "2026-12-16T21:44:54Z"
+}

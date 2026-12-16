@@ -1,47 +1,47 @@
 # Threat Actor Intelligence Profile
 
 ## Threat Designation
-Evidence Repository Manipulation
+Medical Device Communications Interference
 
 ---
 
 ## Primary Alias
-Project Chimera
+Genome Phantom
 
 ---
 
 ## Attribution
-Unattributed
+Unknown
 
 ---
 
 ## Observed Motivation
-Strategic Intelligence Collection
+Disruption of Biosecurity Operations
 
 ---
 
 ## Operational Sophistication
-Nation-State Level
+Advanced
 
 ---
 
 ## Confidence
-93%
+91%
 
 ---
 
 ## Observed Techniques
-- Phishing
-- Biosecurity System Tampering
-- Encrypted Data Staging
-- Laboratory Network Reconnaissance
+- Web Application Exploitation
 - Laboratory Data Manipulation
-- Credential Abuse
+- Lateral Movement
+- Concealed Internal Movement
+- Privilege Escalation
+- Command and Control
 
 ---
 
 ## Reviewing Analyst
-Joint Cyber Investigation Unit
+Analyst Team Delta
 
 **Analyst Note:** Pattern of access suggests familiarity with internal lab procedures.
 
@@ -53,7 +53,7 @@ Coordinated Biomedical Systems Intrusion
 ---
 
 ## Primary Target
-Specimen Management Security Review
+Biocontainment Network Investigation
 
 ---
 

@@ -3,60 +3,60 @@
 ## Current Investigation
 
 Case ID:
-BID-2026-9966
+BID-2026-7605
 
 Operation:
 Coordinated Biomedical Systems Intrusion
 
 Classification:
-Specimen Management Security Review
+Biocontainment Network Investigation
 
 Threat Family:
-Evidence Repository Manipulation
+Medical Device Communications Interference
 
 Current Phase:
 Operational Recovery
 
 Status:
-RESOLVED
+Evidence Collection
 
 ---
 
 ## Protected Environment
 
 Platform:
-Federal Investigation Network
+Protected Research Network
 
 Device:
-Access Control Server
+Evidence Repository
 
 Vendor:
-Palo Alto Networks
+VMware
 
 Security Zone:
-Secure Laboratory
+Evidence Network
 
 ---
 
 ## Investigation Metrics
 
 Investigations Recorded:
-156
+157
 
 Evidence Collected:
-76
+286
 
 Indicators Identified:
-18
+67
 
 Affected Assets:
-19
+58
 
 Confidence:
-93%
+91%
 
 Risk Score:
-51
+89
 
 ---
 

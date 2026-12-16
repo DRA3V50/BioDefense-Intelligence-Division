@@ -2,7 +2,7 @@
 
 ## Cyber-Biothreat Investigation Report
 
-**Generated:** 2026-12-16 06:43 UTC
+**Generated:** 2026-12-16 21:46 UTC
 
 ---
 
@@ -12,39 +12,39 @@
 
 **Campaign ID:** BDC-2026-001
 
-**Case ID:** BID-2026-9966
+**Case ID:** BID-2026-7605
 
-**Case Status:** RESOLVED
+**Case Status:** Evidence Collection
 
-**Priority:** ELEVATED
+**Priority:** CRITICAL
 
-**Risk Score:** 51
+**Risk Score:** 89
 
-**Affected Platform:** Federal Investigation Network
+**Affected Platform:** Protected Research Network
 
-**Affected Assets:** 19
+**Affected Assets:** 58
 
-**Initial Access:** Phishing
+**Initial Access:** Web Application Exploitation
 
-**Lead Analyst:** Joint Cyber Investigation Unit
+**Lead Analyst:** Analyst Team Delta
 
-**Classification:** Specimen Management Security Review
+**Classification:** Biocontainment Network Investigation
 
 ---
 
 ## Executive Summary
 
-Available evidence supports expanded review of access records, system changes, and related investigative indicators.
+Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
 
 ---
 
 ## Cyber-Biothreat Assessment
 
-**Threat Severity:** MODERATE
+**Threat Severity:** CRITICAL
 
-**Threat Family:** Evidence Repository Manipulation
+**Threat Family:** Medical Device Communications Interference
 
-**Assessment Confidence:** 93%
+**Assessment Confidence:** 91%
 
 **Containment Status:** Operational Recovery
 
@@ -54,9 +54,9 @@ The investigation evaluates whether cyber activity affected biological research,
 
 ## Evidence Summary
 
-**Evidence Records:** 76
+**Evidence Records:** 286
 
-**Correlation Records:** 76
+**Correlation Records:** 286
 
 **Evidence Integrity:** Verified
 
@@ -89,7 +89,7 @@ No conclusion regarding biological material release should be made unless it is 
 
 ## Analyst Assessment
 
-Available evidence supports expanded review of access records, system changes, and related investigative indicators.
+Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
 
 The current assessment remains subject to revision as evidence is validated, correlated, and reviewed for attribution.
 
@@ -117,10 +117,10 @@ The current assessment remains subject to revision as evidence is validated, cor
 - [Command Brief](../operations/command_brief.md) — Available
 - [Investigation Timeline](../operations/investigation_timeline.md) — Available
 - [Evidence Chain Analysis](../evidence/evidence_chain.md) — Available
-- [Evidence Manifest](../evidence/BID-2026-9966/evidence_manifest.json) — Available
-- [Evidence Correlations](../evidence/BID-2026-9966/evidence_correlations.json) — Available
-- [Chain of Custody](../evidence/BID-2026-9966/chain_of_custody.md) — Available
-- [Forensic Summary](../evidence/BID-2026-9966/forensic_summary.md) — Available
+- [Evidence Manifest](../evidence/BID-2026-7605/evidence_manifest.json) — Available
+- [Evidence Correlations](../evidence/BID-2026-7605/evidence_correlations.json) — Available
+- [Chain of Custody](../evidence/BID-2026-7605/chain_of_custody.md) — Available
+- [Forensic Summary](../evidence/BID-2026-7605/forensic_summary.md) — Available
 
 ---
 

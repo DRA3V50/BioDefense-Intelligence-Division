@@ -3,38 +3,38 @@
 ## Investigation
 
 Case ID:
-BID-2026-9966
+BID-2026-7605
 
 Operation:
 Coordinated Biomedical Systems Intrusion
 
 Classification:
-Specimen Management Security Review
+Biocontainment Network Investigation
 
 Threat Family:
-Evidence Repository Manipulation
+Medical Device Communications Interference
 
 ---
 
 ## Protected Asset
 
 Facility:
-National Pathogen Research Facility
+Advanced Genome Security Laboratory
 
 Platform:
-Federal Investigation Network
+Protected Research Network
 
 Device:
-Access Control Server
+Evidence Repository
 
 Vendor:
-Palo Alto Networks
+VMware
 
 Operating System:
 Hardened Research Appliance OS
 
 Security Zone:
-Secure Laboratory
+Evidence Network
 
 ---
 
@@ -44,20 +44,20 @@ Current Phase:
 Operational Recovery
 
 Status:
-Under Forensic Preservation
+Active Investigation
 
 Priority:
-ELEVATED
+CRITICAL
 
 Confidence:
-93%
+91%
 
 ---
 
 ## Analyst Assessment
 
 Lead Analyst:
-Joint Cyber Investigation Unit
+Analyst Team Delta
 
 Recommended Action:
 Verify recovery controls and prepare the final operational assessment.

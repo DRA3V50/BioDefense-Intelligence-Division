@@ -1,6 +1,6 @@
 # BioDefense Command Brief
 
-**Generated:** 2026-12-16 06:41 UTC
+**Generated:** 2026-12-16 21:44 UTC
 
 ---
 
@@ -12,47 +12,47 @@
 
 **Campaign Phase:** Operational Recovery
 
-**Containment Level:** HIGH
+**Containment Level:** CRITICAL
 
 ---
 
 ## Active Investigation
 
-**Case ID:** BID-2026-9966
+**Case ID:** BID-2026-7605
 
-**Classification:** Specimen Management Security Review
+**Classification:** Biocontainment Network Investigation
 
-**Severity:** MODERATE
+**Severity:** CRITICAL
 
-**Threat Family:** Evidence Repository Manipulation
+**Threat Family:** Medical Device Communications Interference
 
-**Confidence:** 93%
+**Confidence:** 91%
 
 ---
 
 ## Investigation Summary
 
-Available evidence supports expanded review of access records, system changes, and related investigative indicators.
+Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
 
 ---
 
 ## Evidence Summary
 
-Evidence Collected: **76**
+Evidence Collected: **286**
 
-Indicators: **18**
+Indicators: **67**
 
-Priority: **ELEVATED**
+Priority: **CRITICAL**
 
 ---
 
 ## Current Response
 
 Lead Analyst:
-**Joint Cyber Investigation Unit**
+**Analyst Team Delta**
 
 Initial Access:
-**Phishing**
+**Web Application Exploitation**
 
 Recommended Action:
 **Verify recovery controls and prepare the final operational assessment.**
@@ -62,26 +62,26 @@ Recommended Action:
 ## Campaign Status
 
 Active Cases:
-**148**
+**149**
 
 Confirmed Intrusions:
-**21**
+**22**
 
 Total Evidence:
-**101506**
+**101792**
 
 Total Indicators:
-**65234**
+**65301**
 
 ---
 
 ## Operational Highlights
 
-- 76 evidence items are associated with the active investigation.
-- 18 indicators are currently linked to the case.
-- Containment remains at **HIGH**.
-- Analyst confidence is **93%**.
-- Current investigation priority is **ELEVATED**.
+- 286 evidence items are associated with the active investigation.
+- 67 indicators are currently linked to the case.
+- Containment remains at **CRITICAL**.
+- Analyst confidence is **91%**.
+- Current investigation priority is **CRITICAL**.
 
 ---
 

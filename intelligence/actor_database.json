@@ -131,10 +131,10 @@
         {
             "name": "Medical Device Communications Interference",
             "first_seen": "2026-08-03",
-            "last_seen": "2026-10-31",
-            "cases": 46,
-            "severity": "HIGH",
-            "confidence": 86
+            "last_seen": "2026-12-16",
+            "cases": 47,
+            "severity": "CRITICAL",
+            "confidence": 91
         },
         {
             "name": "Clinical Research Data Manipulation",

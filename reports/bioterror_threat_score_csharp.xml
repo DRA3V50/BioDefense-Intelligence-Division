@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <BioterrorThreatAssessment>
-  <GeneratedAt>2026-12-16 06:41 UTC</GeneratedAt>
+  <GeneratedAt>2026-12-16 21:44 UTC</GeneratedAt>
   <Engine>
     <Name>BioDefense C# Bioterror Threat Scoring Engine</Name>
     <Version>1.1.0</Version>
@@ -8,111 +8,111 @@
     <ScoringModel>Risk-Anchored Saturating Evidence Model</ScoringModel>
   </Engine>
   <Investigation>
-    <CaseId>BID-2026-9966</CaseId>
-    <CaseRevision>18</CaseRevision>
+    <CaseId>BID-2026-7605</CaseId>
+    <CaseRevision>2</CaseRevision>
     <CampaignId>BDC-2026-001</CampaignId>
     <Operation>Coordinated Biomedical Systems Intrusion</Operation>
-    <Classification>Specimen Management Security Review</Classification>
-    <ThreatFamily>Evidence Repository Manipulation</ThreatFamily>
-    <Severity>MODERATE</Severity>
-    <Priority>ELEVATED</Priority>
-    <RiskScore>51</RiskScore>
-    <Confidence>93</Confidence>
+    <Classification>Biocontainment Network Investigation</Classification>
+    <ThreatFamily>Medical Device Communications Interference</ThreatFamily>
+    <Severity>CRITICAL</Severity>
+    <Priority>CRITICAL</Priority>
+    <RiskScore>89</RiskScore>
+    <Confidence>91</Confidence>
     <ContainmentPhase>Operational Recovery</ContainmentPhase>
-    <AffectedPlatform>Federal Investigation Network</AffectedPlatform>
-    <AffectedAssets>19</AffectedAssets>
+    <AffectedPlatform>Protected Research Network</AffectedPlatform>
+    <AffectedAssets>58</AffectedAssets>
   </Investigation>
   <Assessment>
-    <OverallScore>46</OverallScore>
-    <OverallLevel>ELEVATED</OverallLevel>
+    <OverallScore>81</OverallScore>
+    <OverallLevel>HIGH</OverallLevel>
     <Dimensions>
       <Dimension Name="ThreatActorIntent">
-        <Score>38</Score>
-        <Level>GUARDED</Level>
+        <Score>76</Score>
+        <Level>HIGH</Level>
       </Dimension>
       <Dimension Name="ThreatActorCapability">
-        <Score>41</Score>
-        <Level>GUARDED</Level>
+        <Score>71</Score>
+        <Level>HIGH</Level>
       </Dimension>
       <Dimension Name="BiologicalTargetValue">
-        <Score>35</Score>
-        <Level>GUARDED</Level>
+        <Score>71</Score>
+        <Level>HIGH</Level>
       </Dimension>
       <Dimension Name="LaboratoryAndSpecimenImpact">
-        <Score>35</Score>
-        <Level>GUARDED</Level>
+        <Score>72</Score>
+        <Level>HIGH</Level>
       </Dimension>
       <Dimension Name="PublicHealthRisk">
-        <Score>36</Score>
-        <Level>GUARDED</Level>
+        <Score>74</Score>
+        <Level>HIGH</Level>
       </Dimension>
       <Dimension Name="CyberToPhysicalEscalation">
-        <Score>38</Score>
-        <Level>GUARDED</Level>
+        <Score>72</Score>
+        <Level>HIGH</Level>
       </Dimension>
       <Dimension Name="AttributionConfidence">
-        <Score>79</Score>
+        <Score>84</Score>
         <Level>MODERATE</Level>
       </Dimension>
       <Dimension Name="ContainmentConfidence">
-        <Score>86</Score>
+        <Score>85</Score>
         <Level>HIGH</Level>
       </Dimension>
     </Dimensions>
   </Assessment>
   <EvidenceBasis>
-    <EvidenceRecords>76</EvidenceRecords>
-    <CorrelationRecords>76</CorrelationRecords>
-    <IntegrityVerifiedRecords>76</IntegrityVerifiedRecords>
-    <PendingAnalystReview>0</PendingAnalystReview>
+    <EvidenceRecords>286</EvidenceRecords>
+    <CorrelationRecords>286</CorrelationRecords>
+    <IntegrityVerifiedRecords>286</IntegrityVerifiedRecords>
+    <PendingAnalystReview>286</PendingAnalystReview>
     <PriorityFindings>
       <Finding>
-        <Name>Command-and-Control Communication</Name>
-        <Correlations>15</Correlations>
-      </Finding>
-      <Finding>
         <Name>Analyst Intelligence Assessment</Name>
-        <Correlations>8</Correlations>
-      </Finding>
-      <Finding>
-        <Name>Credential Misuse</Name>
-        <Correlations>8</Correlations>
-      </Finding>
-      <Finding>
-        <Name>Laboratory System Modification</Name>
-        <Correlations>8</Correlations>
+        <Correlations>31</Correlations>
       </Finding>
       <Finding>
         <Name>Research Data Integrity Anomaly</Name>
-        <Correlations>8</Correlations>
-      </Finding>
-      <Finding>
-        <Name>Research Workstation Compromise</Name>
-        <Correlations>8</Correlations>
-      </Finding>
-      <Finding>
-        <Name>Suspicious Network Activity</Name>
-        <Correlations>5</Correlations>
-      </Finding>
-      <Finding>
-        <Name>Containment Verification</Name>
-        <Correlations>4</Correlations>
-      </Finding>
-      <Finding>
-        <Name>Biosecurity Policy Violation</Name>
-        <Correlations>3</Correlations>
+        <Correlations>30</Correlations>
       </Finding>
       <Finding>
         <Name>Known Threat Actor Indicator</Name>
-        <Correlations>3</Correlations>
+        <Correlations>28</Correlations>
+      </Finding>
+      <Finding>
+        <Name>Biosecurity Policy Violation</Name>
+        <Correlations>27</Correlations>
+      </Finding>
+      <Finding>
+        <Name>Containment Verification</Name>
+        <Correlations>26</Correlations>
+      </Finding>
+      <Finding>
+        <Name>Laboratory System Modification</Name>
+        <Correlations>24</Correlations>
+      </Finding>
+      <Finding>
+        <Name>Research Workstation Compromise</Name>
+        <Correlations>23</Correlations>
+      </Finding>
+      <Finding>
+        <Name>Command-and-Control Communication</Name>
+        <Correlations>22</Correlations>
       </Finding>
       <Finding>
         <Name>Laboratory Information System Anomaly</Name>
-        <Correlations>3</Correlations>
+        <Correlations>21</Correlations>
+      </Finding>
+      <Finding>
+        <Name>Suspicious Network Activity</Name>
+        <Correlations>21</Correlations>
+      </Finding>
+      <Finding>
+        <Name>Credential Misuse</Name>
+        <Correlations>17</Correlations>
       </Finding>
       <Finding>
         <Name>Unauthorized Facility Access</Name>
-        <Correlations>3</Correlations>
+        <Correlations>16</Correlations>
       </Finding>
     </PriorityFindings>
   </EvidenceBasis>

@@ -3,24 +3,24 @@
 ## Investigation
 
 Case ID:
-BID-2026-9966
+BID-2026-7605
 
 Operation:
 Coordinated Biomedical Systems Intrusion
 
 Classification:
-Specimen Management Security Review
+Biocontainment Network Investigation
 
 ---
 
 | Category | Observation |
 |----------|-------------|
+| Evidence | Acquired forensic image verified using SHA-256 |
 | Database | Protected biomedical dataset queried outside normal operating hours |
 | Endpoint Activity | Unsigned executable observed within laboratory environment |
-| Research Storage | Unauthorized access to protected genomic repository |
-| Network | Unexpected east-west traffic between laboratory VLANs |
+| Infrastructure | Firewall policy deviation identified |
+| Security | Multi-factor authentication bypass attempt recorded |
 | System Log | Unexpected privilege escalation recorded |
-| Network Artifact | Suspicious outbound TLS session to untrusted infrastructure |
 
 
 ---
@@ -28,23 +28,23 @@ Specimen Management Security Review
 ## Investigation Statistics
 
 Evidence Collected:
-76
+286
 
 Indicators Reviewed:
-18
+67
 
 Risk Score:
-51
+89
 
 Confidence:
-93%
+91%
 
 ---
 
 Lead Analyst:
 
-Joint Cyber Investigation Unit
+Analyst Team Delta
 
 Current Status:
 
-RESOLVED
+Evidence Collection
