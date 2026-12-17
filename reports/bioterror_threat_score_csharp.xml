@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <BioterrorThreatAssessment>
-  <GeneratedAt>2026-12-16 21:44 UTC</GeneratedAt>
+  <GeneratedAt>2026-12-17 11:42 UTC</GeneratedAt>
   <Engine>
     <Name>BioDefense C# Bioterror Threat Scoring Engine</Name>
     <Version>1.1.0</Version>
@@ -9,7 +9,7 @@
   </Engine>
   <Investigation>
     <CaseId>BID-2026-7605</CaseId>
-    <CaseRevision>2</CaseRevision>
+    <CaseRevision>3</CaseRevision>
     <CampaignId>BDC-2026-001</CampaignId>
     <Operation>Coordinated Biomedical Systems Intrusion</Operation>
     <Classification>Biocontainment Network Investigation</Classification>
@@ -64,7 +64,7 @@
     <EvidenceRecords>286</EvidenceRecords>
     <CorrelationRecords>286</CorrelationRecords>
     <IntegrityVerifiedRecords>286</IntegrityVerifiedRecords>
-    <PendingAnalystReview>286</PendingAnalystReview>
+    <PendingAnalystReview>238</PendingAnalystReview>
     <PriorityFindings>
       <Finding>
         <Name>Analyst Intelligence Assessment</Name>
