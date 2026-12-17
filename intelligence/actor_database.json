@@ -132,7 +132,7 @@
             "name": "Medical Device Communications Interference",
             "first_seen": "2026-08-03",
             "last_seen": "2026-12-17",
-            "cases": 48,
+            "cases": 49,
             "severity": "CRITICAL",
             "confidence": 91
         },
