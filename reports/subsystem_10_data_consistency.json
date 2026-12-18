@@ -324,13 +324,14 @@
     ],
     "format": "PNG"
   },
-  "event_count": 5,
+  "event_count": 6,
   "event_ids": [
     "BID-2026-7605-EVT-0001",
     "BID-2026-7605-EVT-0002",
     "BID-2026-7605-EVT-0003",
     "BID-2026-7605-EVT-0004",
-    "BID-2026-7605-EVT-0005"
+    "BID-2026-7605-EVT-0005",
+    "BID-2026-7605-EVT-0006"
   ],
   "evidence_count": 286,
   "evidence_ids": [
@@ -639,7 +640,7 @@
   "lifecycle_status": "ACTIVE",
   "priority": "CRITICAL",
   "renderer_consistency": {
-    "anomaly_history_samples": 5,
+    "anomaly_history_samples": 6,
     "authoritative_source_map": {
       "campaign_id": "dashboard.shared.campaign_id / operation_context.campaign_id",
       "case_id": "dashboard.shared.case_id",
@@ -662,7 +663,7 @@
     "case_id": "BID-2026-7605",
     "correlation_count_derived_from_relationships": 286,
     "current_stage": "EVIDENCE_REVIEW",
-    "event_intensity_samples": 5,
+    "event_intensity_samples": 6,
     "evidence_count": 286,
     "feed_event_case_ids_match": true,
     "integration_count_derived_from_persisted_sources": 3,
@@ -710,31 +711,31 @@
       "state_revision": true,
       "updated_at": true
     },
-    "state_revision": 5,
+    "state_revision": 6,
     "subsystem_06_display_level": "CRITICAL",
     "system_status_source": "SIMULATED",
     "threat_score": 81,
-    "updated_at": "2026-12-18T00:34:31Z"
+    "updated_at": "2026-12-18T11:20:54Z"
   },
   "schema_version": 1,
   "severity": "CRITICAL",
   "source_hashes": {
-    "active_case": "d294cc17d53d86a6f1a4eab824a052fd7551ee571b3bdc96e6f4695914108da4",
+    "active_case": "21b5903a09f83043bb7e78dfc184b2218889f570a991ce86701daf92bdef399a",
     "active_operation": "54388ba7957aff13b5da5c6f69d5bdc2e16b45e48401860d01defe1e1d2e5650",
-    "anomaly_history": "a04c7b111a831a2aa013fb3a25a8f40e2c05ad46b80a5b9a4aaf95244359b96a",
-    "candidate_gif": "59fa36339719d5024996f2d7580c27c12585a2ab1d638aa75c19cdad6f0f916d",
-    "candidate_png": "66930b16c968a4a6ce701441969116d283bb0b44329fc1063f52a57df80a84ea",
-    "candidate_qc": "d68f8076f3ae402c08c5fc6ff91a4826c4fd587492dd505e136417bf74de385f",
-    "csharp_report": "d40e3f476dedbcf838696f8312afeb490aa2d998f85bbd81f19ff9efa4a75f5f",
-    "events": "d1edb139f591b170d6b784795cb1553c7cd997020c4dc03fd707017e64bb0ebf",
+    "anomaly_history": "86d8c56b187cc91ba0a8a1e5b8b3e22d925ed8a0ddfb8bfb77b2e2b83c9b5fb5",
+    "candidate_gif": "e40929dae1ffbf72de54cd727e767c0f0ff180c75945f1788471dc704146a472",
+    "candidate_png": "7f39157acdcc97be0217e205065aaa216019404ccab2dc80d5ce639fa9102e28",
+    "candidate_qc": "a41a5c7693e76da8d10911f0aead29f7281c5d7dd9ad88dba30760c34d89aac0",
+    "csharp_report": "1dc1b8c1a0c4f24a3f7ab56d9decf698b2f7bf0215722ed2a4a0e4fa67bfc218",
+    "events": "cc34ce0b100cdfc96c03ae56ad5c4e78bb6ee0c3e2e01dac6d3a1965331dad81",
     "evidence_correlations": "56cedfc1ce531861ebb7b402aaee0e47a3e6cfda8fcfed00073f7a469282e250",
-    "evidence_manifest": "42ac9c71fc70adff2b85fb0cd764fb8fb7a0835b53fc8aaad9b760ed4f71da23",
-    "production_gif": "59fa36339719d5024996f2d7580c27c12585a2ab1d638aa75c19cdad6f0f916d",
-    "production_png": "66930b16c968a4a6ce701441969116d283bb0b44329fc1063f52a57df80a84ea",
-    "relationships": "1a69d4dec1c7c46d1090419c8ea7e9ae9ada6c561e05549408da85952f2ee623",
-    "system_status": "df313383ca0df410e9fe249a1a5fe3ac181f0d1201156fd6eae935d4eef0bc56",
-    "threat_history": "1199e8adaec68d01a3a8e124ef8dfe7c39d9b3ea845a3134c9e3b87c46873726"
+    "evidence_manifest": "230f4038ba3a03635c155c3f729e325caf299b85c00accf4237bb578ba57abe9",
+    "production_gif": "e40929dae1ffbf72de54cd727e767c0f0ff180c75945f1788471dc704146a472",
+    "production_png": "7f39157acdcc97be0217e205065aaa216019404ccab2dc80d5ce639fa9102e28",
+    "relationships": "e85f23c0e8cd34c2011a762f507ee101fb3349423774221ad6514f775a6ff872",
+    "system_status": "f75745de30a6a8f05e6947c232428854c578771250947992b0adadd8459fa4c9",
+    "threat_history": "dbaf141ec43762882ca83a36b7757877035410cb194993293463defafb7257c8"
   },
-  "state_revision": 5,
+  "state_revision": 6,
   "threat_score": 81
 }

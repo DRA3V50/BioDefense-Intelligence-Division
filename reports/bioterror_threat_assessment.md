@@ -2,7 +2,7 @@
 
 ## Bioterror Threat Assessment
 
-**Generated:** 2026-12-18 00:34 UTC
+**Generated:** 2026-12-18 11:20 UTC
 
 ---
 
@@ -78,7 +78,7 @@ The active Biocontainment Network Investigation concerns suspected Medical Devic
 
 **Integrity-Verified Records:** 286
 
-**Pending Analyst Review:** 142
+**Pending Analyst Review:** 94
 
 ### Priority Findings
 
