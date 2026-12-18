@@ -1650,7 +1650,8 @@
       "integrity_status": "Verified",
       "sha256": "1ed724f32ccd9d8fd47040af2e755d89c44b3cffa4deea49b11280a1a42d0cfb",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0098",
@@ -1666,7 +1667,8 @@
       "integrity_status": "Verified",
       "sha256": "9e70c61be8a46fa06801c91434ae4f57dded95e1e331f273cd90cfca75a71916",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0099",
@@ -1682,7 +1684,8 @@
       "integrity_status": "Verified",
       "sha256": "9ffe5b8403ff9031e08f1fbe6836ace28952551932963bfeea2059df09096dbd",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0100",
@@ -1698,7 +1701,8 @@
       "integrity_status": "Verified",
       "sha256": "6dd7f3078ef3e94f3b89c9b01585a3b18774a60f7ddc6c9c05ca0238d59d7692",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0101",
@@ -1714,7 +1718,8 @@
       "integrity_status": "Verified",
       "sha256": "37ff5daa9a6af400849b083d721475450e6aedcffa576788978234de00557b10",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0102",
@@ -1730,7 +1735,8 @@
       "integrity_status": "Verified",
       "sha256": "c213f1a00431ebb913bac1171f14ef95e1f02a3ea1e87cb458fec133cabf40de",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0103",
@@ -1746,7 +1752,8 @@
       "integrity_status": "Verified",
       "sha256": "939947fba0bb32af100d69f5f6b4d6c619336086af26beb47aac25a0b16652d7",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0104",
@@ -1762,7 +1769,8 @@
       "integrity_status": "Verified",
       "sha256": "22f7fec8eef4d0ce1a8bbba3ae9d92db15d8ce9e148574ab18ec6c47dbbb44be",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0105",
@@ -1778,7 +1786,8 @@
       "integrity_status": "Verified",
       "sha256": "c529945e34b1bedef402714f3d68fa2d28a548387f62e17cf43961e8efd9c63b",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0106",
@@ -1794,7 +1803,8 @@
       "integrity_status": "Verified",
       "sha256": "b7b648f2b096a9434706fdc16f1a6868c8ec062ab23cf69b75af6066b8cc5481",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0107",
@@ -1810,7 +1820,8 @@
       "integrity_status": "Verified",
       "sha256": "5dec2986211a25c0e23f784d53354729906d97f79288c77a33e008d784b40db7",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0108",
@@ -1826,7 +1837,8 @@
       "integrity_status": "Verified",
       "sha256": "65699a6464b8b8211f411b3481a8865c82b7c30880bc29c1bf56e27e0fb376b1",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0109",
@@ -1842,7 +1854,8 @@
       "integrity_status": "Verified",
       "sha256": "7a0580b3c72a1ed0115b12a73338bfa8d8233f3f76d7a7bedc753eff464060e8",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0110",
@@ -1858,7 +1871,8 @@
       "integrity_status": "Verified",
       "sha256": "f211828054fd5177f121e6158953b6a7648a8e43f73cb2b18e2707e585ed92de",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0111",
@@ -1874,7 +1888,8 @@
       "integrity_status": "Verified",
       "sha256": "15be8bd3b7ec64c3d5c54447a1af3ecdf9839a28b19d163a0ddc9c8bbd069028",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0112",
@@ -1890,7 +1905,8 @@
       "integrity_status": "Verified",
       "sha256": "c4684d08323e7e22105d5322c0be4055dbddcb69778bbdd9eed4c474dbd437e5",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0113",
@@ -1906,7 +1922,8 @@
       "integrity_status": "Verified",
       "sha256": "f9e514976320e28154a2a1b93e9984c3ce8c70afb5f669c5b95f2ba1dffec5d6",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0114",
@@ -1922,7 +1939,8 @@
       "integrity_status": "Verified",
       "sha256": "5b26520c12fc60d8c9796558eb3596d6fa49e11ff74bdfabee8fd671225d082c",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0115",
@@ -1938,7 +1956,8 @@
       "integrity_status": "Verified",
       "sha256": "16dabaf6501fc806e9885ae395a75e8d3299ecbb1e66f6cd9a91f48a74729daa",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0116",
@@ -1954,7 +1973,8 @@
       "integrity_status": "Verified",
       "sha256": "ba22022671e485cfa6776e62acfd505d921735d0979ea7fc3c138529a19ea901",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0117",
@@ -1970,7 +1990,8 @@
       "integrity_status": "Verified",
       "sha256": "8ce2ab23c8f4dfb4729ce1edb08cc2d9bf3b4be4096bf04cbe7b361775992587",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0118",
@@ -1986,7 +2007,8 @@
       "integrity_status": "Verified",
       "sha256": "5332d3a54abbfd3136358b27d130f29f6dec91814446a7cd934e6445d69783f1",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0119",
@@ -2002,7 +2024,8 @@
       "integrity_status": "Verified",
       "sha256": "e59a3ad8f0c3da7b2385023946ec248290792b062c817e5102aab522b011ea4a",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0120",
@@ -2018,7 +2041,8 @@
       "integrity_status": "Verified",
       "sha256": "c214a4ffa3fb28a01cf1ca8ff2a3e4a3c926af61284e7bb0587f5eaf74dd11f2",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0121",
@@ -2034,7 +2058,8 @@
       "integrity_status": "Verified",
       "sha256": "c078d77e14b83b136da3af1c27cd5b6937598a4ef79543c2d2628716edb4de25",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0122",
@@ -2050,7 +2075,8 @@
       "integrity_status": "Verified",
       "sha256": "a13029a266148de66096ac12ff6f02264f0ca5a200676c0f5d12b8d0a96d8268",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0123",
@@ -2066,7 +2092,8 @@
       "integrity_status": "Verified",
       "sha256": "0f7617098b325a5774f78a68ae9f169571c548c479954c9990b15400f054c806",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0124",
@@ -2082,7 +2109,8 @@
       "integrity_status": "Verified",
       "sha256": "fb234b8d51f6c9a20c529d7e0b8e5bf9fd6a5317bf3aaea11aa444305afcbd20",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0125",
@@ -2098,7 +2126,8 @@
       "integrity_status": "Verified",
       "sha256": "dfa10c8c8fb88f0c77b30fc761c8ad83c8775ca7f2b649bde69e5f1ab8f45955",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0126",
@@ -2114,7 +2143,8 @@
       "integrity_status": "Verified",
       "sha256": "e45181af056df0a3e4f400edaba03225046a998b15a86fa26d1a9b67c8b2707e",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0127",
@@ -2130,7 +2160,8 @@
       "integrity_status": "Verified",
       "sha256": "f0e612a4fcba98964cd41d30ded8c0d9a7c66a63e266f76c2aa38389a21417a0",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0128",
@@ -2146,7 +2177,8 @@
       "integrity_status": "Verified",
       "sha256": "97ea1b88a4a2fd9b5b0ed6e25230ed9fc86a763ad458a3f39d47e0b758adf78b",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0129",
@@ -2162,7 +2194,8 @@
       "integrity_status": "Verified",
       "sha256": "e7a28af105090a276dead88e64bff0f8d8806734fc507af13765606f168382dd",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0130",
@@ -2178,7 +2211,8 @@
       "integrity_status": "Verified",
       "sha256": "f434cd6580873a2b4af8110fd3ddea6fd77d9411b108e7cdf4ea92f4a3cf353f",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0131",
@@ -2194,7 +2228,8 @@
       "integrity_status": "Verified",
       "sha256": "9c6392533bb5d840a4fbd29f98bf78b72ced20aa2ac975413bf689e6b1ae5c34",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0132",
@@ -2210,7 +2245,8 @@
       "integrity_status": "Verified",
       "sha256": "c3833c448ad05435ccf5f92e41047728fc55d6fc29a30b11a1c57ce4cee5a17b",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0133",
@@ -2226,7 +2262,8 @@
       "integrity_status": "Verified",
       "sha256": "7d2a83148969d65af5c998614e3a15dea9cbd9095ea8d91530345059d9fe48a6",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0134",
@@ -2242,7 +2279,8 @@
       "integrity_status": "Verified",
       "sha256": "816258221d61cf2352a0efe57a0e418f03a2a8608cb299602d8d07e583bcafbe",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0135",
@@ -2258,7 +2296,8 @@
       "integrity_status": "Verified",
       "sha256": "b13549535525d770b5a59dcfed1ed079320bea2076034e62a38c5942c3e24443",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0136",
@@ -2274,7 +2313,8 @@
       "integrity_status": "Verified",
       "sha256": "9abeec800f96e56f8a34de31a10d65b99d29f66060528f1fe7ef9c3c8130559e",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0137",
@@ -2290,7 +2330,8 @@
       "integrity_status": "Verified",
       "sha256": "18315d2e68074b566044e6fb1178539845579686ac9ecea34f99f14b747bcdc0",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0138",
@@ -2306,7 +2347,8 @@
       "integrity_status": "Verified",
       "sha256": "76cb37b977480b18e529c65650ee20e3275ac53b791b1827d4533f61aa8ab66c",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0139",
@@ -2322,7 +2364,8 @@
       "integrity_status": "Verified",
       "sha256": "e0692fbd42da6ae016376e253c7fe0d3f25dc7b6236803ed289e7b46e8554f98",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0140",
@@ -2338,7 +2381,8 @@
       "integrity_status": "Verified",
       "sha256": "41fc5abefa3e415b3271abd54921cd0c02fbdbb68ba56fe737e5ecd6eb619a5d",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0141",
@@ -2354,7 +2398,8 @@
       "integrity_status": "Verified",
       "sha256": "b8938edadbecf01f5934a7c2af887944b9326158092cdcd8d6026c1631817ad7",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0142",
@@ -2370,7 +2415,8 @@
       "integrity_status": "Verified",
       "sha256": "ef6469239e9c9e96fc9e4d3aca2de5b443e9e1a5f2c93945faef64eef8f1813b",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0143",
@@ -2386,7 +2432,8 @@
       "integrity_status": "Verified",
       "sha256": "046caf7dc0d40aa3ed4a6e3c980582da1465bb2131da9c782050290e9c8adc66",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0144",
@@ -2402,7 +2449,8 @@
       "integrity_status": "Verified",
       "sha256": "3179378d94b43e8200bd2d250f4480a68034202d037f278a8b0f481d9ea3b394",
       "classification": "Biocontainment Network Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-18T00:34:31Z"
     },
     {
       "evidence_id": "BID-2026-7605-EV-0145",
@@ -4678,11 +4726,11 @@
     }
   ],
   "lifecycle_processing": {
-    "reviewed_count": 96,
+    "reviewed_count": 144,
     "total_evidence_count": 286,
     "last_review_batch_size": 48,
-    "last_reviewed_at": "2026-12-17T18:28:50Z",
+    "last_reviewed_at": "2026-12-18T00:34:31Z",
     "last_updated_by": "process_active_case_stage"
   },
-  "updated_at": "2026-12-17T18:28:50Z"
+  "updated_at": "2026-12-18T00:34:31Z"
 }
