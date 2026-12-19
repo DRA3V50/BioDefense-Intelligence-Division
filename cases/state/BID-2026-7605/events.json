@@ -131,7 +131,20 @@
       "zone": "Evidence Network",
       "intensity": 58,
       "idempotency_key": "correlation-validation-96-of-286"
+    },
+    {
+      "event_id": "BID-2026-7605-EVT-0011",
+      "case_id": "BID-2026-7605",
+      "sequence": 11,
+      "timestamp": "2026-12-19T23:54:17Z",
+      "event_type": "CORRELATION_VALIDATION_PROGRESS",
+      "message": "Correlation validation progress: 192/286 validated",
+      "severity": "CRITICAL",
+      "source": "process_active_case_stage",
+      "zone": "Evidence Network",
+      "intensity": 58,
+      "idempotency_key": "correlation-validation-192-of-286"
     }
   ],
-  "updated_at": "2026-12-19T17:40:37Z"
+  "updated_at": "2026-12-19T23:54:17Z"
 }
