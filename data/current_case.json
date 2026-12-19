@@ -25,7 +25,7 @@
   "assessment": "Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.",
   "schema_version": 1,
   "created_at": "2026-12-16T21:44:40Z",
-  "updated_at": "2026-12-19T10:48:56Z",
+  "updated_at": "2026-12-19T17:40:37Z",
   "current_stage": "VALIDATION",
   "stage_updated_at": "2026-12-19T10:48:56Z",
   "lifecycle_status": "ACTIVE",
@@ -36,15 +36,15 @@
   "assessment_completed_at": null,
   "problem_review_outcome": null,
   "problem_reviewed_at": null,
-  "state_revision": 9,
+  "state_revision": 10,
   "state_migrated_at": "2026-12-16T21:44:40Z",
   "stage_work": {
-    "stage": "EVIDENCE_REVIEW",
-    "recorded_at": "2026-12-19T10:48:56Z",
-    "action": "EVIDENCE_REVIEW_BATCH",
-    "completed_count": 286,
+    "stage": "VALIDATION",
+    "recorded_at": "2026-12-19T17:40:37Z",
+    "action": "CORRELATION_VALIDATION_BATCH",
+    "completed_count": 96,
     "total_count": 286,
-    "processed_count": 46,
-    "processed_through_id": "BID-2026-7605-EV-0286"
+    "processed_count": 96,
+    "processed_through_id": "BID-2026-7605-EV-0096"
   }
 }
