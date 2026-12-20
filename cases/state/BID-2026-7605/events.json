@@ -144,7 +144,33 @@
       "zone": "Evidence Network",
       "intensity": 58,
       "idempotency_key": "correlation-validation-192-of-286"
+    },
+    {
+      "event_id": "BID-2026-7605-EVT-0012",
+      "case_id": "BID-2026-7605",
+      "sequence": 12,
+      "timestamp": "2026-12-20T10:51:49Z",
+      "event_type": "CORRELATION_VALIDATION_PROGRESS",
+      "message": "Correlation validation progress: 286/286 validated",
+      "severity": "CRITICAL",
+      "source": "process_active_case_stage",
+      "zone": "Evidence Network",
+      "intensity": 58,
+      "idempotency_key": "correlation-validation-286-of-286"
+    },
+    {
+      "event_id": "BID-2026-7605-EVT-0013",
+      "case_id": "BID-2026-7605",
+      "sequence": 13,
+      "timestamp": "2026-12-20T10:51:49Z",
+      "event_type": "WORKFLOW_STAGE_CHANGED",
+      "message": "Workflow advanced to ASSESSMENT: all correlations are validated against evidence.",
+      "severity": "CRITICAL",
+      "source": "case_lifecycle",
+      "zone": "Evidence Network",
+      "intensity": 70,
+      "idempotency_key": "revision-13-WORKFLOW_STAGE_CHANGED"
     }
   ],
-  "updated_at": "2026-12-19T23:54:17Z"
+  "updated_at": "2026-12-20T10:51:49Z"
 }

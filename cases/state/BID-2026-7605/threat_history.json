@@ -109,7 +109,19 @@
       "source": "C# BioterrorThreatScoringEngine",
       "report_path": "reports/bioterror_threat_score_csharp.json",
       "source_key": "BID-2026-7605|11|81|HIGH"
+    },
+    {
+      "case_id": "BID-2026-7605",
+      "campaign_id": "BDC-2026-001",
+      "case_revision": 13,
+      "timestamp": "2026-12-20T10:51:00Z",
+      "score": 81,
+      "canonical_classification": "HIGH",
+      "display_level_for_subsystem_06": "CRITICAL",
+      "source": "C# BioterrorThreatScoringEngine",
+      "report_path": "reports/bioterror_threat_score_csharp.json",
+      "source_key": "BID-2026-7605|13|81|HIGH"
     }
   ],
-  "updated_at": "2026-12-19T23:54:18Z"
+  "updated_at": "2026-12-20T10:51:50Z"
 }
