@@ -9,7 +9,7 @@
 | Classification | Biocontainment Network Investigation |
 | Threat Family | Medical Device Communications Interference |
 | Severity | CRITICAL |
-| Status | Evidence Collection |
+| Status | ESCALATED |
 
 ---
 
@@ -85,7 +85,7 @@ Current Phase:
 
 Current Status:
 
-**Evidence Collection**
+**ESCALATED**
 
 Priority:
 

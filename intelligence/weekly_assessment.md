@@ -10,7 +10,7 @@ Classification: Biocontainment Network Investigation
 
 Threat Family: Medical Device Communications Interference
 
-Current Status: Evidence Collection
+Current Status: ESCALATED
 
 Containment Phase: Operational Recovery
 

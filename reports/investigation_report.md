@@ -2,7 +2,7 @@
 
 ## Cyber-Biothreat Investigation Report
 
-**Generated:** 2026-12-21 00:27 UTC
+**Generated:** 2026-12-21 13:01 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 
 **Case ID:** BID-2026-7605
 
-**Case Status:** Evidence Collection
+**Case Status:** ESCALATED
 
 **Priority:** CRITICAL
 
