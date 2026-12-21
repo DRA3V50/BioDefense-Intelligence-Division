@@ -183,7 +183,20 @@
       "zone": "Evidence Network",
       "intensity": 70,
       "idempotency_key": "assessment-completed"
+    },
+    {
+      "event_id": "BID-2026-7605-EVT-0015",
+      "case_id": "BID-2026-7605",
+      "sequence": 15,
+      "timestamp": "2026-12-21T00:26:18Z",
+      "event_type": "WORKFLOW_STAGE_CHANGED",
+      "message": "Workflow advanced to PROBLEM_REVIEW: matching C# threat assessment was explicitly completed.",
+      "severity": "CRITICAL",
+      "source": "case_lifecycle",
+      "zone": "Evidence Network",
+      "intensity": 82,
+      "idempotency_key": "revision-15-WORKFLOW_STAGE_CHANGED"
     }
   ],
-  "updated_at": "2026-12-20T17:48:29Z"
+  "updated_at": "2026-12-21T00:26:18Z"
 }
