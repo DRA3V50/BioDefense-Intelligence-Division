@@ -2,45 +2,45 @@
 
 ## Bioterror Threat Assessment
 
-**Generated:** 2026-12-21 12:59 UTC
+**Generated:** 2026-12-21 21:43 UTC
 
 ---
 
 ## Active Investigation
 
-**Case ID:** BID-2026-7605
+**Case ID:** BID-2026-7485
 
 **Campaign ID:** BDC-2026-001
 
 **Operation:** Coordinated Biomedical Systems Intrusion
 
-**Classification:** Biocontainment Network Investigation
+**Classification:** Research Facility Intrusion Investigation
 
-**Threat Family:** Medical Device Communications Interference
+**Threat Family:** Specimen Tracking Manipulation
 
-**Severity:** CRITICAL
+**Severity:** HIGH
 
-**Priority:** CRITICAL
+**Priority:** HIGH
 
-**Risk Score:** 89
+**Risk Score:** 78
 
-**Assessment Confidence:** 91%
+**Assessment Confidence:** 93%
 
 **Containment Phase:** Operational Recovery
 
-**Affected Platform:** Protected Research Network
+**Affected Platform:** Research Data Repository
 
-**Affected Assets:** 58
+**Affected Assets:** 23
 
 ---
 
 ## Executive Assessment
 
-The active Biocontainment Network Investigation concerns suspected Medical Device Communications Interference. The calculated overall bioterror threat score is **99/100 (CRITICAL)**. The strongest risk drivers are threat actor intent, threat actor capability, biological target value. This assessment supports defensive prioritization and investigative planning; it does not establish that a biological agent was released or that a physical bioterror event occurred.
+The active Research Facility Intrusion Investigation concerns suspected Specimen Tracking Manipulation. The calculated overall bioterror threat score is **98/100 (CRITICAL)**. The strongest risk drivers are threat actor intent, threat actor capability, biological target value. This assessment supports defensive prioritization and investigative planning; it does not establish that a biological agent was released or that a physical bioterror event occurred.
 
 **Overall Bioterror Threat Level:** CRITICAL
 
-**Overall Bioterror Threat Score:** 99/100
+**Overall Bioterror Threat Score:** 98/100
 
 ---
 
@@ -54,14 +54,14 @@ The active Biocontainment Network Investigation concerns suspected Medical Devic
 | Laboratory and Specimen Impact | 100/100 | CRITICAL |
 | Public-Health Risk | 100/100 | CRITICAL |
 | Cyber-to-Physical Escalation | 100/100 | CRITICAL |
-| Attribution Confidence | 95/100 | HIGH |
-| Containment Confidence | 96/100 | HIGH |
+| Attribution Confidence | 96/100 | HIGH |
+| Containment Confidence | 97/100 | HIGH |
 
 ---
 
 ## Key Intelligence Judgments
 
-- The investigation currently centers on **Medical Device Communications Interference**.
+- The investigation currently centers on **Specimen Tracking Manipulation**.
 - The targeted environment has high intelligence or operational value because it supports protected laboratory, biomedical, genomic, or specimen-related activity.
 - The available evidence indicates a capable actor with access sufficient to affect multiple cyber-biosecurity systems or data sources.
 - The evidence supports elevated public-health review, but direct biological impact still requires validated non-cyber evidence.
@@ -72,28 +72,28 @@ The active Biocontainment Network Investigation concerns suspected Medical Devic
 
 ## Evidence Basis
 
-**Evidence Records Reviewed:** 286
+**Evidence Records Reviewed:** 148
 
-**Correlation Records Reviewed:** 286
+**Correlation Records Reviewed:** 148
 
-**Integrity-Verified Records:** 286
+**Integrity-Verified Records:** 148
 
-**Pending Analyst Review:** 0
+**Pending Analyst Review:** 148
 
 ### Priority Findings
 
-- **Analyst Intelligence Assessment:** 31
-- **Research Data Integrity Anomaly:** 30
-- **Known Threat Actor Indicator:** 28
-- **Biosecurity Policy Violation:** 27
-- **Containment Verification:** 26
-- **Laboratory System Modification:** 24
-- **Research Workstation Compromise:** 23
-- **Command-and-Control Communication:** 22
-- **Laboratory Information System Anomaly:** 21
-- **Suspicious Network Activity:** 21
-- **Credential Misuse:** 17
-- **Unauthorized Facility Access:** 16
+- **Credential Misuse:** 20
+- **Unauthorized Facility Access:** 14
+- **Suspicious Network Activity:** 14
+- **Known Threat Actor Indicator:** 14
+- **Research Data Integrity Anomaly:** 13
+- **Research Workstation Compromise:** 12
+- **Laboratory System Modification:** 12
+- **Analyst Intelligence Assessment:** 12
+- **Command-and-Control Communication:** 11
+- **Laboratory Information System Anomaly:** 9
+- **Containment Verification:** 9
+- **Biosecurity Policy Violation:** 8
 
 ---
 
@@ -129,9 +129,9 @@ No conclusion regarding biological-agent release, specimen compromise, or public
 
 ## Attribution and Containment Confidence
 
-**Attribution Confidence:** 95/100 (HIGH)
+**Attribution Confidence:** 96/100 (HIGH)
 
-**Containment Confidence:** 96/100 (HIGH)
+**Containment Confidence:** 97/100 (HIGH)
 
 Attribution and containment confidence should be reassessed as additional evidence is reviewed and recovery controls are validated.
 
@@ -156,10 +156,10 @@ Attribution and containment confidence should be reassessed as additional eviden
 - [Command Brief](../operations/command_brief.md)
 - [Investigation Timeline](../operations/investigation_timeline.md)
 - [Evidence Chain Analysis](../evidence/evidence_chain.md)
-- [Evidence Manifest](../evidence/BID-2026-7605/evidence_manifest.json)
-- [Evidence Correlations](../evidence/BID-2026-7605/evidence_correlations.json)
-- [Chain of Custody](../evidence/BID-2026-7605/chain_of_custody.md)
-- [Forensic Summary](../evidence/BID-2026-7605/forensic_summary.md)
+- [Evidence Manifest](../evidence/BID-2026-7485/evidence_manifest.json)
+- [Evidence Correlations](../evidence/BID-2026-7485/evidence_correlations.json)
+- [Chain of Custody](../evidence/BID-2026-7485/chain_of_custody.md)
+- [Forensic Summary](../evidence/BID-2026-7485/forensic_summary.md)
 
 ---
 

@@ -2,7 +2,7 @@
 
 ## Cyber-Biothreat Investigation Report
 
-**Generated:** 2026-12-21 13:01 UTC
+**Generated:** 2026-12-21 21:45 UTC
 
 ---
 
@@ -12,23 +12,23 @@
 
 **Campaign ID:** BDC-2026-001
 
-**Case ID:** BID-2026-7605
+**Case ID:** BID-2026-7485
 
-**Case Status:** ESCALATED
+**Case Status:** Field Coordination
 
-**Priority:** CRITICAL
+**Priority:** HIGH
 
-**Risk Score:** 89
+**Risk Score:** 78
 
-**Affected Platform:** Protected Research Network
+**Affected Platform:** Research Data Repository
 
-**Affected Assets:** 58
+**Affected Assets:** 23
 
-**Initial Access:** Web Application Exploitation
+**Initial Access:** Exposed Remote Service
 
-**Lead Analyst:** Analyst Team Delta
+**Lead Analyst:** BioDefense Task Force
 
-**Classification:** Biocontainment Network Investigation
+**Classification:** Research Facility Intrusion Investigation
 
 ---
 
@@ -40,11 +40,11 @@ Collected artifacts support continued investigation into cyber-enabled activity 
 
 ## Cyber-Biothreat Assessment
 
-**Threat Severity:** CRITICAL
+**Threat Severity:** HIGH
 
-**Threat Family:** Medical Device Communications Interference
+**Threat Family:** Specimen Tracking Manipulation
 
-**Assessment Confidence:** 91%
+**Assessment Confidence:** 93%
 
 **Containment Status:** Operational Recovery
 
@@ -54,9 +54,9 @@ The investigation evaluates whether cyber activity affected biological research,
 
 ## Evidence Summary
 
-**Evidence Records:** 286
+**Evidence Records:** 148
 
-**Correlation Records:** 286
+**Correlation Records:** 148
 
 **Evidence Integrity:** Verified
 
@@ -117,10 +117,10 @@ The current assessment remains subject to revision as evidence is validated, cor
 - [Command Brief](../operations/command_brief.md) — Available
 - [Investigation Timeline](../operations/investigation_timeline.md) — Available
 - [Evidence Chain Analysis](../evidence/evidence_chain.md) — Available
-- [Evidence Manifest](../evidence/BID-2026-7605/evidence_manifest.json) — Available
-- [Evidence Correlations](../evidence/BID-2026-7605/evidence_correlations.json) — Available
-- [Chain of Custody](../evidence/BID-2026-7605/chain_of_custody.md) — Available
-- [Forensic Summary](../evidence/BID-2026-7605/forensic_summary.md) — Available
+- [Evidence Manifest](../evidence/BID-2026-7485/evidence_manifest.json) — Available
+- [Evidence Correlations](../evidence/BID-2026-7485/evidence_correlations.json) — Available
+- [Chain of Custody](../evidence/BID-2026-7485/chain_of_custody.md) — Available
+- [Forensic Summary](../evidence/BID-2026-7485/forensic_summary.md) — Available
 
 ---
 

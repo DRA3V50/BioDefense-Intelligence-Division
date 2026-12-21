@@ -4,12 +4,12 @@
 
 | Field | Value |
 |------|------|
-| Case ID | BID-2026-7605 |
+| Case ID | BID-2026-7485 |
 | Operation | Coordinated Biomedical Systems Intrusion |
-| Classification | Biocontainment Network Investigation |
-| Threat Family | Medical Device Communications Interference |
-| Severity | CRITICAL |
-| Status | ESCALATED |
+| Classification | Research Facility Intrusion Investigation |
+| Threat Family | Specimen Tracking Manipulation |
+| Severity | HIGH |
+| Status | Field Coordination |
 | Phase | Operational Recovery |
 
 ---
@@ -18,10 +18,10 @@
 
 | Field | Value |
 |------|------|
-| Platform | Protected Research Network |
-| Device | Evidence Repository |
-| Vendor | VMware |
-| Network Zone | Evidence Network |
+| Platform | Research Data Repository |
+| Device | Network Security Appliance |
+| Vendor | Dell |
+| Network Zone | Containment Network |
 
 ---
 
@@ -29,17 +29,17 @@
 
 | Metric | Value |
 |------|------:|
-| Risk Score | 89 |
-| Confidence | 91% |
-| Evidence | 286 |
-| Indicators | 67 |
-| Affected Assets | 58 |
+| Risk Score | 78 |
+| Confidence | 93% |
+| Evidence | 148 |
+| Indicators | 96 |
+| Affected Assets | 23 |
 
 ---
 
 ## Analyst
 
-Lead Analyst: **Analyst Team Delta**
+Lead Analyst: **BioDefense Task Force**
 
 Recommended Action:
 

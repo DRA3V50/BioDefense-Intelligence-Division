@@ -75,10 +75,10 @@
         {
             "name": "Specimen Tracking Manipulation",
             "first_seen": "2026-07-23",
-            "last_seen": "2026-09-11",
-            "cases": 24,
+            "last_seen": "2026-12-21",
+            "cases": 25,
             "severity": "HIGH",
-            "confidence": 89
+            "confidence": 93
         },
         {
             "name": "Research Data Integrity Manipulation",

@@ -1,0 +1,12 @@
+{
+  "case_id": "BID-2026-7485",
+  "artifact_type": "Laboratory System Configuration",
+  "generated_at": "2026-12-21T21:43:09Z",
+  "platform": "Research Data Repository",
+  "vendor": "Dell",
+  "device": "Network Security Appliance",
+  "baseline_version": "3.8.1",
+  "zone": "Containment Network",
+  "security_state": "Under Investigation",
+  "configuration_integrity": "Pending Analyst Validation"
+}

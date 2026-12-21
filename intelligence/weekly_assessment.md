@@ -2,15 +2,15 @@
 
 ## Investigation Overview
 
-Case ID: BID-2026-7605
+Case ID: BID-2026-7485
 
 Operation: Coordinated Biomedical Systems Intrusion
 
-Classification: Biocontainment Network Investigation
+Classification: Research Facility Intrusion Investigation
 
-Threat Family: Medical Device Communications Interference
+Threat Family: Specimen Tracking Manipulation
 
-Current Status: ESCALATED
+Current Status: Field Coordination
 
 Containment Phase: Operational Recovery
 
@@ -18,7 +18,7 @@ Containment Phase: Operational Recovery
 
 ## Executive Assessment
 
-Observed indicators remain consistent with the current operational assessment.
+Operational monitoring continues while analysts validate recovered evidence.
 
 Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
 
@@ -27,22 +27,22 @@ Collected artifacts support continued investigation into cyber-enabled activity 
 ## Operational Metrics
 
 Priority:
-CRITICAL
+HIGH
 
 Risk Score:
-89
+78
 
 Confidence:
-91%
+93%
 
 Affected Assets:
-58
+23
 
 Evidence Collected:
-286
+148
 
 Indicators Recorded:
-67
+96
 
 ---
 
@@ -56,8 +56,8 @@ Verify recovery controls and prepare the final operational assessment.
 
 Lead Investigator:
 
-Analyst Team Delta
+BioDefense Task Force
 
 Date:
 
-2026-12-16
+2026-12-21

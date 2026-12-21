@@ -3,60 +3,60 @@
 ## Current Investigation
 
 Case ID:
-BID-2026-7605
+BID-2026-7485
 
 Operation:
 Coordinated Biomedical Systems Intrusion
 
 Classification:
-Biocontainment Network Investigation
+Research Facility Intrusion Investigation
 
 Threat Family:
-Medical Device Communications Interference
+Specimen Tracking Manipulation
 
 Current Phase:
 Operational Recovery
 
 Status:
-ESCALATED
+Field Coordination
 
 ---
 
 ## Protected Environment
 
 Platform:
-Protected Research Network
+Research Data Repository
 
 Device:
-Evidence Repository
+Network Security Appliance
 
 Vendor:
-VMware
+Dell
 
 Security Zone:
-Evidence Network
+Containment Network
 
 ---
 
 ## Investigation Metrics
 
 Investigations Recorded:
-157
+158
 
 Evidence Collected:
-286
+148
 
 Indicators Identified:
-67
+96
 
 Affected Assets:
-58
+23
 
 Confidence:
-91%
+93%
 
 Risk Score:
-89
+78
 
 ---
 
