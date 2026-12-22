@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 12:43 UTC",
+  "generatedAt": "2026-12-22 19:57 UTC",
   "engine": {
     "name": "BioDefense C# Bioterror Threat Scoring Engine",
     "version": "1.1.0",
@@ -8,7 +8,7 @@
   },
   "investigation": {
     "caseId": "BID-2026-7485",
-    "caseRevision": 3,
+    "caseRevision": 4,
     "campaignId": "BDC-2026-001",
     "operation": "Coordinated Biomedical Systems Intrusion",
     "classification": "Research Facility Intrusion Investigation",
@@ -63,7 +63,7 @@
     "evidenceRecords": 148,
     "correlationRecords": 148,
     "integrityVerifiedRecords": 148,
-    "pendingAnalystReview": 123,
+    "pendingAnalystReview": 98,
     "priorityFindings": [
       {
         "finding": "Credential Misuse",

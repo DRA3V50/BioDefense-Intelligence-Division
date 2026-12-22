@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <BioterrorThreatAssessment>
-  <GeneratedAt>2026-12-22 12:43 UTC</GeneratedAt>
+  <GeneratedAt>2026-12-22 19:57 UTC</GeneratedAt>
   <Engine>
     <Name>BioDefense C# Bioterror Threat Scoring Engine</Name>
     <Version>1.1.0</Version>
@@ -9,7 +9,7 @@
   </Engine>
   <Investigation>
     <CaseId>BID-2026-7485</CaseId>
-    <CaseRevision>3</CaseRevision>
+    <CaseRevision>4</CaseRevision>
     <CampaignId>BDC-2026-001</CampaignId>
     <Operation>Coordinated Biomedical Systems Intrusion</Operation>
     <Classification>Research Facility Intrusion Investigation</Classification>
@@ -64,7 +64,7 @@
     <EvidenceRecords>148</EvidenceRecords>
     <CorrelationRecords>148</CorrelationRecords>
     <IntegrityVerifiedRecords>148</IntegrityVerifiedRecords>
-    <PendingAnalystReview>123</PendingAnalystReview>
+    <PendingAnalystReview>98</PendingAnalystReview>
     <PriorityFindings>
       <Finding>
         <Name>Credential Misuse</Name>

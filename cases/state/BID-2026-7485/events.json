@@ -40,7 +40,20 @@
       "zone": "Containment Network",
       "intensity": 45,
       "idempotency_key": "evidence-review-25-of-148"
+    },
+    {
+      "event_id": "BID-2026-7485-EVT-0004",
+      "case_id": "BID-2026-7485",
+      "sequence": 4,
+      "timestamp": "2026-12-22T19:57:46Z",
+      "event_type": "EVIDENCE_REVIEW_PROGRESS",
+      "message": "Evidence review progress: 50/148 reviewed",
+      "severity": "HIGH",
+      "source": "process_active_case_stage",
+      "zone": "Containment Network",
+      "intensity": 45,
+      "idempotency_key": "evidence-review-50-of-148"
     }
   ],
-  "updated_at": "2026-12-22T12:43:46Z"
+  "updated_at": "2026-12-22T19:57:46Z"
 }

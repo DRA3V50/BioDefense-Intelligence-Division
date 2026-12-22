@@ -186,11 +186,12 @@
     ],
     "format": "PNG"
   },
-  "event_count": 3,
+  "event_count": 4,
   "event_ids": [
     "BID-2026-7485-EVT-0001",
     "BID-2026-7485-EVT-0002",
-    "BID-2026-7485-EVT-0003"
+    "BID-2026-7485-EVT-0003",
+    "BID-2026-7485-EVT-0004"
   ],
   "evidence_count": 148,
   "evidence_ids": [
@@ -361,7 +362,7 @@
   "lifecycle_status": "ACTIVE",
   "priority": "HIGH",
   "renderer_consistency": {
-    "anomaly_history_samples": 3,
+    "anomaly_history_samples": 4,
     "authoritative_source_map": {
       "campaign_id": "dashboard.shared.campaign_id / operation_context.campaign_id",
       "case_id": "dashboard.shared.case_id",
@@ -384,7 +385,7 @@
     "case_id": "BID-2026-7485",
     "correlation_count_derived_from_relationships": 148,
     "current_stage": "EVIDENCE_REVIEW",
-    "event_intensity_samples": 3,
+    "event_intensity_samples": 4,
     "evidence_count": 148,
     "feed_event_case_ids_match": true,
     "integration_count_derived_from_persisted_sources": 3,
@@ -432,31 +433,31 @@
       "state_revision": true,
       "updated_at": true
     },
-    "state_revision": 3,
+    "state_revision": 4,
     "subsystem_06_display_level": "HIGH",
     "system_status_source": "SIMULATED",
     "threat_score": 69,
-    "updated_at": "2026-12-22T12:43:46Z"
+    "updated_at": "2026-12-22T19:57:46Z"
   },
   "schema_version": 1,
   "severity": "HIGH",
   "source_hashes": {
-    "active_case": "7c33c72990cba7d958bac0eed5ac16d2fc757d39fb9bbf7b4b174b0060fa4308",
+    "active_case": "e7514196e2d70d7909555e0b953b1bfc72156c225898120ebc4c6402be72be70",
     "active_operation": "175ccfb81253b7c252541d522e2410c1119ab670e04185cbd444bc0051d3cbb5",
-    "anomaly_history": "52d9bbd58ac627275d792544d37bc983b00d794f6c75e3342a1ff1a5d2dc6e25",
-    "candidate_gif": "b9de737da965b5c98a673c9743060ddff574e2e795803116b31f4bbb705dab28",
-    "candidate_png": "c817ffeb6b767fc177182ea5eff2474fc9fb99fbbd7b498cf4f64ac52ce737c4",
-    "candidate_qc": "c4cd0e189f1a141c9840f45aedc85ffc581cd6f0eb791f2e471d0ecc1bb22d2f",
-    "csharp_report": "68c2900a90e16256bc65969f52a9dada025cca961455f12213aeba74315710e6",
-    "events": "0eeb966e7f7608563661a11a0de6760cdbc582da28025a164124bccc64d04c94",
+    "anomaly_history": "91a636b815643bba158a736060e3e934e9b00c3e9a040de7bf0a5ff213effdfc",
+    "candidate_gif": "ce627e9f75f7ca1c9bd6af4a0cdeebae82bcc1b766952aae10c338c28c4d91e1",
+    "candidate_png": "082b03b7cf6f23440e6b29804d5a7d36fef6d13425f0a08d41cdb7210db1711b",
+    "candidate_qc": "e3b2bd61226660e31c8f4b696f32c90b8b36a7e4eb027618134aa9d0540eb669",
+    "csharp_report": "6bd971121f40245ac3b7cd99bc98b57f2d43dbcd465733ad53e98cbad2f65157",
+    "events": "36297f38224dfa37d7cc7bdcce4eec8ceff3bb15a36a0f83deb91a62c46add3c",
     "evidence_correlations": "4fde57223c6feefd72436bed339aa26c166c59516bc1541072cf4aa833c673b6",
-    "evidence_manifest": "a15d3c6916c33074554d3796a6e0fc57ba42363afc872f68829c53af7fd462f1",
-    "production_gif": "b9de737da965b5c98a673c9743060ddff574e2e795803116b31f4bbb705dab28",
-    "production_png": "c817ffeb6b767fc177182ea5eff2474fc9fb99fbbd7b498cf4f64ac52ce737c4",
-    "relationships": "427ed6486c1e2f04e73d3d2cf858a34fc96e3f464bcd343b88624035f3f0153e",
-    "system_status": "d095884033ef217854fb97cf0c7a7d42ceee5cd62cea1db7bd677c9f6b16ca98",
-    "threat_history": "ed32be4994d2255ccdbf4389788a8445867a89e56c2f796370e2d02a00f5e9fe"
+    "evidence_manifest": "3a8107448e7338bf7de9a3f8681a84d29c3c99c7aaa616940cfeeb3f912f81f3",
+    "production_gif": "ce627e9f75f7ca1c9bd6af4a0cdeebae82bcc1b766952aae10c338c28c4d91e1",
+    "production_png": "082b03b7cf6f23440e6b29804d5a7d36fef6d13425f0a08d41cdb7210db1711b",
+    "relationships": "dbcf0efdc0c188d6d6a8e01c024e3a52171b880d306250fc94517cb96ec5aeb1",
+    "system_status": "a19235e6e7fc318521168e2bf61e610d9ebc16e2ea9124fbf5f5394f83c6467a",
+    "threat_history": "d77c2f2cae77d2e1fae21569be1443a638dbb9902aad4905c1672108a5e40bdc"
   },
-  "state_revision": 3,
+  "state_revision": 4,
   "threat_score": 69
 }
