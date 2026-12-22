@@ -2,7 +2,7 @@
 
 ## Bioterror Threat Assessment
 
-**Generated:** 2026-12-21 21:43 UTC
+**Generated:** 2026-12-22 12:43 UTC
 
 ---
 
@@ -78,7 +78,7 @@ The active Research Facility Intrusion Investigation concerns suspected Specimen
 
 **Integrity-Verified Records:** 148
 
-**Pending Analyst Review:** 148
+**Pending Analyst Review:** 123
 
 ### Priority Findings
 

@@ -17,7 +17,15 @@
       "source_event_id": "BID-2026-7485-EVT-0002",
       "event_type": "WORKFLOW_STAGE_CHANGED",
       "source": "derived_case_event"
+    },
+    {
+      "case_id": "BID-2026-7485",
+      "timestamp": "2026-12-22T12:43:46Z",
+      "value": 45,
+      "source_event_id": "BID-2026-7485-EVT-0003",
+      "event_type": "EVIDENCE_REVIEW_PROGRESS",
+      "source": "derived_case_event"
     }
   ],
-  "updated_at": "2026-12-21T21:43:24Z"
+  "updated_at": "2026-12-22T12:43:46Z"
 }
