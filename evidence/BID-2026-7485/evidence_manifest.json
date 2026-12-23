@@ -1293,7 +1293,8 @@
       "integrity_status": "Verified",
       "sha256": "d47c4d0db80c2f8864731a0ec883101a7d6b8dde49494854c6d8197a8d32e361",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0077",
@@ -1309,7 +1310,8 @@
       "integrity_status": "Verified",
       "sha256": "4bfa4cebe47b3d53daf704e6e6ac468d2ce687c9e5ef4af028b709a09e5dd9ad",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0078",
@@ -1325,7 +1327,8 @@
       "integrity_status": "Verified",
       "sha256": "f51bec913e977612e0d659c75f5b36b3d53df1b0e81e5b7836d362fce5682ecc",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0079",
@@ -1341,7 +1344,8 @@
       "integrity_status": "Verified",
       "sha256": "6b4b09df5aced9a0395c6b3427b54c26f07bff1b1e87b1986d3502ba1323303c",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0080",
@@ -1357,7 +1361,8 @@
       "integrity_status": "Verified",
       "sha256": "71531fc6fc258178d6de8ccc72843a7e43640070e5af508c3f639a212b468052",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0081",
@@ -1373,7 +1378,8 @@
       "integrity_status": "Verified",
       "sha256": "0de280a856373bbd16db41e2ee8b548d60d50ac4dd625a12a97378ea1accfef2",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0082",
@@ -1389,7 +1395,8 @@
       "integrity_status": "Verified",
       "sha256": "457ae6bd8b018f5ce02ae4e34313d66035a96f6cf3b0c6d894d2ce9fa95b419a",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0083",
@@ -1405,7 +1412,8 @@
       "integrity_status": "Verified",
       "sha256": "1537ab2ac76647a314e63e04f19a29f7c99ad7ae70d393cf974b839be09e3755",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0084",
@@ -1421,7 +1429,8 @@
       "integrity_status": "Verified",
       "sha256": "7846a7c6c6e9f71c2b73424413da74581a606369e93b3cbc9bb8aa987da8e3c3",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0085",
@@ -1437,7 +1446,8 @@
       "integrity_status": "Verified",
       "sha256": "d0fd677ce37b150ce85b51bfb331b9b6c036674be2a0d756db5df55ea86656cf",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0086",
@@ -1453,7 +1463,8 @@
       "integrity_status": "Verified",
       "sha256": "d1e4b5cfb62bbed1075e89047774d47e095c2f40a5deb7b98723748d2f9e8806",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0087",
@@ -1469,7 +1480,8 @@
       "integrity_status": "Verified",
       "sha256": "59fd35c9e196c57f5e40bcbac7d96ca6dec5b6bf3153b2d38ae5fd5e639057a5",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0088",
@@ -1485,7 +1497,8 @@
       "integrity_status": "Verified",
       "sha256": "423b4e831d90808e7e53c0bbc69702409aa1614ec90ccdd83e1089e93c955f3a",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0089",
@@ -1501,7 +1514,8 @@
       "integrity_status": "Verified",
       "sha256": "da69c304809de391b04ab54352089d9bf9407571727881831386602cc340d65a",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0090",
@@ -1517,7 +1531,8 @@
       "integrity_status": "Verified",
       "sha256": "b6c61b06667fc1f3237b119a6f640b33d647d30b2b7d53fe8a0300ac7aef64b0",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0091",
@@ -1533,7 +1548,8 @@
       "integrity_status": "Verified",
       "sha256": "60efa3f2032868184c22d66d222f1e82e46e02f8ef16c25e8073b2245a88ad84",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0092",
@@ -1549,7 +1565,8 @@
       "integrity_status": "Verified",
       "sha256": "bb61442a90876e90da026660fa6e072f9d627ebcd39a5032e9a64f39ae74b20c",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0093",
@@ -1565,7 +1582,8 @@
       "integrity_status": "Verified",
       "sha256": "c34b93fb8286a8848914e2bba9c1eb0ed9f47ec5e0e233dda5a51ccdf0edc4fd",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0094",
@@ -1581,7 +1599,8 @@
       "integrity_status": "Verified",
       "sha256": "6ffd77d477230279c523528bd745739199faa90691327a5fcc2bdcd44740e2dd",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0095",
@@ -1597,7 +1616,8 @@
       "integrity_status": "Verified",
       "sha256": "5226e6f3afede91eeedba2a01a0a18a81120eefb29cd6363f642b784e761c315",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0096",
@@ -1613,7 +1633,8 @@
       "integrity_status": "Verified",
       "sha256": "cc14cbc5c7841b843f452a275d7b90772ee3fb7362811105f32f5635870f878a",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0097",
@@ -1629,7 +1650,8 @@
       "integrity_status": "Verified",
       "sha256": "e96a7dee8748967abd6f59c4b77416e5a7b74d7e44c2b45df0badab4e2d70ece",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0098",
@@ -1645,7 +1667,8 @@
       "integrity_status": "Verified",
       "sha256": "e5c7a368be3ee3e2ca9477d7779ccc539144398f3406254ac0d1f9fbb6ce9b09",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0099",
@@ -1661,7 +1684,8 @@
       "integrity_status": "Verified",
       "sha256": "e7549397cdd97e5acc8b8921389ceb8f97de0a4730c3d9ede1ae9f6437442901",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0100",
@@ -1677,7 +1701,8 @@
       "integrity_status": "Verified",
       "sha256": "3649056655dc37867006ef0b78b5da01625ee847535878c1bedf6068ed7a3ebf",
       "classification": "Research Facility Intrusion Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-23T12:20:48Z"
     },
     {
       "evidence_id": "BID-2026-7485-EV-0101",
@@ -2449,11 +2474,11 @@
     }
   ],
   "lifecycle_processing": {
-    "reviewed_count": 75,
+    "reviewed_count": 100,
     "total_evidence_count": 148,
     "last_review_batch_size": 25,
-    "last_reviewed_at": "2026-12-23T01:25:26Z",
+    "last_reviewed_at": "2026-12-23T12:20:48Z",
     "last_updated_by": "process_active_case_stage"
   },
-  "updated_at": "2026-12-23T01:25:26Z"
+  "updated_at": "2026-12-23T12:20:48Z"
 }
