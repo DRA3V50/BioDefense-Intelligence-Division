@@ -76,7 +76,7 @@
             "name": "Specimen Tracking Manipulation",
             "first_seen": "2026-07-23",
             "last_seen": "2026-12-24",
-            "cases": 31,
+            "cases": 32,
             "severity": "HIGH",
             "confidence": 93
         },

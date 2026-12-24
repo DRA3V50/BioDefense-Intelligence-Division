@@ -186,7 +186,7 @@
     ],
     "format": "PNG"
   },
-  "event_count": 9,
+  "event_count": 10,
   "event_ids": [
     "BID-2026-7485-EVT-0001",
     "BID-2026-7485-EVT-0002",
@@ -196,7 +196,8 @@
     "BID-2026-7485-EVT-0006",
     "BID-2026-7485-EVT-0007",
     "BID-2026-7485-EVT-0008",
-    "BID-2026-7485-EVT-0009"
+    "BID-2026-7485-EVT-0009",
+    "BID-2026-7485-EVT-0010"
   ],
   "evidence_count": 148,
   "evidence_ids": [
@@ -367,7 +368,7 @@
   "lifecycle_status": "ACTIVE",
   "priority": "HIGH",
   "renderer_consistency": {
-    "anomaly_history_samples": 9,
+    "anomaly_history_samples": 10,
     "authoritative_source_map": {
       "campaign_id": "dashboard.shared.campaign_id / operation_context.campaign_id",
       "case_id": "dashboard.shared.case_id",
@@ -390,7 +391,7 @@
     "case_id": "BID-2026-7485",
     "correlation_count_derived_from_relationships": 148,
     "current_stage": "VALIDATION",
-    "event_intensity_samples": 9,
+    "event_intensity_samples": 10,
     "evidence_count": 148,
     "feed_event_case_ids_match": true,
     "integration_count_derived_from_persisted_sources": 3,
@@ -438,31 +439,31 @@
       "state_revision": true,
       "updated_at": true
     },
-    "state_revision": 9,
+    "state_revision": 10,
     "subsystem_06_display_level": "HIGH",
     "system_status_source": "SIMULATED",
     "threat_score": 69,
-    "updated_at": "2026-12-24T01:29:52Z"
+    "updated_at": "2026-12-24T12:28:57Z"
   },
   "schema_version": 1,
   "severity": "HIGH",
   "source_hashes": {
-    "active_case": "bfb1fc8e7556868c5a8a033a27b32e7ae3835b19a437529d6b17f54489ff5f08",
+    "active_case": "467d128c6cbaf4a472ebef9ed9f5a94bce91ea8cc3a193645e06ff089b1738ad",
     "active_operation": "78000a66e181a72df7a632b583f1bb3788af617fab1fd80cc8169967ea575be5",
-    "anomaly_history": "3aa4fbd135c241ea51b5ab0891de25a072b0e72e7af6447605b19277f2d09444",
-    "candidate_gif": "b70b8ffd90b9c534b89c8f5d0d6f12c03cfea65c274f64e30f97bbb5702d327d",
-    "candidate_png": "e21e27a65ec6750f73ca9f86790ed25ac8f6458e760638632d361dfec6d822dc",
-    "candidate_qc": "f28a1475171e22bf1587def111bf0895bbc9cf88ae4e0a5c00075228b9f9ae43",
-    "csharp_report": "e636d2133cca0d13173656c6be6333166b8be44238dcc850ede7eb83ab4eb5c8",
-    "events": "880eed054cc34f6f0597a40fb3a8cf06d60e4751c852fb70b8458f4d0f96ec8b",
-    "evidence_correlations": "4fde57223c6feefd72436bed339aa26c166c59516bc1541072cf4aa833c673b6",
+    "anomaly_history": "9803d55cc3b462cea1b3c5f31688c433742b1b9b26da5dc6f22a3b4a0f1e6b79",
+    "candidate_gif": "7c58a541618020d7046c11f3622e51da389e14970813e5ac674c257cf8a20069",
+    "candidate_png": "39c94d84e3141ea70d7dbb9cc1fda9b62a871dd1ecc9e4a7be839bd67aa1ac67",
+    "candidate_qc": "ad00e3c34f64c88de5b9332661bc02839790dec238154324a7dd8cea4fe733d7",
+    "csharp_report": "6f2564399cd08b8b284ed2e961c98cbb570610e2bd5fd2b5430bcc21b1bfde45",
+    "events": "99bb333ba53be1c920fae11879ffa73c72327822f33665fe520cafd32caa0bd1",
+    "evidence_correlations": "65e0c70a887276c5b6fbcbf164a36ce751cef2aa6ae00b96898c29302b3d8887",
     "evidence_manifest": "954b221c0d3d0af9d9317bb5dc581646c57ea8da55bbd0b391b20bf861d2a788",
-    "production_gif": "b70b8ffd90b9c534b89c8f5d0d6f12c03cfea65c274f64e30f97bbb5702d327d",
-    "production_png": "e21e27a65ec6750f73ca9f86790ed25ac8f6458e760638632d361dfec6d822dc",
-    "relationships": "0977dc20a8b2c867b2527f37704011995239a51c5e5ae4378cde16730e015134",
-    "system_status": "5469ee183732380cd1815375ee95480dd901a19308a443e1c2d28c00e71abb2a",
-    "threat_history": "98654790b579e25972fe42b86d6af11747d2c4bfddc3cdd95f2ba3b64fae5139"
+    "production_gif": "7c58a541618020d7046c11f3622e51da389e14970813e5ac674c257cf8a20069",
+    "production_png": "39c94d84e3141ea70d7dbb9cc1fda9b62a871dd1ecc9e4a7be839bd67aa1ac67",
+    "relationships": "ba47fdd83a512ae9416fc84e4b123588df186e4ea022f6f5f74dae16888c95bb",
+    "system_status": "42b457ed5f677246203174b9e3c30226beaf63e26b8c7d1653ef75d2decdb6bf",
+    "threat_history": "f99ea36068bb838eda9da016b7df492edfe686f6accadc19c4e981184bf4e016"
   },
-  "state_revision": 9,
+  "state_revision": 10,
   "threat_score": 69
 }

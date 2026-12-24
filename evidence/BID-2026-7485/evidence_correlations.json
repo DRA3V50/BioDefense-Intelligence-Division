@@ -12,7 +12,8 @@
       "related_indicator": "IOC-2026-1843",
       "finding": "Credential Misuse",
       "confidence": 94,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -22,7 +23,8 @@
       "related_indicator": "IOC-2026-3600",
       "finding": "Biosecurity Policy Violation",
       "confidence": 91,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -32,7 +34,8 @@
       "related_indicator": "IOC-2026-8907",
       "finding": "Unauthorized Facility Access",
       "confidence": 81,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -42,7 +45,8 @@
       "related_indicator": "IOC-2026-3213",
       "finding": "Research Workstation Compromise",
       "confidence": 83,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -52,7 +56,8 @@
       "related_indicator": "IOC-2026-4369",
       "finding": "Suspicious Network Activity",
       "confidence": 95,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -62,7 +67,8 @@
       "related_indicator": "IOC-2026-6796",
       "finding": "Laboratory System Modification",
       "confidence": 87,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -72,7 +78,8 @@
       "related_indicator": "IOC-2026-9356",
       "finding": "Research Data Integrity Anomaly",
       "confidence": 99,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -82,7 +89,8 @@
       "related_indicator": "IOC-2026-9710",
       "finding": "Credential Misuse",
       "confidence": 99,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -92,7 +100,8 @@
       "related_indicator": "IOC-2026-8217",
       "finding": "Research Data Integrity Anomaly",
       "confidence": 92,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -102,7 +111,8 @@
       "related_indicator": "IOC-2026-9257",
       "finding": "Credential Misuse",
       "confidence": 88,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -112,7 +122,8 @@
       "related_indicator": "IOC-2026-1536",
       "finding": "Laboratory Information System Anomaly",
       "confidence": 88,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -122,7 +133,8 @@
       "related_indicator": "IOC-2026-9789",
       "finding": "Suspicious Network Activity",
       "confidence": 98,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -132,7 +144,8 @@
       "related_indicator": "IOC-2026-7548",
       "finding": "Suspicious Network Activity",
       "confidence": 99,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -142,7 +155,8 @@
       "related_indicator": "IOC-2026-8524",
       "finding": "Credential Misuse",
       "confidence": 98,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -152,7 +166,8 @@
       "related_indicator": "IOC-2026-8720",
       "finding": "Biosecurity Policy Violation",
       "confidence": 98,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -162,7 +177,8 @@
       "related_indicator": "IOC-2026-1115",
       "finding": "Known Threat Actor Indicator",
       "confidence": 84,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -172,7 +188,8 @@
       "related_indicator": "IOC-2026-3074",
       "finding": "Credential Misuse",
       "confidence": 88,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -182,7 +199,8 @@
       "related_indicator": "IOC-2026-6269",
       "finding": "Laboratory Information System Anomaly",
       "confidence": 98,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -192,7 +210,8 @@
       "related_indicator": "IOC-2026-7527",
       "finding": "Credential Misuse",
       "confidence": 95,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -202,7 +221,8 @@
       "related_indicator": "IOC-2026-6951",
       "finding": "Credential Misuse",
       "confidence": 85,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -212,7 +232,8 @@
       "related_indicator": "IOC-2026-8522",
       "finding": "Unauthorized Facility Access",
       "confidence": 87,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -222,7 +243,8 @@
       "related_indicator": "IOC-2026-9899",
       "finding": "Credential Misuse",
       "confidence": 84,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -232,7 +254,8 @@
       "related_indicator": "IOC-2026-2742",
       "finding": "Containment Verification",
       "confidence": 83,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -242,7 +265,8 @@
       "related_indicator": "IOC-2026-9803",
       "finding": "Command-and-Control Communication",
       "confidence": 81,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -252,7 +276,8 @@
       "related_indicator": "IOC-2026-9736",
       "finding": "Unauthorized Facility Access",
       "confidence": 94,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -262,7 +287,8 @@
       "related_indicator": "IOC-2026-9460",
       "finding": "Credential Misuse",
       "confidence": 81,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -272,7 +298,8 @@
       "related_indicator": "IOC-2026-3876",
       "finding": "Credential Misuse",
       "confidence": 87,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -282,7 +309,8 @@
       "related_indicator": "IOC-2026-5933",
       "finding": "Laboratory System Modification",
       "confidence": 96,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -292,7 +320,8 @@
       "related_indicator": "IOC-2026-1748",
       "finding": "Credential Misuse",
       "confidence": 84,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -302,7 +331,8 @@
       "related_indicator": "IOC-2026-5097",
       "finding": "Biosecurity Policy Violation",
       "confidence": 89,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -312,7 +342,8 @@
       "related_indicator": "IOC-2026-1799",
       "finding": "Known Threat Actor Indicator",
       "confidence": 91,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -322,7 +353,8 @@
       "related_indicator": "IOC-2026-5647",
       "finding": "Research Data Integrity Anomaly",
       "confidence": 81,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -332,7 +364,8 @@
       "related_indicator": "IOC-2026-9697",
       "finding": "Biosecurity Policy Violation",
       "confidence": 91,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -342,7 +375,8 @@
       "related_indicator": "IOC-2026-9159",
       "finding": "Research Data Integrity Anomaly",
       "confidence": 87,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -352,7 +386,8 @@
       "related_indicator": "IOC-2026-1187",
       "finding": "Unauthorized Facility Access",
       "confidence": 96,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -362,7 +397,8 @@
       "related_indicator": "IOC-2026-6012",
       "finding": "Unauthorized Facility Access",
       "confidence": 90,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -372,7 +408,8 @@
       "related_indicator": "IOC-2026-2988",
       "finding": "Research Workstation Compromise",
       "confidence": 89,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -382,7 +419,8 @@
       "related_indicator": "IOC-2026-1099",
       "finding": "Research Data Integrity Anomaly",
       "confidence": 88,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -392,7 +430,8 @@
       "related_indicator": "IOC-2026-8678",
       "finding": "Laboratory Information System Anomaly",
       "confidence": 86,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -402,7 +441,8 @@
       "related_indicator": "IOC-2026-5036",
       "finding": "Known Threat Actor Indicator",
       "confidence": 86,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -412,7 +452,8 @@
       "related_indicator": "IOC-2026-3936",
       "finding": "Research Workstation Compromise",
       "confidence": 84,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -422,7 +463,8 @@
       "related_indicator": "IOC-2026-1506",
       "finding": "Analyst Intelligence Assessment",
       "confidence": 81,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -432,7 +474,8 @@
       "related_indicator": "IOC-2026-3898",
       "finding": "Credential Misuse",
       "confidence": 98,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -442,7 +485,8 @@
       "related_indicator": "IOC-2026-2415",
       "finding": "Suspicious Network Activity",
       "confidence": 87,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -452,7 +496,8 @@
       "related_indicator": "IOC-2026-4842",
       "finding": "Known Threat Actor Indicator",
       "confidence": 80,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -462,7 +507,8 @@
       "related_indicator": "IOC-2026-4760",
       "finding": "Unauthorized Facility Access",
       "confidence": 94,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -472,7 +518,8 @@
       "related_indicator": "IOC-2026-1150",
       "finding": "Research Data Integrity Anomaly",
       "confidence": 80,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -482,7 +529,8 @@
       "related_indicator": "IOC-2026-4572",
       "finding": "Suspicious Network Activity",
       "confidence": 86,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -492,7 +540,8 @@
       "related_indicator": "IOC-2026-7543",
       "finding": "Unauthorized Facility Access",
       "confidence": 91,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -502,7 +551,8 @@
       "related_indicator": "IOC-2026-3112",
       "finding": "Command-and-Control Communication",
       "confidence": 89,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-24T12:28:57Z"
     },
     {
       "case_id": "BID-2026-7485",
@@ -1484,5 +1534,13 @@
       "confidence": 87,
       "analysis_status": "Correlated"
     }
-  ]
+  ],
+  "lifecycle_processing": {
+    "validated_count": 50,
+    "total_correlation_count": 148,
+    "last_validation_batch_size": 50,
+    "last_validated_at": "2026-12-24T12:28:57Z",
+    "last_updated_by": "process_active_case_stage"
+  },
+  "updated_at": "2026-12-24T12:28:57Z"
 }
