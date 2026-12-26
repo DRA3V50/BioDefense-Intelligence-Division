@@ -13,7 +13,7 @@ Research Facility Intrusion Investigation
 Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
 
 ### Current Status
-Field Coordination
+ESCALATED
 
 ### Severity
 HIGH

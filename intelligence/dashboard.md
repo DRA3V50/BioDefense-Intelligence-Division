@@ -9,7 +9,7 @@
 | Classification | Research Facility Intrusion Investigation |
 | Threat Family | Specimen Tracking Manipulation |
 | Severity | HIGH |
-| Status | Field Coordination |
+| Status | ESCALATED |
 | Phase | Operational Recovery |
 
 ---
