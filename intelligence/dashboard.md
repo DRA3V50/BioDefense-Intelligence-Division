@@ -4,12 +4,12 @@
 
 | Field | Value |
 |------|------|
-| Case ID | BID-2026-7485 |
+| Case ID | BID-2026-3792 |
 | Operation | Coordinated Biomedical Systems Intrusion |
-| Classification | Research Facility Intrusion Investigation |
-| Threat Family | Specimen Tracking Manipulation |
-| Severity | HIGH |
-| Status | ESCALATED |
+| Classification | Biological Research Intelligence Collection |
+| Threat Family | Access Control Record Manipulation |
+| Severity | LOW |
+| Status | Evidence Collection |
 | Phase | Operational Recovery |
 
 ---
@@ -18,10 +18,10 @@
 
 | Field | Value |
 |------|------|
-| Platform | Research Data Repository |
-| Device | Network Security Appliance |
-| Vendor | Dell |
-| Network Zone | Containment Network |
+| Platform | Clinical Research Environment |
+| Device | Access Control Server |
+| Vendor | Palo Alto Networks |
+| Network Zone | Evidence Network |
 
 ---
 
@@ -29,17 +29,17 @@
 
 | Metric | Value |
 |------|------:|
-| Risk Score | 78 |
-| Confidence | 93% |
-| Evidence | 148 |
-| Indicators | 96 |
-| Affected Assets | 23 |
+| Risk Score | 39 |
+| Confidence | 84% |
+| Evidence | 17 |
+| Indicators | 11 |
+| Affected Assets | 4 |
 
 ---
 
 ## Analyst
 
-Lead Analyst: **BioDefense Task Force**
+Lead Analyst: **Analyst Team Delta**
 
 Recommended Action:
 

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "case_id": "BID-2026-3792",
+  "state_revision": 2,
+  "telemetry_source": "SIMULATED",
+  "measurement_status": "SIMULATED",
+  "source_fingerprint": "a243494900ceadc56fc6cfe18f4109277fe190c9e095bfdc5f41e9901d2b8145",
+  "subsystems": {
+    "evidence_pipeline": {
+      "status": "NOMINAL",
+      "health": 94,
+      "led_state": "STEADY",
+      "led_intensity": 0.94
+    },
+    "correlation_engine": {
+      "status": "NOMINAL",
+      "health": 92,
+      "led_state": "STEADY",
+      "led_intensity": 0.92
+    },
+    "case_store": {
+      "status": "NOMINAL",
+      "health": 92,
+      "led_state": "STEADY",
+      "led_intensity": 0.92
+    },
+    "threat_assessment": {
+      "status": "NOMINAL",
+      "health": 89,
+      "led_state": "STEADY",
+      "led_intensity": 0.89
+    }
+  },
+  "telemetry": {
+    "cpu_percent": {
+      "unit": "percent",
+      "samples": [
+        51,
+        51,
+        51,
+        51,
+        54,
+        56,
+        53,
+        55,
+        53,
+        55,
+        53,
+        55
+      ]
+    },
+    "memory_percent": {
+      "unit": "percent",
+      "samples": [
+        33,
+        33,
+        33,
+        36,
+        38,
+        35,
+        37,
+        35,
+        37,
+        35,
+        37,
+        35
+      ]
+    },
+    "network_percent": {
+      "unit": "percent",
+      "samples": [
+        24,
+        24,
+        27,
+        29,
+        26,
+        28,
+        26,
+        28,
+        26,
+        28,
+        26,
+        28
+      ]
+    },
+    "disk_percent": {
+      "unit": "percent",
+      "samples": [
+        29,
+        32,
+        34,
+        31,
+        33,
+        31,
+        33,
+        31,
+        33,
+        31,
+        33,
+        31
+      ]
+    },
+    "queue_depth": {
+      "unit": "count",
+      "samples": [
+        6,
+        8,
+        5,
+        7,
+        5,
+        7,
+        5,
+        7,
+        5,
+        7,
+        5,
+        7
+      ]
+    }
+  },
+  "updated_at": "2026-12-26T11:43:38Z"
+}

@@ -1,0 +1,178 @@
+{
+  "schema_version": 2,
+  "case_id": "BID-2026-3792",
+  "generated_at": "2026-12-26T11:43:26Z",
+  "correlation_count": 17,
+  "correlations": [
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0001",
+      "artifact_type": "Access Control Log",
+      "artifact_path": "artifacts/access_control_log.json",
+      "related_indicator": "IOC-2026-6522",
+      "finding": "Unauthorized Facility Access",
+      "confidence": 80,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0002",
+      "artifact_type": "Laboratory Information System Audit Log",
+      "artifact_path": "artifacts/analyst_notes.md",
+      "related_indicator": "IOC-2026-6324",
+      "finding": "Laboratory Information System Anomaly",
+      "confidence": 93,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0003",
+      "artifact_type": "Network Connection Record",
+      "artifact_path": "artifacts/analyst_notes.md",
+      "related_indicator": "IOC-2026-3043",
+      "finding": "Command-and-Control Communication",
+      "confidence": 88,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0004",
+      "artifact_type": "Firewall Log",
+      "artifact_path": "artifacts/firewall_log.json",
+      "related_indicator": "IOC-2026-5518",
+      "finding": "Suspicious Network Activity",
+      "confidence": 88,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0005",
+      "artifact_type": "Network Connection Record",
+      "artifact_path": "artifacts/analyst_notes.md",
+      "related_indicator": "IOC-2026-4753",
+      "finding": "Command-and-Control Communication",
+      "confidence": 83,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0006",
+      "artifact_type": "Laboratory Information System Audit Log",
+      "artifact_path": "artifacts/analyst_notes.md",
+      "related_indicator": "IOC-2026-8945",
+      "finding": "Laboratory Information System Anomaly",
+      "confidence": 83,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0007",
+      "artifact_type": "Threat Intelligence Record",
+      "artifact_path": "artifacts/analyst_notes.md",
+      "related_indicator": "IOC-2026-1943",
+      "finding": "Known Threat Actor Indicator",
+      "confidence": 88,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0008",
+      "artifact_type": "Biosecurity Audit Record",
+      "artifact_path": "artifacts/analyst_notes.md",
+      "related_indicator": "IOC-2026-8902",
+      "finding": "Biosecurity Policy Violation",
+      "confidence": 95,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0009",
+      "artifact_type": "Containment Validation Record",
+      "artifact_path": "artifacts/analyst_notes.md",
+      "related_indicator": "IOC-2026-2209",
+      "finding": "Containment Verification",
+      "confidence": 96,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0010",
+      "artifact_type": "Access Control Log",
+      "artifact_path": "artifacts/access_control_log.json",
+      "related_indicator": "IOC-2026-7659",
+      "finding": "Unauthorized Facility Access",
+      "confidence": 91,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0011",
+      "artifact_type": "Research Workstation Event Log",
+      "artifact_path": "artifacts/analyst_notes.md",
+      "related_indicator": "IOC-2026-5404",
+      "finding": "Research Workstation Compromise",
+      "confidence": 86,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0012",
+      "artifact_type": "Laboratory Information System Audit Log",
+      "artifact_path": "artifacts/analyst_notes.md",
+      "related_indicator": "IOC-2026-6432",
+      "finding": "Laboratory Information System Anomaly",
+      "confidence": 84,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0013",
+      "artifact_type": "Laboratory Information System Audit Log",
+      "artifact_path": "artifacts/analyst_notes.md",
+      "related_indicator": "IOC-2026-4521",
+      "finding": "Laboratory Information System Anomaly",
+      "confidence": 90,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0014",
+      "artifact_type": "Research Data Integrity Record",
+      "artifact_path": "artifacts/analyst_notes.md",
+      "related_indicator": "IOC-2026-3810",
+      "finding": "Research Data Integrity Anomaly",
+      "confidence": 88,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0015",
+      "artifact_type": "Analyst Observation",
+      "artifact_path": "artifacts/analyst_notes.md",
+      "related_indicator": "IOC-2026-8976",
+      "finding": "Analyst Intelligence Assessment",
+      "confidence": 98,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0016",
+      "artifact_type": "Analyst Observation",
+      "artifact_path": "artifacts/analyst_notes.md",
+      "related_indicator": "IOC-2026-2282",
+      "finding": "Analyst Intelligence Assessment",
+      "confidence": 95,
+      "analysis_status": "Correlated"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "evidence_id": "BID-2026-3792-EV-0017",
+      "artifact_type": "Authentication Log",
+      "artifact_path": "artifacts/analyst_notes.md",
+      "related_indicator": "IOC-2026-1287",
+      "finding": "Credential Misuse",
+      "confidence": 84,
+      "analysis_status": "Correlated"
+    }
+  ]
+}

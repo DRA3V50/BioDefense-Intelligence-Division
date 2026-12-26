@@ -1,47 +1,47 @@
 # Threat Actor Intelligence Profile
 
 ## Threat Designation
-Specimen Tracking Manipulation
+Access Control Record Manipulation
 
 ---
 
 ## Primary Alias
-Project Chimera
+Cerberus Group
 
 ---
 
 ## Attribution
-Multiple Regions
+Foreign Intelligence Interest
 
 ---
 
 ## Observed Motivation
-Laboratory System Sabotage
+Medical Infrastructure Disruption
 
 ---
 
 ## Operational Sophistication
-High
+Nation-State Level
 
 ---
 
 ## Confidence
-93%
+84%
 
 ---
 
 ## Observed Techniques
-- Exposed Remote Service
-- Laboratory Data Manipulation
-- Credential Abuse
-- Lateral Movement
-- Encrypted Data Staging
+- Unauthorized Physical Access
+- Laboratory Network Reconnaissance
+- Privilege Escalation
 - Insider Access Abuse
+- Research Data Exfiltration
+- Encrypted Data Staging
 
 ---
 
 ## Reviewing Analyst
-BioDefense Task Force
+Analyst Team Delta
 
 **Analyst Note:** Awaiting corroborating evidence before escalating attribution confidence.
 
@@ -53,7 +53,7 @@ Coordinated Biomedical Systems Intrusion
 ---
 
 ## Primary Target
-Research Facility Intrusion Investigation
+Biological Research Intelligence Collection
 
 ---
 

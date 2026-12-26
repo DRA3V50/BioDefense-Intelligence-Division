@@ -1,6 +1,6 @@
 # BioDefense Command Brief
 
-**Generated:** 2026-12-26 01:12 UTC
+**Generated:** 2026-12-26 11:43 UTC
 
 ---
 
@@ -12,21 +12,21 @@
 
 **Campaign Phase:** Operational Recovery
 
-**Containment Level:** SEVERE
+**Containment Level:** HIGH
 
 ---
 
 ## Active Investigation
 
-**Case ID:** BID-2026-7485
+**Case ID:** BID-2026-3792
 
-**Classification:** Research Facility Intrusion Investigation
+**Classification:** Biological Research Intelligence Collection
 
-**Severity:** HIGH
+**Severity:** LOW
 
-**Threat Family:** Specimen Tracking Manipulation
+**Threat Family:** Access Control Record Manipulation
 
-**Confidence:** 93%
+**Confidence:** 84%
 
 ---
 
@@ -38,21 +38,21 @@ Collected artifacts support continued investigation into cyber-enabled activity 
 
 ## Evidence Summary
 
-Evidence Collected: **148**
+Evidence Collected: **17**
 
-Indicators: **96**
+Indicators: **11**
 
-Priority: **HIGH**
+Priority: **ROUTINE**
 
 ---
 
 ## Current Response
 
 Lead Analyst:
-**BioDefense Task Force**
+**Analyst Team Delta**
 
 Initial Access:
-**Exposed Remote Service**
+**Unauthorized Physical Access**
 
 Recommended Action:
 **Verify recovery controls and prepare the final operational assessment.**
@@ -62,26 +62,26 @@ Recommended Action:
 ## Campaign Status
 
 Active Cases:
-**150**
+**151**
 
 Confirmed Intrusions:
 **22**
 
 Total Evidence:
-**101940**
+**101957**
 
 Total Indicators:
-**65397**
+**65408**
 
 ---
 
 ## Operational Highlights
 
-- 148 evidence items are associated with the active investigation.
-- 96 indicators are currently linked to the case.
-- Containment remains at **SEVERE**.
-- Analyst confidence is **93%**.
-- Current investigation priority is **HIGH**.
+- 17 evidence items are associated with the active investigation.
+- 11 indicators are currently linked to the case.
+- Containment remains at **HIGH**.
+- Analyst confidence is **84%**.
+- Current investigation priority is **ROUTINE**.
 
 ---
 

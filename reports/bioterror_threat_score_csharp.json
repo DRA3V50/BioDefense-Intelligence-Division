@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26 01:12 UTC",
+  "generatedAt": "2026-12-26 11:43 UTC",
   "engine": {
     "name": "BioDefense C# Bioterror Threat Scoring Engine",
     "version": "1.1.0",
@@ -7,111 +7,107 @@
     "scoringModel": "Risk-Anchored Saturating Evidence Model"
   },
   "investigation": {
-    "caseId": "BID-2026-7485",
-    "caseRevision": 18,
+    "caseId": "BID-2026-3792",
+    "caseRevision": 2,
     "campaignId": "BDC-2026-001",
     "operation": "Coordinated Biomedical Systems Intrusion",
-    "classification": "Research Facility Intrusion Investigation",
-    "threatFamily": "Specimen Tracking Manipulation",
-    "severity": "HIGH",
-    "priority": "HIGH",
-    "riskScore": 78,
-    "confidence": 93,
+    "classification": "Biological Research Intelligence Collection",
+    "threatFamily": "Access Control Record Manipulation",
+    "severity": "LOW",
+    "priority": "ROUTINE",
+    "riskScore": 39,
+    "confidence": 84,
     "containmentPhase": "Operational Recovery",
-    "affectedPlatform": "Research Data Repository",
-    "affectedAssets": 23
+    "affectedPlatform": "Clinical Research Environment",
+    "affectedAssets": 4
   },
   "assessment": {
-    "overallScore": 69,
-    "overallLevel": "ELEVATED",
+    "overallScore": 32,
+    "overallLevel": "GUARDED",
     "dimensions": {
       "threatActorIntent": {
-        "score": 61,
-        "level": "ELEVATED"
+        "score": 22,
+        "level": "GUARDED"
       },
       "threatActorCapability": {
-        "score": 60,
-        "level": "ELEVATED"
+        "score": 21,
+        "level": "GUARDED"
       },
       "biologicalTargetValue": {
-        "score": 53,
-        "level": "ELEVATED"
+        "score": 19,
+        "level": "LOW"
       },
       "laboratoryAndSpecimenImpact": {
-        "score": 56,
-        "level": "ELEVATED"
+        "score": 21,
+        "level": "GUARDED"
       },
       "publicHealthRisk": {
-        "score": 58,
-        "level": "ELEVATED"
+        "score": 23,
+        "level": "GUARDED"
       },
       "cyberToPhysicalEscalation": {
-        "score": 59,
-        "level": "ELEVATED"
+        "score": 24,
+        "level": "GUARDED"
       },
       "attributionConfidence": {
-        "score": 84,
+        "score": 68,
         "level": "MODERATE"
       },
       "containmentConfidence": {
-        "score": 86,
-        "level": "HIGH"
+        "score": 81,
+        "level": "MODERATE"
       }
     }
   },
   "evidenceBasis": {
-    "evidenceRecords": 148,
-    "correlationRecords": 148,
-    "integrityVerifiedRecords": 148,
-    "pendingAnalystReview": 0,
+    "evidenceRecords": 17,
+    "correlationRecords": 17,
+    "integrityVerifiedRecords": 17,
+    "pendingAnalystReview": 17,
     "priorityFindings": [
       {
-        "finding": "Credential Misuse",
-        "correlations": 20
-      },
-      {
-        "finding": "Known Threat Actor Indicator",
-        "correlations": 14
-      },
-      {
-        "finding": "Suspicious Network Activity",
-        "correlations": 14
-      },
-      {
-        "finding": "Unauthorized Facility Access",
-        "correlations": 14
-      },
-      {
-        "finding": "Research Data Integrity Anomaly",
-        "correlations": 13
+        "finding": "Laboratory Information System Anomaly",
+        "correlations": 4
       },
       {
         "finding": "Analyst Intelligence Assessment",
-        "correlations": 12
-      },
-      {
-        "finding": "Laboratory System Modification",
-        "correlations": 12
-      },
-      {
-        "finding": "Research Workstation Compromise",
-        "correlations": 12
+        "correlations": 2
       },
       {
         "finding": "Command-and-Control Communication",
-        "correlations": 11
+        "correlations": 2
       },
       {
-        "finding": "Containment Verification",
-        "correlations": 9
-      },
-      {
-        "finding": "Laboratory Information System Anomaly",
-        "correlations": 9
+        "finding": "Unauthorized Facility Access",
+        "correlations": 2
       },
       {
         "finding": "Biosecurity Policy Violation",
-        "correlations": 8
+        "correlations": 1
+      },
+      {
+        "finding": "Containment Verification",
+        "correlations": 1
+      },
+      {
+        "finding": "Credential Misuse",
+        "correlations": 1
+      },
+      {
+        "finding": "Known Threat Actor Indicator",
+        "correlations": 1
+      },
+      {
+        "finding": "Research Data Integrity Anomaly",
+        "correlations": 1
+      },
+      {
+        "finding": "Research Workstation Compromise",
+        "correlations": 1
+      },
+      {
+        "finding": "Suspicious Network Activity",
+        "correlations": 1
       }
     ]
   },

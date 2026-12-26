@@ -3,38 +3,38 @@
 ## Investigation
 
 Case ID:
-BID-2026-7485
+BID-2026-3792
 
 Operation:
 Coordinated Biomedical Systems Intrusion
 
 Classification:
-Research Facility Intrusion Investigation
+Biological Research Intelligence Collection
 
 Threat Family:
-Specimen Tracking Manipulation
+Access Control Record Manipulation
 
 ---
 
 ## Protected Asset
 
 Facility:
-Ashcroft Biomedical Center
+National Pathogen Research Facility
 
 Platform:
-Research Data Repository
+Clinical Research Environment
 
 Device:
-Network Security Appliance
+Access Control Server
 
 Vendor:
-Dell
+Palo Alto Networks
 
 Operating System:
-Windows Server 2025
+VMware ESXi 9
 
 Security Zone:
-Containment Network
+Evidence Network
 
 ---
 
@@ -44,20 +44,20 @@ Current Phase:
 Operational Recovery
 
 Status:
-Isolated From Production
+Active Investigation
 
 Priority:
-HIGH
+ROUTINE
 
 Confidence:
-93%
+84%
 
 ---
 
 ## Analyst Assessment
 
 Lead Analyst:
-BioDefense Task Force
+Analyst Team Delta
 
 Recommended Action:
 Verify recovery controls and prepare the final operational assessment.

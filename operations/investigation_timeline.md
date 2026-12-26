@@ -2,35 +2,35 @@
 
 **Operation:** Coordinated Biomedical Systems Intrusion
 
-**Case ID:** BID-2026-7485
+**Case ID:** BID-2026-3792
 
-**Generated:** 2026-12-26 01:12 UTC
+**Generated:** 2026-12-26 11:43 UTC
 
 ---
 
 | Timestamp | Event | Description |
 |---|---|---|
-| 2026-12-25 19:12 UTC | Initial Detection | Potential activity associated with Specimen Tracking Manipulation was detected. |
-| 2026-12-25 20:12 UTC | Case Opened | Investigation BID-2026-7485 was opened and assigned to BioDefense Task Force. |
-| 2026-12-25 21:12 UTC | Initial Access Reviewed | Analysts identified the suspected initial access vector as Exposed Remote Service. |
-| 2026-12-25 22:12 UTC | Evidence Collection | 148 evidence items and 96 indicators were associated with the active investigation. |
-| 2026-12-25 23:12 UTC | Containment Assessment | Containment was assessed at SEVERE. |
-| 2026-12-26 00:12 UTC | Operational Review | Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems. |
-| 2026-12-26 01:12 UTC | Current Priority | Verify recovery controls and prepare the final operational assessment. |
+| 2026-12-26 05:43 UTC | Initial Detection | Potential activity associated with Access Control Record Manipulation was detected. |
+| 2026-12-26 06:43 UTC | Case Opened | Investigation BID-2026-3792 was opened and assigned to Analyst Team Delta. |
+| 2026-12-26 07:43 UTC | Initial Access Reviewed | Analysts identified the suspected initial access vector as Unauthorized Physical Access. |
+| 2026-12-26 08:43 UTC | Evidence Collection | 17 evidence items and 11 indicators were associated with the active investigation. |
+| 2026-12-26 09:43 UTC | Containment Assessment | Containment was assessed at HIGH. |
+| 2026-12-26 10:43 UTC | Operational Review | Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems. |
+| 2026-12-26 11:43 UTC | Current Priority | Verify recovery controls and prepare the final operational assessment. |
 
 ---
 
 ## Current Status
 
-**Severity:** HIGH
+**Severity:** LOW
 
-**Priority:** HIGH
+**Priority:** ROUTINE
 
-**Confidence:** 93%
+**Confidence:** 84%
 
 **Campaign Phase:** Operational Recovery
 
-**Containment Level:** SEVERE
+**Containment Level:** HIGH
 
 ---
 

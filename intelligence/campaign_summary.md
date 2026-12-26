@@ -3,60 +3,60 @@
 ## Current Investigation
 
 Case ID:
-BID-2026-7485
+BID-2026-3792
 
 Operation:
 Coordinated Biomedical Systems Intrusion
 
 Classification:
-Research Facility Intrusion Investigation
+Biological Research Intelligence Collection
 
 Threat Family:
-Specimen Tracking Manipulation
+Access Control Record Manipulation
 
 Current Phase:
 Operational Recovery
 
 Status:
-ESCALATED
+Evidence Collection
 
 ---
 
 ## Protected Environment
 
 Platform:
-Research Data Repository
+Clinical Research Environment
 
 Device:
-Network Security Appliance
+Access Control Server
 
 Vendor:
-Dell
+Palo Alto Networks
 
 Security Zone:
-Containment Network
+Evidence Network
 
 ---
 
 ## Investigation Metrics
 
 Investigations Recorded:
-158
+159
 
 Evidence Collected:
-148
+17
 
 Indicators Identified:
-96
+11
 
 Affected Assets:
-23
+4
 
 Confidence:
-93%
+84%
 
 Risk Score:
-78
+39
 
 ---
 
