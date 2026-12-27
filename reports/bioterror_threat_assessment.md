@@ -2,7 +2,7 @@
 
 ## Bioterror Threat Assessment
 
-**Generated:** 2026-12-27 00:49 UTC
+**Generated:** 2026-12-27 11:50 UTC
 
 ---
 
@@ -76,7 +76,7 @@ The active Biological Research Intelligence Collection concerns suspected Access
 
 **Integrity-Verified Records:** 17
 
-**Pending Analyst Review:** 11
+**Pending Analyst Review:** 8
 
 ### Priority Findings
 
