@@ -1,7 +1,7 @@
 <!-- FSE-REPORT-START -->
 
 <p align="center">
-  <img src="assets/biodefense-case-scan.gif?v=0e638bfabfd5" alt="Current BioDefense intelligence case interface" width="100%">
+  <img src="assets/biodefense-case-scan.gif?v=25f327b6d30b" alt="Current BioDefense intelligence case interface" width="100%">
 </p>
 
 # BioDefense-Intelligence-Division
@@ -210,7 +210,7 @@ The active investigation persists across scheduled workflow executions and advan
       <td valign="top" align="right">17</td>
       <td valign="top" align="right">17</td>
       <td valign="top" align="right">17</td>
-      <td valign="top" align="right">14</td>
+      <td valign="top" align="right">11</td>
     </tr>
   </tbody>
 </table>

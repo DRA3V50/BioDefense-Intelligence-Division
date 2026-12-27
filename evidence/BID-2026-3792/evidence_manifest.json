@@ -69,7 +69,8 @@
       "integrity_status": "Verified",
       "sha256": "a1f25116a5b7f8d37567fc47078704307a95fcfae79cbe0a39d4dd594980e9ab",
       "classification": "Biological Research Intelligence Collection",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-27T00:49:03Z"
     },
     {
       "evidence_id": "BID-2026-3792-EV-0005",
@@ -85,7 +86,8 @@
       "integrity_status": "Verified",
       "sha256": "b1813e3087fcca71544354d6db8e9795c46d1797242ec1bf1a2de57fe4b50278",
       "classification": "Biological Research Intelligence Collection",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-27T00:49:03Z"
     },
     {
       "evidence_id": "BID-2026-3792-EV-0006",
@@ -101,7 +103,8 @@
       "integrity_status": "Verified",
       "sha256": "c6ad915a92bfd38c7c8522fa39e786d2e9c1c23197ca85a673be557124355b31",
       "classification": "Biological Research Intelligence Collection",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2026-12-27T00:49:03Z"
     },
     {
       "evidence_id": "BID-2026-3792-EV-0007",
@@ -281,11 +284,11 @@
     }
   ],
   "lifecycle_processing": {
-    "reviewed_count": 3,
+    "reviewed_count": 6,
     "total_evidence_count": 17,
     "last_review_batch_size": 3,
-    "last_reviewed_at": "2026-12-26T18:06:47Z",
+    "last_reviewed_at": "2026-12-27T00:49:03Z",
     "last_updated_by": "process_active_case_stage"
   },
-  "updated_at": "2026-12-26T18:06:47Z"
+  "updated_at": "2026-12-27T00:49:03Z"
 }

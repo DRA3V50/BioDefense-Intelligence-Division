@@ -40,7 +40,20 @@
       "zone": "Evidence Network",
       "intensity": 45,
       "idempotency_key": "evidence-review-3-of-17"
+    },
+    {
+      "event_id": "BID-2026-3792-EVT-0004",
+      "case_id": "BID-2026-3792",
+      "sequence": 4,
+      "timestamp": "2026-12-27T00:49:03Z",
+      "event_type": "EVIDENCE_REVIEW_PROGRESS",
+      "message": "Evidence review progress: 6/17 reviewed",
+      "severity": "LOW",
+      "source": "process_active_case_stage",
+      "zone": "Evidence Network",
+      "intensity": 45,
+      "idempotency_key": "evidence-review-6-of-17"
     }
   ],
-  "updated_at": "2026-12-26T18:06:47Z"
+  "updated_at": "2026-12-27T00:49:03Z"
 }
