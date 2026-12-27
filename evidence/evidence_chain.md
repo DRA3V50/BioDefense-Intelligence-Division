@@ -1,6 +1,6 @@
 # Evidence Chain Analysis
 
-**Generated:** 2026-12-27 11:50 UTC
+**Generated:** 2026-12-27 18:38 UTC
 
 **Case ID:** BID-2026-3792
 
@@ -41,7 +41,7 @@ evidence correlations, and the active case assessment.
 - **BID-2026-3792-EV-0001** — Access Control Log  
   Source: **Access Control Server** | Vendor: **Palo Alto Networks** | Integrity: **Verified** | Review: **Reviewed**
 - **BID-2026-3792-EV-0010** — Access Control Log  
-  Source: **Access Control Server** | Vendor: **Palo Alto Networks** | Integrity: **Verified** | Review: **Pending Analyst Review**
+  Source: **Access Control Server** | Vendor: **Palo Alto Networks** | Integrity: **Verified** | Review: **Reviewed**
 
 ### Investigative Reasoning
 
@@ -66,7 +66,7 @@ chain-of-custody records should be verified before final attribution.
 - **BID-2026-3792-EV-0006** — Laboratory Information System Audit Log  
   Source: **Access Control Server** | Vendor: **Palo Alto Networks** | Integrity: **Verified** | Review: **Reviewed**
 - **BID-2026-3792-EV-0012** — Laboratory Information System Audit Log  
-  Source: **Access Control Server** | Vendor: **Palo Alto Networks** | Integrity: **Verified** | Review: **Pending Analyst Review**
+  Source: **Access Control Server** | Vendor: **Palo Alto Networks** | Integrity: **Verified** | Review: **Reviewed**
 - **BID-2026-3792-EV-0013** — Laboratory Information System Audit Log  
   Source: **Access Control Server** | Vendor: **Palo Alto Networks** | Integrity: **Verified** | Review: **Pending Analyst Review**
 
@@ -196,7 +196,7 @@ chain-of-custody records should be verified before final attribution.
 ### Supporting Evidence
 
 - **BID-2026-3792-EV-0011** — Research Workstation Event Log  
-  Source: **Access Control Server** | Vendor: **Palo Alto Networks** | Integrity: **Verified** | Review: **Pending Analyst Review**
+  Source: **Access Control Server** | Vendor: **Palo Alto Networks** | Integrity: **Verified** | Review: **Reviewed**
 
 ### Investigative Reasoning
 
