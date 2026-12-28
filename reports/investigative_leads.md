@@ -2,7 +2,7 @@
 
 ## Investigative Leads and Intelligence Gaps
 
-**Generated:** 2026-12-27 18:38 UTC
+**Generated:** 2026-12-28 01:07 UTC
 
 ---
 
@@ -218,7 +218,7 @@ The activity may represent reconnaissance, access development, control bypass, o
 - The investigation has not confirmed whether physical specimens or laboratory processes were affected.
 - The threat actor's final objective—espionage, sabotage, disruption, or attack preparation—remains under assessment.
 - Public-health consequences cannot be determined without validated biological-impact evidence.
-- 5 evidence records remain pending analyst review.
+- 2 evidence records remain pending analyst review.
 
 ---
 
