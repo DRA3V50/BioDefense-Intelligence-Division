@@ -92,7 +92,33 @@
       "zone": "Evidence Network",
       "intensity": 45,
       "idempotency_key": "evidence-review-15-of-17"
+    },
+    {
+      "event_id": "BID-2026-3792-EVT-0008",
+      "case_id": "BID-2026-3792",
+      "sequence": 8,
+      "timestamp": "2026-12-28T14:17:25Z",
+      "event_type": "EVIDENCE_REVIEW_PROGRESS",
+      "message": "Evidence review progress: 17/17 reviewed",
+      "severity": "LOW",
+      "source": "process_active_case_stage",
+      "zone": "Evidence Network",
+      "intensity": 45,
+      "idempotency_key": "evidence-review-17-of-17"
+    },
+    {
+      "event_id": "BID-2026-3792-EVT-0009",
+      "case_id": "BID-2026-3792",
+      "sequence": 9,
+      "timestamp": "2026-12-28T14:17:25Z",
+      "event_type": "WORKFLOW_STAGE_CHANGED",
+      "message": "Workflow advanced to VALIDATION: all evidence records have completed review states.",
+      "severity": "LOW",
+      "source": "case_lifecycle",
+      "zone": "Evidence Network",
+      "intensity": 58,
+      "idempotency_key": "revision-9-WORKFLOW_STAGE_CHANGED"
     }
   ],
-  "updated_at": "2026-12-28T01:07:01Z"
+  "updated_at": "2026-12-28T14:17:25Z"
 }

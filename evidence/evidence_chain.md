@@ -1,6 +1,6 @@
 # Evidence Chain Analysis
 
-**Generated:** 2026-12-28 01:07 UTC
+**Generated:** 2026-12-28 14:17 UTC
 
 **Case ID:** BID-2026-3792
 
@@ -240,7 +240,7 @@ chain-of-custody records should be verified before final attribution.
 - **BID-2026-3792-EV-0015** — Analyst Observation  
   Source: **Access Control Server** | Vendor: **Palo Alto Networks** | Integrity: **Verified** | Review: **Reviewed**
 - **BID-2026-3792-EV-0016** — Analyst Observation  
-  Source: **Access Control Server** | Vendor: **Palo Alto Networks** | Integrity: **Verified** | Review: **Pending Analyst Review**
+  Source: **Access Control Server** | Vendor: **Palo Alto Networks** | Integrity: **Verified** | Review: **Reviewed**
 
 ### Investigative Reasoning
 
@@ -261,7 +261,7 @@ chain-of-custody records should be verified before final attribution.
 ### Supporting Evidence
 
 - **BID-2026-3792-EV-0017** — Authentication Log  
-  Source: **Access Control Server** | Vendor: **Palo Alto Networks** | Integrity: **Verified** | Review: **Pending Analyst Review**
+  Source: **Access Control Server** | Vendor: **Palo Alto Networks** | Integrity: **Verified** | Review: **Reviewed**
 
 ### Investigative Reasoning
 
