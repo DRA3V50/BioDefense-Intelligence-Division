@@ -78,7 +78,8 @@
       "related_indicator": "IOC-2026-1943",
       "finding": "Known Threat Actor Indicator",
       "confidence": 88,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-29T13:33:35Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -88,7 +89,8 @@
       "related_indicator": "IOC-2026-8902",
       "finding": "Biosecurity Policy Violation",
       "confidence": 95,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-29T13:33:35Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -98,7 +100,8 @@
       "related_indicator": "IOC-2026-2209",
       "finding": "Containment Verification",
       "confidence": 96,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-29T13:33:35Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -108,7 +111,8 @@
       "related_indicator": "IOC-2026-7659",
       "finding": "Unauthorized Facility Access",
       "confidence": 91,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-29T13:33:35Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -118,7 +122,8 @@
       "related_indicator": "IOC-2026-5404",
       "finding": "Research Workstation Compromise",
       "confidence": 86,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-29T13:33:35Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -128,7 +133,8 @@
       "related_indicator": "IOC-2026-6432",
       "finding": "Laboratory Information System Anomaly",
       "confidence": 84,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-29T13:33:35Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -182,11 +188,11 @@
     }
   ],
   "lifecycle_processing": {
-    "validated_count": 6,
+    "validated_count": 12,
     "total_correlation_count": 17,
     "last_validation_batch_size": 6,
-    "last_validated_at": "2026-12-29T03:46:00Z",
+    "last_validated_at": "2026-12-29T13:33:35Z",
     "last_updated_by": "process_active_case_stage"
   },
-  "updated_at": "2026-12-29T03:46:00Z"
+  "updated_at": "2026-12-29T13:33:35Z"
 }
