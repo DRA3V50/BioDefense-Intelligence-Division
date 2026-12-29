@@ -12,7 +12,8 @@
       "related_indicator": "IOC-2026-6522",
       "finding": "Unauthorized Facility Access",
       "confidence": 80,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-29T03:46:00Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -22,7 +23,8 @@
       "related_indicator": "IOC-2026-6324",
       "finding": "Laboratory Information System Anomaly",
       "confidence": 93,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-29T03:46:00Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -32,7 +34,8 @@
       "related_indicator": "IOC-2026-3043",
       "finding": "Command-and-Control Communication",
       "confidence": 88,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-29T03:46:00Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -42,7 +45,8 @@
       "related_indicator": "IOC-2026-5518",
       "finding": "Suspicious Network Activity",
       "confidence": 88,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-29T03:46:00Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -52,7 +56,8 @@
       "related_indicator": "IOC-2026-4753",
       "finding": "Command-and-Control Communication",
       "confidence": 83,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-29T03:46:00Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -62,7 +67,8 @@
       "related_indicator": "IOC-2026-8945",
       "finding": "Laboratory Information System Anomaly",
       "confidence": 83,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-29T03:46:00Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -174,5 +180,13 @@
       "confidence": 84,
       "analysis_status": "Correlated"
     }
-  ]
+  ],
+  "lifecycle_processing": {
+    "validated_count": 6,
+    "total_correlation_count": 17,
+    "last_validation_batch_size": 6,
+    "last_validated_at": "2026-12-29T03:46:00Z",
+    "last_updated_by": "process_active_case_stage"
+  },
+  "updated_at": "2026-12-29T03:46:00Z"
 }
