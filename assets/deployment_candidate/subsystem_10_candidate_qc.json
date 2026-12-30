@@ -9,34 +9,34 @@
   "display_threat_family": "ACCESS CONTROL TAMPERING",
   "frozen_v2_renderer_sha256": "48ff6562b5f66fa3aa299b65ab17c4d2d69eedb8c38c917ed11de5446751e9fa",
   "state_hashes_after": {
-    "cases/state/BID-2026-3792/anomaly_history.json": "ff800f8f06f32dcb3b26cfeb28408d4dff924578164f5ed262defaf5332c0c95",
-    "cases/state/BID-2026-3792/events.json": "d7a7833626db4bd4c2a88ce5f4c0e6cd5fe78fbbbdc94af7681f97cd3e41e3e8",
-    "cases/state/BID-2026-3792/relationships.json": "fd09a68e0f75c7b1ab4751f06ad412b89a331514538c49345b101bc564601875",
-    "cases/state/BID-2026-3792/system_status.json": "e58a0983a977868219303b501047e4a4ebca45be853f2471155be27b8ebf5954",
-    "cases/state/BID-2026-3792/threat_history.json": "882b69dbe48d47c972a2a4f7b96b80b27d998eef924c83ee80e0b6ba32e77de8",
-    "data/current_case.json": "728b73947f41acd3fa7f6717823bafca02fa731afec582a97159ee80700f6136",
+    "cases/state/BID-2026-3792/anomaly_history.json": "af55608ebb867141d4c87d710498471e0e05cbade999890d379db688356cb9f6",
+    "cases/state/BID-2026-3792/events.json": "019e7c43eb986e48d90d3054cd5f8355347ce8e002dbd629e41eab1988344575",
+    "cases/state/BID-2026-3792/relationships.json": "79a938bf34315df4399ec312a6c4566be99ad51483fc90d3794fdabae9327aae",
+    "cases/state/BID-2026-3792/system_status.json": "2a805c5f23df8787e1cdba2539aed400a34ec3b74ec2ce7f9fe997d6867f8955",
+    "cases/state/BID-2026-3792/threat_history.json": "efc1175ad2e0d322862b737bff40e3f4a51a4a7d18028b6dad946048e81cb508",
+    "data/current_case.json": "5719f4d21a42ed27a0268fc84ee17b2a22d694d5cebc63bb15b3e473b588c188",
     "evidence/BID-2026-3792/evidence_correlations.json": "7410181e5ad2dd8500bbcf5549f5e3858867fd99c29ba5f2292f9b6aa72de0f3",
     "evidence/BID-2026-3792/evidence_manifest.json": "84874bc74647ed47faa62ec1b39c36a514ba421ba46d099b02f5d52471d0fe6f",
     "operations/active_operation.json": "db38d51597f879f451b7adb6dc749899a20b7a2593db218e7f7d5808d6533334",
-    "reports/bioterror_threat_score_csharp.json": "c0d49e21f6f60a44bc12e388347dccdc2f14f7e9b085a13af8c8131057adecaa"
+    "reports/bioterror_threat_score_csharp.json": "fc7f5584c91df11ada3e8f9c2572b69e9a20a767d926d077d7a1404765edf804"
   },
   "state_hashes_before": {
-    "cases/state/BID-2026-3792/anomaly_history.json": "ff800f8f06f32dcb3b26cfeb28408d4dff924578164f5ed262defaf5332c0c95",
-    "cases/state/BID-2026-3792/events.json": "d7a7833626db4bd4c2a88ce5f4c0e6cd5fe78fbbbdc94af7681f97cd3e41e3e8",
-    "cases/state/BID-2026-3792/relationships.json": "fd09a68e0f75c7b1ab4751f06ad412b89a331514538c49345b101bc564601875",
-    "cases/state/BID-2026-3792/system_status.json": "e58a0983a977868219303b501047e4a4ebca45be853f2471155be27b8ebf5954",
-    "cases/state/BID-2026-3792/threat_history.json": "882b69dbe48d47c972a2a4f7b96b80b27d998eef924c83ee80e0b6ba32e77de8",
-    "data/current_case.json": "728b73947f41acd3fa7f6717823bafca02fa731afec582a97159ee80700f6136",
+    "cases/state/BID-2026-3792/anomaly_history.json": "af55608ebb867141d4c87d710498471e0e05cbade999890d379db688356cb9f6",
+    "cases/state/BID-2026-3792/events.json": "019e7c43eb986e48d90d3054cd5f8355347ce8e002dbd629e41eab1988344575",
+    "cases/state/BID-2026-3792/relationships.json": "79a938bf34315df4399ec312a6c4566be99ad51483fc90d3794fdabae9327aae",
+    "cases/state/BID-2026-3792/system_status.json": "2a805c5f23df8787e1cdba2539aed400a34ec3b74ec2ce7f9fe997d6867f8955",
+    "cases/state/BID-2026-3792/threat_history.json": "efc1175ad2e0d322862b737bff40e3f4a51a4a7d18028b6dad946048e81cb508",
+    "data/current_case.json": "5719f4d21a42ed27a0268fc84ee17b2a22d694d5cebc63bb15b3e473b588c188",
     "evidence/BID-2026-3792/evidence_correlations.json": "7410181e5ad2dd8500bbcf5549f5e3858867fd99c29ba5f2292f9b6aa72de0f3",
     "evidence/BID-2026-3792/evidence_manifest.json": "84874bc74647ed47faa62ec1b39c36a514ba421ba46d099b02f5d52471d0fe6f",
     "operations/active_operation.json": "db38d51597f879f451b7adb6dc749899a20b7a2593db218e7f7d5808d6533334",
-    "reports/bioterror_threat_score_csharp.json": "c0d49e21f6f60a44bc12e388347dccdc2f14f7e9b085a13af8c8131057adecaa"
+    "reports/bioterror_threat_score_csharp.json": "fc7f5584c91df11ada3e8f9c2572b69e9a20a767d926d077d7a1404765edf804"
   },
   "state_read_only": true,
   "threat_family_projection_applied": true,
   "threat_history_projection": {
-    "authoritative_sample_count": 10,
-    "current_state_revision": 13,
+    "authoritative_sample_count": 11,
+    "current_state_revision": 14,
     "mode": "current_revision_display_projection",
     "projected_current_revision_sample_count": 1
   },
@@ -55,8 +55,8 @@
       ],
       "unique_decoded_frames": 120
     },
-    "gif_sha256": "ec2f06c468e1b5b0fa2fe88029ae870e862c902afb016814960beaf1f00d6e52",
-    "png_sha256": "2542cf091dae06ae05191f7aab772053265952755d45eaf34378274bdf4ff553",
+    "gif_sha256": "083dc7899b07170408e3b2f56c097fa7d9bd1b523342ae625b90b27a27ace005",
+    "png_sha256": "5d7f1f62dc81173ae589e3ce1d7b4e5182e4639d30bbeb4b2d9a7107550eaf45",
     "qc_zero_metrics": {
       "active_feed_fake_events_created": 0,
       "all_static_panel_border_differences": 0,
