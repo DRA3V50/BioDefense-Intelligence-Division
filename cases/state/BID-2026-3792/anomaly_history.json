@@ -113,7 +113,15 @@
       "source_event_id": "BID-2026-3792-EVT-0014",
       "event_type": "ASSESSMENT_COMPLETED",
       "source": "derived_case_event"
+    },
+    {
+      "case_id": "BID-2026-3792",
+      "timestamp": "2026-12-30T20:16:07Z",
+      "value": 82,
+      "source_event_id": "BID-2026-3792-EVT-0015",
+      "event_type": "WORKFLOW_STAGE_CHANGED",
+      "source": "derived_case_event"
     }
   ],
-  "updated_at": "2026-12-30T12:52:52Z"
+  "updated_at": "2026-12-30T20:16:07Z"
 }
