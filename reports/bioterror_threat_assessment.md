@@ -2,7 +2,7 @@
 
 ## Bioterror Threat Assessment
 
-**Generated:** 2026-12-29 13:33 UTC
+**Generated:** 2026-12-30 01:55 UTC
 
 ---
 

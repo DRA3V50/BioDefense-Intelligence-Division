@@ -144,7 +144,8 @@
       "related_indicator": "IOC-2026-4521",
       "finding": "Laboratory Information System Anomaly",
       "confidence": 90,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-30T01:55:28Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -154,7 +155,8 @@
       "related_indicator": "IOC-2026-3810",
       "finding": "Research Data Integrity Anomaly",
       "confidence": 88,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-30T01:55:28Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -164,7 +166,8 @@
       "related_indicator": "IOC-2026-8976",
       "finding": "Analyst Intelligence Assessment",
       "confidence": 98,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-30T01:55:28Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -174,7 +177,8 @@
       "related_indicator": "IOC-2026-2282",
       "finding": "Analyst Intelligence Assessment",
       "confidence": 95,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-30T01:55:28Z"
     },
     {
       "case_id": "BID-2026-3792",
@@ -184,15 +188,16 @@
       "related_indicator": "IOC-2026-1287",
       "finding": "Credential Misuse",
       "confidence": 84,
-      "analysis_status": "Correlated"
+      "analysis_status": "Validated",
+      "validated_at": "2026-12-30T01:55:28Z"
     }
   ],
   "lifecycle_processing": {
-    "validated_count": 12,
+    "validated_count": 17,
     "total_correlation_count": 17,
-    "last_validation_batch_size": 6,
-    "last_validated_at": "2026-12-29T13:33:35Z",
+    "last_validation_batch_size": 5,
+    "last_validated_at": "2026-12-30T01:55:28Z",
     "last_updated_by": "process_active_case_stage"
   },
-  "updated_at": "2026-12-29T13:33:35Z"
+  "updated_at": "2026-12-30T01:55:28Z"
 }
