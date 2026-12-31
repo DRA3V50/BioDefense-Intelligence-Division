@@ -10,7 +10,7 @@ Classification: Biological Research Intelligence Collection
 
 Threat Family: Access Control Record Manipulation
 
-Current Status: Evidence Collection
+Current Status: RESOLVED
 
 Containment Phase: Operational Recovery
 

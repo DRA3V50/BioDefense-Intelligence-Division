@@ -39,7 +39,7 @@ Current Phase:
 Operational Recovery
 
 Status:
-Evidence Collection
+RESOLVED
 
 ---
 
@@ -138,11 +138,11 @@ ROUTINE
 
 ### Finding 1
 
-Indicators remain consistent with a coordinated cyber-enabled bioterror intelligence operation.
+No destructive malware activity has been identified at this stage of the investigation.
 
 ### Finding 2
 
-Privilege escalation activity was observed within a protected research environment.
+Analysts recovered digital artifacts consistent with unauthorized research intelligence collection.
 
 ### Finding 3
 
@@ -150,11 +150,11 @@ Suspicious outbound communication was detected prior to containment operations.
 
 ### Finding 4
 
-Evidence indicates possible insider-assisted access to protected laboratory resources.
+Multiple investigative artifacts require additional correlation before attribution can be established.
 
 ### Finding 5
 
-Unauthorized access to protected biomedical research resources was confirmed during evidence review.
+Chain-of-custody documentation has been completed for all acquired digital evidence.
 
 ---
 
@@ -186,7 +186,7 @@ Collected artifacts support continued investigation into cyber-enabled activity 
 # Operational Status
 
 Current Status:
-Evidence Collection
+RESOLVED
 
 Recommended Action:
 
@@ -213,7 +213,7 @@ Classification: Biological Research Intelligence Collection
 
 Threat Family: Access Control Record Manipulation
 
-Current Status: Evidence Collection
+Current Status: RESOLVED
 
 Containment Phase: Operational Recovery
 
@@ -287,12 +287,12 @@ Biological Research Intelligence Collection
 
 | Category | Observation |
 |----------|-------------|
-| Database | Protected biomedical dataset queried outside normal operating hours |
-| Cloud | Restricted research archive synchronized to unauthorized destination |
+| Identity | Credential reuse detected across isolated research segments |
+| PowerShell | Encoded administrative command execution detected |
 | Network Artifact | Suspicious outbound TLS session to untrusted infrastructure |
 | Infrastructure | Firewall policy deviation identified |
-| Research Storage | Unauthorized access to protected genomic repository |
-| System Log | Unexpected privilege escalation recorded |
+| Security | Multi-factor authentication bypass attempt recorded |
+| Evidence | Acquired forensic image verified using SHA-256 |
 
 
 ---
@@ -319,7 +319,7 @@ Analyst Team Delta
 
 Current Status:
 
-Evidence Collection
+RESOLVED
 
 
 ---
@@ -337,7 +337,7 @@ Evidence Collection
 | Classification | Biological Research Intelligence Collection |
 | Threat Family | Access Control Record Manipulation |
 | Severity | LOW |
-| Status | Evidence Collection |
+| Status | RESOLVED |
 
 ---
 
@@ -413,7 +413,7 @@ Current Phase:
 
 Current Status:
 
-**Evidence Collection**
+**RESOLVED**
 
 Priority:
 
@@ -449,7 +449,7 @@ Access Control Record Manipulation
 ## Protected Asset
 
 Facility:
-National Pathogen Research Facility
+Central Evidence Processing Center
 
 Platform:
 Clinical Research Environment
@@ -474,7 +474,7 @@ Current Phase:
 Operational Recovery
 
 Status:
-Awaiting Laboratory Review
+Isolated From Production
 
 Priority:
 ROUTINE
@@ -496,7 +496,7 @@ Verify recovery controls and prepare the final operational assessment.
 
 ## Reconstruction Notes
 
-Digital evidence preserved for laboratory forensic examination.
+Evidence indicates unauthorized access to restricted research resources.
 
 
 ---
@@ -518,7 +518,7 @@ Biological Research Intelligence Collection
 Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
 
 ### Current Status
-Evidence Collection
+RESOLVED
 
 ### Severity
 LOW

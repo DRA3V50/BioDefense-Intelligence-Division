@@ -9,7 +9,7 @@
 | Classification | Biological Research Intelligence Collection |
 | Threat Family | Access Control Record Manipulation |
 | Severity | LOW |
-| Status | Evidence Collection |
+| Status | RESOLVED |
 | Phase | Operational Recovery |
 
 ---

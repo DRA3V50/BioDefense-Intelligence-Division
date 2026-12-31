@@ -1,6 +1,6 @@
 # BioDefense Command Brief
 
-**Generated:** 2026-12-30 20:16 UTC
+**Generated:** 2026-12-31 01:48 UTC
 
 ---
 
@@ -62,7 +62,7 @@ Recommended Action:
 ## Campaign Status
 
 Active Cases:
-**151**
+**150**
 
 Confirmed Intrusions:
 **22**

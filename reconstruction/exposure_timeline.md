@@ -13,7 +13,7 @@ Biological Research Intelligence Collection
 Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
 
 ### Current Status
-Evidence Collection
+RESOLVED
 
 ### Severity
 LOW

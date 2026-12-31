@@ -1,7 +1,7 @@
 <!-- FSE-REPORT-START -->
 
 <p align="center">
-  <img src="assets/biodefense-case-scan.gif?v=a55e60dacc4f" alt="Current BioDefense intelligence case interface" width="100%">
+  <img src="assets/biodefense-case-scan.gif?v=b6c71ba2b2d8" alt="Current BioDefense intelligence case interface" width="100%">
 </p>
 
 # BioDefense-Intelligence-Division
@@ -51,9 +51,9 @@
     <tr>
       <td valign="top" align="left"><strong>Case:</strong> <code>BID-2026-3792</code><br>
 <strong>Campaign:</strong> <code>BDC-2026-001</code></td>
-      <td valign="top" align="left"><strong>Record:</strong> <code>EVIDENCE COLLECTION</code><br>
+      <td valign="top" align="left"><strong>Record:</strong> <code>RESOLVED</code><br>
 <strong>Stage:</strong> ■ <code>PROBLEM REVIEW</code><br>
-<strong>Lifecycle:</strong> ■ <code>ACTIVE</code></td>
+<strong>Lifecycle:</strong> ■ <code>RESOLVED</code></td>
       <td valign="top" align="left"><code>JSON</code> · <code>XML</code> · <code>Markdown</code><br>
 <code>CSV</code> · <code>XLSX</code></td>
     </tr>
@@ -84,7 +84,7 @@ Investigations retain case identity and evidentiary state across scheduled GitHu
       <td valign="top" align="left"><strong>Phase:</strong> ■ Operational Recovery<br>
 <strong>Containment:</strong> ■ HIGH<br>
 <strong>Intrusions:</strong> 22</td>
-      <td valign="top" align="left"><strong>Active Cases:</strong> 151<br>
+      <td valign="top" align="left"><strong>Active Cases:</strong> 150<br>
 <strong>Evidence:</strong> 101,957<br>
 <strong>Indicators:</strong> 65,408<br>
 <strong>Facilities / States:</strong> 11 / 3</td>
@@ -367,7 +367,7 @@ The active investigation persists across scheduled workflow executions and advan
       <td valign="top" align="left">LOW</td>
       <td valign="top" align="right">39</td>
       <td valign="top" align="right">84</td>
-      <td valign="top" align="left">Evidence Collection</td>
+      <td valign="top" align="left">RESOLVED</td>
     </tr>
     <tr>
       <td valign="top" align="left">2026-12-21</td>
@@ -441,7 +441,7 @@ The active investigation persists across scheduled workflow executions and advan
     </tr>
     <tr>
       <td valign="top" align="left">Closed Cases</td>
-      <td valign="top" align="right">8</td>
+      <td valign="top" align="right">9</td>
     </tr>
     <tr>
       <td valign="top" align="left">Average Confidence</td>

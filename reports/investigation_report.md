@@ -2,7 +2,7 @@
 
 ## Cyber-Biothreat Investigation Report
 
-**Generated:** 2026-12-30 20:17 UTC
+**Generated:** 2026-12-31 01:50 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 
 **Case ID:** BID-2026-3792
 
-**Case Status:** Evidence Collection
+**Case Status:** RESOLVED
 
 **Priority:** ROUTINE
 
