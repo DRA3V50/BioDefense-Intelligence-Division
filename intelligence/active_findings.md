@@ -3,22 +3,22 @@
 ## Investigation
 
 Case ID:
-BID-2026-3792
+BID-2026-9053
 
 Operation:
 Coordinated Biomedical Systems Intrusion
 
 Classification:
-Biological Research Intelligence Collection
+Research Data Integrity Investigation
 
 Threat Family:
-Access Control Record Manipulation
+Clinical Research Data Manipulation
 
 Severity:
-LOW
+HIGH
 
 Priority:
-ROUTINE
+HIGH
 
 ---
 
@@ -26,11 +26,11 @@ ROUTINE
 
 ### Finding 1
 
-No destructive malware activity has been identified at this stage of the investigation.
+Evidence preservation procedures successfully secured affected systems for forensic reconstruction.
 
 ### Finding 2
 
-Analysts recovered digital artifacts consistent with unauthorized research intelligence collection.
+Evidence indicates possible insider-assisted access to protected laboratory resources.
 
 ### Finding 3
 
@@ -38,7 +38,7 @@ Suspicious outbound communication was detected prior to containment operations.
 
 ### Finding 4
 
-Multiple investigative artifacts require additional correlation before attribution can be established.
+Analysts recovered digital artifacts consistent with unauthorized research intelligence collection.
 
 ### Finding 5
 
@@ -49,16 +49,16 @@ Chain-of-custody documentation has been completed for all acquired digital evide
 # Investigation Metrics
 
 Affected Assets:
-4
+26
 
 Evidence Collected:
-17
+135
 
 Indicators Identified:
-11
+60
 
 Analyst Confidence:
-84%
+87%
 
 Containment Phase:
 Operational Recovery
@@ -67,14 +67,14 @@ Operational Recovery
 
 # Analyst Assessment
 
-Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
+Available evidence supports expanded review of access records, system changes, and related investigative indicators.
 
 ---
 
 # Operational Status
 
 Current Status:
-RESOLVED
+Containment
 
 Recommended Action:
 
@@ -82,4 +82,4 @@ Verify recovery controls and prepare the final operational assessment.
 
 Lead Analyst:
 
-Analyst Team Delta
+Analyst Team Bravo

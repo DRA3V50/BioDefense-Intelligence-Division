@@ -4,12 +4,12 @@
 
 | Field | Value |
 |------|------|
-| Case ID | BID-2026-3792 |
+| Case ID | BID-2026-9053 |
 | Operation | Coordinated Biomedical Systems Intrusion |
-| Classification | Biological Research Intelligence Collection |
-| Threat Family | Access Control Record Manipulation |
-| Severity | LOW |
-| Status | RESOLVED |
+| Classification | Research Data Integrity Investigation |
+| Threat Family | Clinical Research Data Manipulation |
+| Severity | HIGH |
+| Status | Containment |
 | Phase | Operational Recovery |
 
 ---
@@ -18,10 +18,10 @@
 
 | Field | Value |
 |------|------|
-| Platform | Clinical Research Environment |
-| Device | Access Control Server |
-| Vendor | Palo Alto Networks |
-| Network Zone | Evidence Network |
+| Platform | Biosecurity Operations Center |
+| Device | Network Security Appliance |
+| Vendor | Lenovo |
+| Network Zone | Protected Research Segment |
 
 ---
 
@@ -29,17 +29,17 @@
 
 | Metric | Value |
 |------|------:|
-| Risk Score | 39 |
-| Confidence | 84% |
-| Evidence | 17 |
-| Indicators | 11 |
-| Affected Assets | 4 |
+| Risk Score | 70 |
+| Confidence | 87% |
+| Evidence | 135 |
+| Indicators | 60 |
+| Affected Assets | 26 |
 
 ---
 
 ## Analyst
 
-Lead Analyst: **Analyst Team Delta**
+Lead Analyst: **Analyst Team Bravo**
 
 Recommended Action:
 
@@ -47,4 +47,4 @@ Verify recovery controls and prepare the final operational assessment.
 
 Assessment:
 
-Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
+Available evidence supports expanded review of access records, system changes, and related investigative indicators.

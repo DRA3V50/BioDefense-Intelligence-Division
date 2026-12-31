@@ -1,7 +1,7 @@
 <!-- FSE-REPORT-START -->
 
 <p align="center">
-  <img src="assets/biodefense-case-scan.gif?v=b6c71ba2b2d8" alt="Current BioDefense intelligence case interface" width="100%">
+  <img src="assets/biodefense-case-scan.gif?v=caf04a6fca27" alt="Current BioDefense intelligence case interface" width="100%">
 </p>
 
 # BioDefense-Intelligence-Division
@@ -26,11 +26,11 @@
 ◆ <a href="reports/bioterror_threat_score_csharp.xml">C# Canonical Threat Score (XML)</a><br>
 ◆ <a href="reports/investigative_leads.md">Investigative Leads</a></td>
       <td valign="top" align="left">◆ <a href="evidence/evidence_chain.md">Evidence Chain</a><br>
-◆ <a href="evidence/BID-2026-3792/evidence_manifest.json">Evidence Manifest</a><br>
-◆ <a href="evidence/BID-2026-3792/evidence_correlations.json">Evidence Correlations</a><br>
-◆ <a href="evidence/BID-2026-3792/chain_of_custody.md">Chain of Custody</a><br>
-◆ <a href="evidence/BID-2026-3792/forensic_summary.md">Forensic Summary</a><br>
-◆ <a href="evidence/BID-2026-3792/acquisition_summary.md">Acquisition Summary</a></td>
+◆ <a href="evidence/BID-2026-9053/evidence_manifest.json">Evidence Manifest</a><br>
+◆ <a href="evidence/BID-2026-9053/evidence_correlations.json">Evidence Correlations</a><br>
+◆ <a href="evidence/BID-2026-9053/chain_of_custody.md">Chain of Custody</a><br>
+◆ <a href="evidence/BID-2026-9053/forensic_summary.md">Forensic Summary</a><br>
+◆ <a href="evidence/BID-2026-9053/acquisition_summary.md">Acquisition Summary</a></td>
       <td valign="top" align="left">◆ <a href="operations/command_brief.md">Command Brief</a><br>
 ◆ <a href="operations/investigation_timeline.md">Investigation Timeline</a><br>
 ◆ <a href="workbooks/Exposure-Tracking-Matrix.csv">Exposure Matrix (CSV Preview)</a><br>
@@ -49,11 +49,11 @@
   </thead>
   <tbody>
     <tr>
-      <td valign="top" align="left"><strong>Case:</strong> <code>BID-2026-3792</code><br>
+      <td valign="top" align="left"><strong>Case:</strong> <code>BID-2026-9053</code><br>
 <strong>Campaign:</strong> <code>BDC-2026-001</code></td>
-      <td valign="top" align="left"><strong>Record:</strong> <code>RESOLVED</code><br>
-<strong>Stage:</strong> ■ <code>PROBLEM REVIEW</code><br>
-<strong>Lifecycle:</strong> ■ <code>RESOLVED</code></td>
+      <td valign="top" align="left"><strong>Record:</strong> <code>CONTAINMENT</code><br>
+<strong>Stage:</strong> ■ <code>EVIDENCE REVIEW</code><br>
+<strong>Lifecycle:</strong> ■ <code>ACTIVE</code></td>
       <td valign="top" align="left"><code>JSON</code> · <code>XML</code> · <code>Markdown</code><br>
 <code>CSV</code> · <code>XLSX</code></td>
     </tr>
@@ -82,11 +82,11 @@ Investigations retain case identity and evidentiary state across scheduled GitHu
 <strong>Campaign:</strong> Coordinated Biomedical Systems Intrusion<br>
 <strong>Designation:</strong> BMSI-01</td>
       <td valign="top" align="left"><strong>Phase:</strong> ■ Operational Recovery<br>
-<strong>Containment:</strong> ■ HIGH<br>
+<strong>Containment:</strong> ■ SEVERE<br>
 <strong>Intrusions:</strong> 22</td>
-      <td valign="top" align="left"><strong>Active Cases:</strong> 150<br>
-<strong>Evidence:</strong> 101,957<br>
-<strong>Indicators:</strong> 65,408<br>
+      <td valign="top" align="left"><strong>Active Cases:</strong> 151<br>
+<strong>Evidence:</strong> 102,092<br>
+<strong>Indicators:</strong> 65,468<br>
 <strong>Facilities / States:</strong> 11 / 3</td>
     </tr>
   </tbody>
@@ -117,18 +117,18 @@ Investigations retain case identity and evidentiary state across scheduled GitHu
   </thead>
   <tbody>
     <tr>
-      <td valign="top" align="left"><strong>Case:</strong> BID-2026-3792<br>
-<strong>Classification:</strong> Biological Research Intelligence Collection<br>
-<strong>Threat Family:</strong> Access Control Record Manipulation<br>
-<strong>Severity / Priority:</strong> ■ LOW / ROUTINE</td>
-      <td valign="top" align="left"><strong>Platform:</strong> Clinical Research Environment<br>
-<strong>Vendor / Device:</strong> Palo Alto Networks / Access Control Server<br>
-<strong>Zone:</strong> Evidence Network<br>
-<strong>Assets:</strong> 4</td>
-      <td valign="top" align="left"><strong>Confidence:</strong> 84%<br>
-<strong>Evidence / IOCs:</strong> 17 / 11<br>
-<strong>Lead:</strong> Analyst Team Delta<br>
-<strong>Initial Access:</strong> Unauthorized Physical Access</td>
+      <td valign="top" align="left"><strong>Case:</strong> BID-2026-9053<br>
+<strong>Classification:</strong> Research Data Integrity Investigation<br>
+<strong>Threat Family:</strong> Clinical Research Data Manipulation<br>
+<strong>Severity / Priority:</strong> ■ HIGH / HIGH</td>
+      <td valign="top" align="left"><strong>Platform:</strong> Biosecurity Operations Center<br>
+<strong>Vendor / Device:</strong> Lenovo / Network Security Appliance<br>
+<strong>Zone:</strong> Protected Research Segment<br>
+<strong>Assets:</strong> 26</td>
+      <td valign="top" align="left"><strong>Confidence:</strong> 87%<br>
+<strong>Evidence / IOCs:</strong> 135 / 60<br>
+<strong>Lead:</strong> Analyst Team Bravo<br>
+<strong>Initial Access:</strong> Compromised Credentials</td>
     </tr>
   </tbody>
 </table>
@@ -138,7 +138,7 @@ Investigations retain case identity and evidentiary state across scheduled GitHu
 
 <br>
 
-**Assessment:** Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
+**Assessment:** Available evidence supports expanded review of access records, system changes, and related investigative indicators.
 
 **Recommended action:** Verify recovery controls and prepare the final operational assessment.
 
@@ -194,7 +194,7 @@ The active investigation persists across scheduled workflow executions and advan
 
 # Digital Evidence Record
 
-**Active Case:** BID-2026-3792
+**Active Case:** BID-2026-9053
 
 <table>
   <thead>
@@ -207,10 +207,10 @@ The active investigation persists across scheduled workflow executions and advan
   </thead>
   <tbody>
     <tr>
-      <td valign="top" align="right">17</td>
-      <td valign="top" align="right">17</td>
-      <td valign="top" align="right">17</td>
-      <td valign="top" align="right">0</td>
+      <td valign="top" align="right">135</td>
+      <td valign="top" align="right">135</td>
+      <td valign="top" align="right">135</td>
+      <td valign="top" align="right">135</td>
     </tr>
   </tbody>
 </table>
@@ -229,48 +229,52 @@ The active investigation persists across scheduled workflow executions and advan
   </thead>
   <tbody>
     <tr>
-      <td valign="top" align="left">Laboratory Information System Audit Log</td>
-      <td valign="top" align="right">4</td>
-    </tr>
-    <tr>
-      <td valign="top" align="left">Access Control Log</td>
-      <td valign="top" align="right">2</td>
-    </tr>
-    <tr>
-      <td valign="top" align="left">Network Connection Record</td>
-      <td valign="top" align="right">2</td>
-    </tr>
-    <tr>
-      <td valign="top" align="left">Analyst Observation</td>
-      <td valign="top" align="right">2</td>
+      <td valign="top" align="left">Threat Intelligence Record</td>
+      <td valign="top" align="right">17</td>
     </tr>
     <tr>
       <td valign="top" align="left">Firewall Log</td>
-      <td valign="top" align="right">1</td>
+      <td valign="top" align="right">16</td>
     </tr>
     <tr>
-      <td valign="top" align="left">Threat Intelligence Record</td>
-      <td valign="top" align="right">1</td>
+      <td valign="top" align="left">Network Connection Record</td>
+      <td valign="top" align="right">15</td>
     </tr>
     <tr>
-      <td valign="top" align="left">Biosecurity Audit Record</td>
-      <td valign="top" align="right">1</td>
+      <td valign="top" align="left">Analyst Observation</td>
+      <td valign="top" align="right">14</td>
     </tr>
     <tr>
-      <td valign="top" align="left">Containment Validation Record</td>
-      <td valign="top" align="right">1</td>
-    </tr>
-    <tr>
-      <td valign="top" align="left">Research Workstation Event Log</td>
-      <td valign="top" align="right">1</td>
-    </tr>
-    <tr>
-      <td valign="top" align="left">Research Data Integrity Record</td>
-      <td valign="top" align="right">1</td>
+      <td valign="top" align="left">Laboratory System Configuration</td>
+      <td valign="top" align="right">11</td>
     </tr>
     <tr>
       <td valign="top" align="left">Authentication Log</td>
-      <td valign="top" align="right">1</td>
+      <td valign="top" align="right">10</td>
+    </tr>
+    <tr>
+      <td valign="top" align="left">Research Data Integrity Record</td>
+      <td valign="top" align="right">10</td>
+    </tr>
+    <tr>
+      <td valign="top" align="left">Containment Validation Record</td>
+      <td valign="top" align="right">9</td>
+    </tr>
+    <tr>
+      <td valign="top" align="left">Research Workstation Event Log</td>
+      <td valign="top" align="right">9</td>
+    </tr>
+    <tr>
+      <td valign="top" align="left">Access Control Log</td>
+      <td valign="top" align="right">9</td>
+    </tr>
+    <tr>
+      <td valign="top" align="left">Biosecurity Audit Record</td>
+      <td valign="top" align="right">8</td>
+    </tr>
+    <tr>
+      <td valign="top" align="left">Laboratory Information System Audit Log</td>
+      <td valign="top" align="right">7</td>
     </tr>
   </tbody>
 </table>
@@ -291,48 +295,52 @@ The active investigation persists across scheduled workflow executions and advan
   </thead>
   <tbody>
     <tr>
-      <td valign="top" align="left">Laboratory Information System Anomaly</td>
-      <td valign="top" align="right">4</td>
-    </tr>
-    <tr>
-      <td valign="top" align="left">Unauthorized Facility Access</td>
-      <td valign="top" align="right">2</td>
-    </tr>
-    <tr>
-      <td valign="top" align="left">Command-and-Control Communication</td>
-      <td valign="top" align="right">2</td>
-    </tr>
-    <tr>
-      <td valign="top" align="left">Analyst Intelligence Assessment</td>
-      <td valign="top" align="right">2</td>
+      <td valign="top" align="left">Known Threat Actor Indicator</td>
+      <td valign="top" align="right">17</td>
     </tr>
     <tr>
       <td valign="top" align="left">Suspicious Network Activity</td>
-      <td valign="top" align="right">1</td>
+      <td valign="top" align="right">16</td>
     </tr>
     <tr>
-      <td valign="top" align="left">Known Threat Actor Indicator</td>
-      <td valign="top" align="right">1</td>
+      <td valign="top" align="left">Command-and-Control Communication</td>
+      <td valign="top" align="right">15</td>
     </tr>
     <tr>
-      <td valign="top" align="left">Biosecurity Policy Violation</td>
-      <td valign="top" align="right">1</td>
+      <td valign="top" align="left">Analyst Intelligence Assessment</td>
+      <td valign="top" align="right">14</td>
     </tr>
     <tr>
-      <td valign="top" align="left">Containment Verification</td>
-      <td valign="top" align="right">1</td>
-    </tr>
-    <tr>
-      <td valign="top" align="left">Research Workstation Compromise</td>
-      <td valign="top" align="right">1</td>
-    </tr>
-    <tr>
-      <td valign="top" align="left">Research Data Integrity Anomaly</td>
-      <td valign="top" align="right">1</td>
+      <td valign="top" align="left">Laboratory System Modification</td>
+      <td valign="top" align="right">11</td>
     </tr>
     <tr>
       <td valign="top" align="left">Credential Misuse</td>
-      <td valign="top" align="right">1</td>
+      <td valign="top" align="right">10</td>
+    </tr>
+    <tr>
+      <td valign="top" align="left">Research Data Integrity Anomaly</td>
+      <td valign="top" align="right">10</td>
+    </tr>
+    <tr>
+      <td valign="top" align="left">Containment Verification</td>
+      <td valign="top" align="right">9</td>
+    </tr>
+    <tr>
+      <td valign="top" align="left">Research Workstation Compromise</td>
+      <td valign="top" align="right">9</td>
+    </tr>
+    <tr>
+      <td valign="top" align="left">Unauthorized Facility Access</td>
+      <td valign="top" align="right">9</td>
+    </tr>
+    <tr>
+      <td valign="top" align="left">Biosecurity Policy Violation</td>
+      <td valign="top" align="right">8</td>
+    </tr>
+    <tr>
+      <td valign="top" align="left">Laboratory Information System Anomaly</td>
+      <td valign="top" align="right">7</td>
     </tr>
   </tbody>
 </table>
@@ -361,6 +369,14 @@ The active investigation persists across scheduled workflow executions and advan
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td valign="top" align="left">2026-12-31</td>
+      <td valign="top" align="left">BID-2026-9053</td>
+      <td valign="top" align="left">HIGH</td>
+      <td valign="top" align="right">70</td>
+      <td valign="top" align="right">87</td>
+      <td valign="top" align="left">Containment</td>
+    </tr>
     <tr>
       <td valign="top" align="left">2026-12-26</td>
       <td valign="top" align="left">BID-2026-3792</td>
@@ -393,20 +409,12 @@ The active investigation persists across scheduled workflow executions and advan
       <td valign="top" align="right">93</td>
       <td valign="top" align="left">RESOLVED</td>
     </tr>
-    <tr>
-      <td valign="top" align="left">2026-11-28</td>
-      <td valign="top" align="left">BID-2026-9409</td>
-      <td valign="top" align="left">MODERATE</td>
-      <td valign="top" align="right">63</td>
-      <td valign="top" align="right">89</td>
-      <td valign="top" align="left">RESOLVED</td>
-    </tr>
   </tbody>
 </table>
 
 </details>
 
-**Threat Family:** Access Control Record Manipulation · **Repository Updated:** 2026-12-26T11:43:26Z
+**Threat Family:** Clinical Research Data Manipulation · **Repository Updated:** 2026-12-31T13:07:50Z
 
 <!-- EVIDENCE_DASHBOARD_END -->
 
@@ -429,7 +437,7 @@ The active investigation persists across scheduled workflow executions and advan
   <tbody>
     <tr>
       <td valign="top" align="left">Total Investigations</td>
-      <td valign="top" align="right">159</td>
+      <td valign="top" align="right">160</td>
     </tr>
     <tr>
       <td valign="top" align="left">Low / Moderate</td>
@@ -437,7 +445,7 @@ The active investigation persists across scheduled workflow executions and advan
     </tr>
     <tr>
       <td valign="top" align="left">High / Critical</td>
-      <td valign="top" align="right">49 / 22</td>
+      <td valign="top" align="right">50 / 22</td>
     </tr>
     <tr>
       <td valign="top" align="left">Closed Cases</td>
@@ -449,11 +457,11 @@ The active investigation persists across scheduled workflow executions and advan
     </tr>
     <tr>
       <td valign="top" align="left">Total Evidence</td>
-      <td valign="top" align="right">101,957</td>
+      <td valign="top" align="right">102,092</td>
     </tr>
     <tr>
       <td valign="top" align="left">Total Indicators</td>
-      <td valign="top" align="right">65,408</td>
+      <td valign="top" align="right">65,468</td>
     </tr>
   </tbody>
 </table>
@@ -469,6 +477,11 @@ The active investigation persists across scheduled workflow executions and advan
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td valign="top" align="left">BID-2026-9053</td>
+      <td valign="top" align="left">Research Data Integrity Investigation</td>
+      <td valign="top" align="left">HIGH</td>
+    </tr>
     <tr>
       <td valign="top" align="left">BID-2026-3792</td>
       <td valign="top" align="left">Biological Research Intelligence Collection</td>
@@ -487,11 +500,6 @@ The active investigation persists across scheduled workflow executions and advan
     <tr>
       <td valign="top" align="left">BID-2026-9966</td>
       <td valign="top" align="left">Specimen Management Security Review</td>
-      <td valign="top" align="left">MODERATE</td>
-    </tr>
-    <tr>
-      <td valign="top" align="left">BID-2026-9409</td>
-      <td valign="top" align="left">Supply Chain Security Investigation</td>
       <td valign="top" align="left">MODERATE</td>
     </tr>
   </tbody>
@@ -555,7 +563,7 @@ The repository includes a functioning C#/.NET threat-assessment component that e
   </tbody>
 </table>
 
-**Current canonical assessment:** `32 / 100` · `BIOLOGICAL RESEARCH INTELLIGENCE COLLECTION`
+**Current canonical assessment:** `63 / 100` · `RESEARCH DATA INTEGRITY INVESTIGATION`
 
 **Generated records**
 

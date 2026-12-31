@@ -3,60 +3,60 @@
 ## Current Investigation
 
 Case ID:
-BID-2026-3792
+BID-2026-9053
 
 Operation:
 Coordinated Biomedical Systems Intrusion
 
 Classification:
-Biological Research Intelligence Collection
+Research Data Integrity Investigation
 
 Threat Family:
-Access Control Record Manipulation
+Clinical Research Data Manipulation
 
 Current Phase:
 Operational Recovery
 
 Status:
-RESOLVED
+Containment
 
 ---
 
 ## Protected Environment
 
 Platform:
-Clinical Research Environment
+Biosecurity Operations Center
 
 Device:
-Access Control Server
+Network Security Appliance
 
 Vendor:
-Palo Alto Networks
+Lenovo
 
 Security Zone:
-Evidence Network
+Protected Research Segment
 
 ---
 
 ## Investigation Metrics
 
 Investigations Recorded:
-159
+160
 
 Evidence Collected:
-17
+135
 
 Indicators Identified:
-11
+60
 
 Affected Assets:
-4
+26
 
 Confidence:
-84%
+87%
 
 Risk Score:
-39
+70
 
 ---
 

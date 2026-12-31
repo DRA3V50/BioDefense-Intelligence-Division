@@ -2,37 +2,37 @@
 
 ## Investigative Leads and Intelligence Gaps
 
-**Generated:** 2026-12-31 01:48 UTC
+**Generated:** 2026-12-31 13:08 UTC
 
 ---
 
 ## Active Investigation
 
-**Case ID:** BID-2026-3792
+**Case ID:** BID-2026-9053
 
 **Operation:** Coordinated Biomedical Systems Intrusion
 
 **Campaign ID:** BDC-2026-001
 
-**Classification:** Biological Research Intelligence Collection
+**Classification:** Research Data Integrity Investigation
 
-**Threat Family:** Access Control Record Manipulation
+**Threat Family:** Clinical Research Data Manipulation
 
-**Severity:** LOW
+**Severity:** HIGH
 
-**Risk Score:** 39
+**Risk Score:** 70
 
-**Lead Analyst:** Analyst Team Delta
+**Lead Analyst:** Analyst Team Bravo
 
-**Evidence Records Reviewed:** 17
+**Evidence Records Reviewed:** 135
 
-**Correlation Records Reviewed:** 17
+**Correlation Records Reviewed:** 135
 
 ---
 
 ## Current Analyst Assessment
 
-Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
+Available evidence supports expanded review of access records, system changes, and related investigative indicators.
 
 This report distinguishes investigative leads and analytical hypotheses from confirmed findings. No hypothesis should be treated as final attribution without supporting evidence.
 
@@ -42,7 +42,7 @@ This report distinguishes investigative leads and analytical hypotheses from con
 
 ### Lead 1: Credential and Identity Compromise
 
-**Supporting Correlations:** 1
+**Supporting Correlations:** 10
 
 Investigators should determine whether compromised credentials were obtained externally, reused from an earlier breach, or provided by an insider.
 
@@ -52,13 +52,20 @@ Investigators should determine whether compromised credentials were obtained ext
 
 **Supporting Evidence:**
 
-- `BID-2026-3792-EV-0017` — Authentication Log; source: Access Control Server; integrity: Verified
+- `BID-2026-9053-EV-0011` — Authentication Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0030` — Authentication Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0047` — Authentication Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0071` — Authentication Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0082` — Authentication Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0083` — Authentication Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0086` — Authentication Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0103` — Authentication Log; source: Network Security Appliance; integrity: Verified
 
 **Key Question:** Which account was first compromised, and how was access obtained?
 
 ### Lead 2: Possible Insider or Facility-Assisted Access
 
-**Supporting Correlations:** 2
+**Supporting Correlations:** 9
 
 Access-control and facility evidence may indicate insider assistance, unauthorized physical entry, or misuse of legitimate laboratory privileges.
 
@@ -68,33 +75,44 @@ Access-control and facility evidence may indicate insider assistance, unauthoriz
 
 **Supporting Evidence:**
 
-- `BID-2026-3792-EV-0001` — Access Control Log; source: Access Control Server; integrity: Verified
-- `BID-2026-3792-EV-0010` — Access Control Log; source: Access Control Server; integrity: Verified
+- `BID-2026-9053-EV-0007` — Access Control Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0024` — Access Control Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0033` — Access Control Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0042` — Access Control Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0050` — Access Control Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0077` — Access Control Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0078` — Access Control Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0096` — Access Control Log; source: Network Security Appliance; integrity: Verified
 
 **Key Question:** Did an employee, contractor, or trusted partner facilitate the intrusion?
 
 ### Lead 3: Laboratory-System Modification
 
-**Supporting Correlations:** 4
+**Supporting Correlations:** 18
 
 Laboratory-system changes require validation to determine whether configuration, workflow, specimen, or research records were altered.
 
 **Associated Findings:**
 
 - Laboratory Information System Anomaly
+- Laboratory System Modification
 
 **Supporting Evidence:**
 
-- `BID-2026-3792-EV-0002` — Laboratory Information System Audit Log; source: Access Control Server; integrity: Verified
-- `BID-2026-3792-EV-0006` — Laboratory Information System Audit Log; source: Access Control Server; integrity: Verified
-- `BID-2026-3792-EV-0012` — Laboratory Information System Audit Log; source: Access Control Server; integrity: Verified
-- `BID-2026-3792-EV-0013` — Laboratory Information System Audit Log; source: Access Control Server; integrity: Verified
+- `BID-2026-9053-EV-0013` — Laboratory Information System Audit Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0028` — Laboratory Information System Audit Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0029` — Laboratory Information System Audit Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0048` — Laboratory Information System Audit Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0088` — Laboratory Information System Audit Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0090` — Laboratory Information System Audit Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0105` — Laboratory Information System Audit Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0019` — Laboratory System Configuration; source: Network Security Appliance; integrity: Verified
 
 **Key Question:** Were the laboratory changes operational, administrative, or intended to affect protected biological research?
 
 ### Lead 4: Research or Genomic Data Integrity
 
-**Supporting Correlations:** 1
+**Supporting Correlations:** 10
 
 Research-data anomalies should be examined for unauthorized modification, deletion, manipulation, or intelligence collection.
 
@@ -104,32 +122,44 @@ Research-data anomalies should be examined for unauthorized modification, deleti
 
 **Supporting Evidence:**
 
-- `BID-2026-3792-EV-0014` — Research Data Integrity Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9053-EV-0012` — Research Data Integrity Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0031` — Research Data Integrity Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0036` — Research Data Integrity Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0043` — Research Data Integrity Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0058` — Research Data Integrity Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0075` — Research Data Integrity Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0095` — Research Data Integrity Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0102` — Research Data Integrity Record; source: Network Security Appliance; integrity: Verified
 
 **Key Question:** Were protected research records changed, copied, or prepared for exfiltration?
 
 ### Lead 5: Command-and-Control and External Infrastructure
 
-**Supporting Correlations:** 3
+**Supporting Correlations:** 31
 
 Network correlations may identify external infrastructure, persistent access, data staging, or communication with a coordinated threat actor.
 
 **Associated Findings:**
 
-- Command-and-Control Communication
 - Suspicious Network Activity
+- Command-and-Control Communication
 
 **Supporting Evidence:**
 
-- `BID-2026-3792-EV-0003` — Network Connection Record; source: Access Control Server; integrity: Verified
-- `BID-2026-3792-EV-0005` — Network Connection Record; source: Access Control Server; integrity: Verified
-- `BID-2026-3792-EV-0004` — Firewall Log; source: Access Control Server; integrity: Verified
+- `BID-2026-9053-EV-0002` — Firewall Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0035` — Firewall Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0038` — Firewall Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0056` — Firewall Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0057` — Firewall Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0060` — Firewall Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0069` — Firewall Log; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0072` — Firewall Log; source: Network Security Appliance; integrity: Verified
 
 **Key Question:** Does the external infrastructure connect this case to prior Operation Black Eclipse investigations?
 
 ### Lead 6: Known Threat Actor Association
 
-**Supporting Correlations:** 1
+**Supporting Correlations:** 17
 
 Threat-intelligence indicators should be validated before being used for attribution or campaign linkage.
 
@@ -139,25 +169,38 @@ Threat-intelligence indicators should be validated before being used for attribu
 
 **Supporting Evidence:**
 
-- `BID-2026-3792-EV-0007` — Threat Intelligence Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9053-EV-0008` — Threat Intelligence Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0027` — Threat Intelligence Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0032` — Threat Intelligence Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0034` — Threat Intelligence Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0040` — Threat Intelligence Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0044` — Threat Intelligence Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0053` — Threat Intelligence Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0055` — Threat Intelligence Record; source: Network Security Appliance; integrity: Verified
 
 **Key Question:** Are the actor indicators independently corroborated by forensic evidence?
 
 ### Lead 7: Biosecurity-Control Bypass
 
-**Supporting Correlations:** 2
+**Supporting Correlations:** 17
 
 Biosecurity-control findings require review to determine whether cyber access could affect protected laboratory operations or support cyber-to-physical escalation.
 
 **Associated Findings:**
 
-- Biosecurity Policy Violation
 - Containment Verification
+- Biosecurity Policy Violation
 
 **Supporting Evidence:**
 
-- `BID-2026-3792-EV-0008` — Biosecurity Audit Record; source: Access Control Server; integrity: Verified
-- `BID-2026-3792-EV-0009` — Containment Validation Record; source: Access Control Server; integrity: Verified
+- `BID-2026-9053-EV-0001` — Containment Validation Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0005` — Containment Validation Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0020` — Containment Validation Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0041` — Containment Validation Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0049` — Containment Validation Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0091` — Containment Validation Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0115` — Containment Validation Record; source: Network Security Appliance; integrity: Verified
+- `BID-2026-9053-EV-0122` — Containment Validation Record; source: Network Security Appliance; integrity: Verified
 
 **Key Question:** Were biosecurity controls bypassed intentionally, and did the bypass affect physical laboratory processes?
 
@@ -167,34 +210,34 @@ Biosecurity-control findings require review to determine whether cyber access co
 
 | Hypothesis | Analytical Score | Confidence |
 |------------|-----------------:|------------|
-| Laboratory-System Sabotage | 37 | LOW |
-| Insider-Facilitated Compromise | 37 | LOW |
-| Biomedical Research Espionage | 31 | LOW |
-| Preparation for a Cyber-Enabled Biological Attack | 25 | LOW |
+| Biomedical Research Espionage | 95 | HIGH |
+| Laboratory-System Sabotage | 95 | HIGH |
+| Insider-Facilitated Compromise | 95 | HIGH |
+| Preparation for a Cyber-Enabled Biological Attack | 95 | HIGH |
 
 ### Hypothesis Assessments
 
+#### Biomedical Research Espionage
+
+**Confidence:** HIGH
+
+The intrusion may be intended to collect protected biomedical, genomic, laboratory, or research intelligence.
+
 #### Laboratory-System Sabotage
 
-**Confidence:** LOW
+**Confidence:** HIGH
 
 The activity may be intended to alter laboratory systems, research records, operational configurations, or protected biosecurity processes.
 
 #### Insider-Facilitated Compromise
 
-**Confidence:** LOW
+**Confidence:** HIGH
 
 A trusted employee, contractor, partner, or compromised authorized account may have facilitated access.
 
-#### Biomedical Research Espionage
-
-**Confidence:** LOW
-
-The intrusion may be intended to collect protected biomedical, genomic, laboratory, or research intelligence.
-
 #### Preparation for a Cyber-Enabled Biological Attack
 
-**Confidence:** LOW
+**Confidence:** HIGH
 
 The activity may represent reconnaissance, access development, control bypass, or preparation for later cyber-to-physical escalation. This hypothesis requires direct supporting evidence before escalation.
 
@@ -204,11 +247,11 @@ The activity may represent reconnaissance, access development, control bypass, o
 
 | Related Case | Classification | Severity | Link Basis |
 |--------------|----------------|----------|------------|
-| BID-2026-9409 | Supply Chain Security Investigation | MODERATE | matching threat family |
-| BID-2026-6162 | Biological Research Intelligence Collection | MODERATE | matching classification |
-| BID-2026-1439 | Biological Research Intelligence Collection | MODERATE | matching classification |
-| BID-2026-8012 | Biological Research Intelligence Collection | HIGH | matching classification |
-| BID-2026-8272 | Research Facility Intrusion Investigation | HIGH | matching threat family |
+| BID-2026-6162 | Biological Research Intelligence Collection | MODERATE | matching threat family |
+| BID-2026-9736 | Laboratory Security Breach Investigation | LOW | matching threat family |
+| BID-2026-4817 | Research Data Integrity Investigation | MODERATE | matching classification |
+| BID-2026-3128 | Medical Device Security Assessment | MODERATE | matching threat family |
+| BID-2026-1480 | Research Data Integrity Investigation | LOW | matching classification |
 
 ---
 
@@ -218,6 +261,7 @@ The activity may represent reconnaissance, access development, control bypass, o
 - The investigation has not confirmed whether physical specimens or laboratory processes were affected.
 - The threat actor's final objective—espionage, sabotage, disruption, or attack preparation—remains under assessment.
 - Public-health consequences cannot be determined without validated biological-impact evidence.
+- 135 evidence records remain pending analyst review.
 
 ---
 
@@ -254,10 +298,10 @@ The activity may represent reconnaissance, access development, control bypass, o
 - [Command Brief](../operations/command_brief.md)
 - [Investigation Timeline](../operations/investigation_timeline.md)
 - [Evidence Chain Analysis](../evidence/evidence_chain.md)
-- [Evidence Manifest](../evidence/BID-2026-3792/evidence_manifest.json)
-- [Evidence Correlations](../evidence/BID-2026-3792/evidence_correlations.json)
-- [Chain of Custody](../evidence/BID-2026-3792/chain_of_custody.md)
-- [Forensic Summary](../evidence/BID-2026-3792/forensic_summary.md)
+- [Evidence Manifest](../evidence/BID-2026-9053/evidence_manifest.json)
+- [Evidence Correlations](../evidence/BID-2026-9053/evidence_correlations.json)
+- [Chain of Custody](../evidence/BID-2026-9053/chain_of_custody.md)
+- [Forensic Summary](../evidence/BID-2026-9053/forensic_summary.md)
 
 ---
 

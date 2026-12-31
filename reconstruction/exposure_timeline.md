@@ -1,21 +1,21 @@
 
 # Exposure Timeline Reconstruction
 
-## 2026-12-26
+## 2026-12-31
 
 ### Case Opened
-Case ID: BID-2026-3792
+Case ID: BID-2026-9053
 
 ### Classification
-Biological Research Intelligence Collection
+Research Data Integrity Investigation
 
 ### Initial Assessment
-Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
+Available evidence supports expanded review of access records, system changes, and related investigative indicators.
 
 ### Current Status
-RESOLVED
+Containment
 
 ### Severity
-LOW
+HIGH
 
 ---

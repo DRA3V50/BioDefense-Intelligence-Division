@@ -139,10 +139,10 @@
         {
             "name": "Clinical Research Data Manipulation",
             "first_seen": "2026-08-03",
-            "last_seen": "2026-11-28",
-            "cases": 35,
-            "severity": "MODERATE",
-            "confidence": 85
+            "last_seen": "2026-12-31",
+            "cases": 36,
+            "severity": "HIGH",
+            "confidence": 87
         },
         {
             "name": "Evidence Repository Manipulation",

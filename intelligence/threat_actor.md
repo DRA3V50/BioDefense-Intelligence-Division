@@ -1,12 +1,12 @@
 # Threat Actor Intelligence Profile
 
 ## Threat Designation
-Access Control Record Manipulation
+Clinical Research Data Manipulation
 
 ---
 
 ## Primary Alias
-Cerberus Group
+Ghost Genome
 
 ---
 
@@ -16,34 +16,34 @@ Foreign Intelligence Interest
 ---
 
 ## Observed Motivation
-Medical Infrastructure Disruption
+Espionage Against Research Programs
 
 ---
 
 ## Operational Sophistication
-Nation-State Level
+Advanced
 
 ---
 
 ## Confidence
-84%
+87%
 
 ---
 
 ## Observed Techniques
-- Unauthorized Physical Access
-- Laboratory Network Reconnaissance
-- Privilege Escalation
-- Insider Access Abuse
-- Research Data Exfiltration
-- Encrypted Data Staging
+- Compromised Credentials
+- Covert Remote Access Tooling
+- Command and Control
+- Biosecurity System Tampering
+- Long-Term Network Foothold
+- Lateral Movement
 
 ---
 
 ## Reviewing Analyst
-Analyst Team Delta
+Analyst Team Bravo
 
-**Analyst Note:** Awaiting corroborating evidence before escalating attribution confidence.
+**Analyst Note:** Pattern of access suggests familiarity with internal lab procedures.
 
 ---
 
@@ -53,7 +53,7 @@ Coordinated Biomedical Systems Intrusion
 ---
 
 ## Primary Target
-Biological Research Intelligence Collection
+Research Data Integrity Investigation
 
 ---
 

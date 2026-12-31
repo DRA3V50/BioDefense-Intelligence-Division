@@ -3,38 +3,38 @@
 ## Investigation
 
 Case ID:
-BID-2026-3792
+BID-2026-9053
 
 Operation:
 Coordinated Biomedical Systems Intrusion
 
 Classification:
-Biological Research Intelligence Collection
+Research Data Integrity Investigation
 
 Threat Family:
-Access Control Record Manipulation
+Clinical Research Data Manipulation
 
 ---
 
 ## Protected Asset
 
 Facility:
-Central Evidence Processing Center
+Ashcroft Biomedical Center
 
 Platform:
-Clinical Research Environment
+Biosecurity Operations Center
 
 Device:
-Access Control Server
+Network Security Appliance
 
 Vendor:
-Palo Alto Networks
+Lenovo
 
 Operating System:
 Ubuntu Server 24.04 LTS
 
 Security Zone:
-Evidence Network
+Protected Research Segment
 
 ---
 
@@ -44,20 +44,20 @@ Current Phase:
 Operational Recovery
 
 Status:
-Isolated From Production
+Active Investigation
 
 Priority:
-ROUTINE
+HIGH
 
 Confidence:
-84%
+87%
 
 ---
 
 ## Analyst Assessment
 
 Lead Analyst:
-Analyst Team Delta
+Analyst Team Bravo
 
 Recommended Action:
 Verify recovery controls and prepare the final operational assessment.
@@ -66,4 +66,4 @@ Verify recovery controls and prepare the final operational assessment.
 
 ## Reconstruction Notes
 
-Evidence indicates unauthorized access to restricted research resources.
+System isolated pending malware reverse engineering.

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "case_id": "BID-2026-9053",
+  "events": [
+    {
+      "event_id": "BID-2026-9053-EVT-0001",
+      "case_id": "BID-2026-9053",
+      "sequence": 1,
+      "timestamp": "2026-12-31T13:07:49Z",
+      "event_type": "CASE_CREATED",
+      "message": "Persistent active case created after prior terminal archive.",
+      "severity": "HIGH",
+      "source": "case_lifecycle",
+      "zone": "Protected Research Segment",
+      "intensity": 30,
+      "idempotency_key": "case-created"
+    },
+    {
+      "event_id": "BID-2026-9053-EVT-0002",
+      "case_id": "BID-2026-9053",
+      "sequence": 2,
+      "timestamp": "2026-12-31T13:08:02Z",
+      "event_type": "WORKFLOW_STAGE_CHANGED",
+      "message": "Workflow advanced to EVIDENCE_REVIEW: matching evidence manifest is available.",
+      "severity": "HIGH",
+      "source": "case_lifecycle",
+      "zone": "Protected Research Segment",
+      "intensity": 45,
+      "idempotency_key": "revision-2-WORKFLOW_STAGE_CHANGED"
+    }
+  ],
+  "updated_at": "2026-12-31T13:08:02Z"
+}

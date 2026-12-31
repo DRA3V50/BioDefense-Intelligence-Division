@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "case_id": "BID-2026-9053",
+  "state_revision": 2,
+  "telemetry_source": "SIMULATED",
+  "measurement_status": "SIMULATED",
+  "source_fingerprint": "0812ecc0d43bc781bc1dd3d90906de1d047f9fa83e735ef3e6a44d6d3986c7f7",
+  "subsystems": {
+    "evidence_pipeline": {
+      "status": "NOMINAL",
+      "health": 94,
+      "led_state": "STEADY",
+      "led_intensity": 0.94
+    },
+    "correlation_engine": {
+      "status": "NOMINAL",
+      "health": 92,
+      "led_state": "STEADY",
+      "led_intensity": 0.92
+    },
+    "case_store": {
+      "status": "NOMINAL",
+      "health": 90,
+      "led_state": "STEADY",
+      "led_intensity": 0.9
+    },
+    "threat_assessment": {
+      "status": "NOMINAL",
+      "health": 88,
+      "led_state": "STEADY",
+      "led_intensity": 0.88
+    }
+  },
+  "telemetry": {
+    "cpu_percent": {
+      "unit": "percent",
+      "samples": [
+        36,
+        37,
+        34,
+        36,
+        37,
+        34,
+        36,
+        37,
+        34,
+        36,
+        34,
+        36
+      ]
+    },
+    "memory_percent": {
+      "unit": "percent",
+      "samples": [
+        47,
+        44,
+        46,
+        47,
+        44,
+        46,
+        47,
+        44,
+        46,
+        44,
+        46,
+        47
+      ]
+    },
+    "network_percent": {
+      "unit": "percent",
+      "samples": [
+        41,
+        43,
+        44,
+        41,
+        43,
+        44,
+        41,
+        43,
+        41,
+        43,
+        44,
+        45
+      ]
+    },
+    "disk_percent": {
+      "unit": "percent",
+      "samples": [
+        53,
+        54,
+        51,
+        53,
+        54,
+        51,
+        53,
+        51,
+        53,
+        54,
+        55,
+        52
+      ]
+    },
+    "queue_depth": {
+      "unit": "count",
+      "samples": [
+        4,
+        1,
+        3,
+        4,
+        1,
+        3,
+        1,
+        3,
+        4,
+        5,
+        2,
+        4
+      ]
+    }
+  },
+  "updated_at": "2026-12-31T13:08:04Z"
+}

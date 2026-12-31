@@ -2,7 +2,7 @@
 
 ## Cyber-Biothreat Investigation Report
 
-**Generated:** 2026-12-31 01:50 UTC
+**Generated:** 2026-12-31 13:10 UTC
 
 ---
 
@@ -12,39 +12,39 @@
 
 **Campaign ID:** BDC-2026-001
 
-**Case ID:** BID-2026-3792
+**Case ID:** BID-2026-9053
 
-**Case Status:** RESOLVED
+**Case Status:** Containment
 
-**Priority:** ROUTINE
+**Priority:** HIGH
 
-**Risk Score:** 39
+**Risk Score:** 70
 
-**Affected Platform:** Clinical Research Environment
+**Affected Platform:** Biosecurity Operations Center
 
-**Affected Assets:** 4
+**Affected Assets:** 26
 
-**Initial Access:** Unauthorized Physical Access
+**Initial Access:** Compromised Credentials
 
-**Lead Analyst:** Analyst Team Delta
+**Lead Analyst:** Analyst Team Bravo
 
-**Classification:** Biological Research Intelligence Collection
+**Classification:** Research Data Integrity Investigation
 
 ---
 
 ## Executive Summary
 
-Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
+Available evidence supports expanded review of access records, system changes, and related investigative indicators.
 
 ---
 
 ## Cyber-Biothreat Assessment
 
-**Threat Severity:** LOW
+**Threat Severity:** HIGH
 
-**Threat Family:** Access Control Record Manipulation
+**Threat Family:** Clinical Research Data Manipulation
 
-**Assessment Confidence:** 84%
+**Assessment Confidence:** 87%
 
 **Containment Status:** Operational Recovery
 
@@ -54,9 +54,9 @@ The investigation evaluates whether cyber activity affected biological research,
 
 ## Evidence Summary
 
-**Evidence Records:** 17
+**Evidence Records:** 135
 
-**Correlation Records:** 17
+**Correlation Records:** 135
 
 **Evidence Integrity:** Verified
 
@@ -89,7 +89,7 @@ No conclusion regarding biological material release should be made unless it is 
 
 ## Analyst Assessment
 
-Collected artifacts support continued investigation into cyber-enabled activity affecting protected biomedical systems.
+Available evidence supports expanded review of access records, system changes, and related investigative indicators.
 
 The current assessment remains subject to revision as evidence is validated, correlated, and reviewed for attribution.
 
@@ -117,10 +117,10 @@ The current assessment remains subject to revision as evidence is validated, cor
 - [Command Brief](../operations/command_brief.md) — Available
 - [Investigation Timeline](../operations/investigation_timeline.md) — Available
 - [Evidence Chain Analysis](../evidence/evidence_chain.md) — Available
-- [Evidence Manifest](../evidence/BID-2026-3792/evidence_manifest.json) — Available
-- [Evidence Correlations](../evidence/BID-2026-3792/evidence_correlations.json) — Available
-- [Chain of Custody](../evidence/BID-2026-3792/chain_of_custody.md) — Available
-- [Forensic Summary](../evidence/BID-2026-3792/forensic_summary.md) — Available
+- [Evidence Manifest](../evidence/BID-2026-9053/evidence_manifest.json) — Available
+- [Evidence Correlations](../evidence/BID-2026-9053/evidence_correlations.json) — Available
+- [Chain of Custody](../evidence/BID-2026-9053/chain_of_custody.md) — Available
+- [Forensic Summary](../evidence/BID-2026-9053/forensic_summary.md) — Available
 
 ---
 
