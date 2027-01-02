@@ -2,7 +2,7 @@
 
 ## Bioterror Threat Assessment
 
-**Generated:** 2027-01-01 13:42 UTC
+**Generated:** 2027-01-02 02:01 UTC
 
 ---
 
@@ -78,7 +78,7 @@ The active Research Data Integrity Investigation concerns suspected Clinical Res
 
 **Integrity-Verified Records:** 135
 
-**Pending Analyst Review:** 66
+**Pending Analyst Review:** 43
 
 ### Priority Findings
 

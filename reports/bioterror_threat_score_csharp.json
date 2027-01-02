@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 13:42 UTC",
+  "generatedAt": "2027-01-02 02:01 UTC",
   "engine": {
     "name": "BioDefense C# Bioterror Threat Scoring Engine",
     "version": "1.1.0",
@@ -8,7 +8,7 @@
   },
   "investigation": {
     "caseId": "BID-2026-9053",
-    "caseRevision": 5,
+    "caseRevision": 6,
     "campaignId": "BDC-2026-001",
     "operation": "Coordinated Biomedical Systems Intrusion",
     "classification": "Research Data Integrity Investigation",
@@ -63,7 +63,7 @@
     "evidenceRecords": 135,
     "correlationRecords": 135,
     "integrityVerifiedRecords": 135,
-    "pendingAnalystReview": 66,
+    "pendingAnalystReview": 43,
     "priorityFindings": [
       {
         "finding": "Known Threat Actor Indicator",

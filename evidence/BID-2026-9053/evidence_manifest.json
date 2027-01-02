@@ -1191,7 +1191,8 @@
       "integrity_status": "Verified",
       "sha256": "8487a7c7c297a76c0f139074cbb53980d2604f1686a11cce2625e6428755f54b",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0071",
@@ -1207,7 +1208,8 @@
       "integrity_status": "Verified",
       "sha256": "36e15de242aac75ba555f31fdfb5f3ca576c85a94ef38f67dccda0585c17ae52",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0072",
@@ -1223,7 +1225,8 @@
       "integrity_status": "Verified",
       "sha256": "ae585d4559b796df9f10d8f002a27058b3bfa2bd621d67dcd4d5654feb5eb235",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0073",
@@ -1239,7 +1242,8 @@
       "integrity_status": "Verified",
       "sha256": "b8e5e68e415c21597d2c96b3313170c30f2fe1f08f88ff8df9f0d3e996d07682",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0074",
@@ -1255,7 +1259,8 @@
       "integrity_status": "Verified",
       "sha256": "3decc8cf39f3ce8dc5971faee693082d1c989ade36832a46e068f94aacf9bd78",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0075",
@@ -1271,7 +1276,8 @@
       "integrity_status": "Verified",
       "sha256": "6724ba92036fa05cc75630ac02b5a5f5c044c8b3c1d60c59d046e358339f63ad",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0076",
@@ -1287,7 +1293,8 @@
       "integrity_status": "Verified",
       "sha256": "4f6085146135c52d976398b7b12278e6c7202431e8ea84c76f0303e00a94e893",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0077",
@@ -1303,7 +1310,8 @@
       "integrity_status": "Verified",
       "sha256": "ece76a1931f1a79e4e9046fb819b4fedcfa173f1f0d08cdafc2962d4d82211e9",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0078",
@@ -1319,7 +1327,8 @@
       "integrity_status": "Verified",
       "sha256": "1c84665779a5d918b71cbed3a63a5c63b6089b94842fa331a087fd20478e5004",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0079",
@@ -1335,7 +1344,8 @@
       "integrity_status": "Verified",
       "sha256": "ce7881af3f1ac998723d8f5aa562655c02d4c2d0ba783c317937360fd9650b50",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0080",
@@ -1351,7 +1361,8 @@
       "integrity_status": "Verified",
       "sha256": "b72df1327988169072d62411d1a503f57708954e5b3878dfe9019369aa9eef48",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0081",
@@ -1367,7 +1378,8 @@
       "integrity_status": "Verified",
       "sha256": "c4fa12b9de8f35e38afc3d3d20dd7f7144b06db2edf93b0f3cd7d7d2dc197bf8",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0082",
@@ -1383,7 +1395,8 @@
       "integrity_status": "Verified",
       "sha256": "7b68cb9a91c56f0cbb070ef5a15eb43c9a1c15f1860aa36d4f0d108fe40a84f7",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0083",
@@ -1399,7 +1412,8 @@
       "integrity_status": "Verified",
       "sha256": "abb601567e26f8b03974c20b2144c00949277a97f75eaf1676299af0b91d7105",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0084",
@@ -1415,7 +1429,8 @@
       "integrity_status": "Verified",
       "sha256": "a7a8b6d3af65409cbb5de0827cbef49fcd815946a20fb25c758de7b614da2f04",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0085",
@@ -1431,7 +1446,8 @@
       "integrity_status": "Verified",
       "sha256": "b96bb5530e987a8c588a1cc464cd1e68483690458a29f750fd7a134ec33a07b3",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0086",
@@ -1447,7 +1463,8 @@
       "integrity_status": "Verified",
       "sha256": "1a32794c7072fa35a9c65a0f0cdab73ebf4f648618c41da2a3c620a6e0b314e7",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0087",
@@ -1463,7 +1480,8 @@
       "integrity_status": "Verified",
       "sha256": "1dd0f2031712ec184518bded52f3e0900b41e06e54fff40a46c5994149ab58b3",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0088",
@@ -1479,7 +1497,8 @@
       "integrity_status": "Verified",
       "sha256": "0adf0569a5bff1f320b0c1029974d98db24ebc16376add1fb5d9426cdc01efb0",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0089",
@@ -1495,7 +1514,8 @@
       "integrity_status": "Verified",
       "sha256": "054c597e7114791924ce6aae47d796fd95c7172694d78f5b9d190eaea5efeef8",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0090",
@@ -1511,7 +1531,8 @@
       "integrity_status": "Verified",
       "sha256": "81d6c06aa64e9fb1a5f0ccb42f1d549da53dbfe4e334b6b3f963f1de12baa353",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0091",
@@ -1527,7 +1548,8 @@
       "integrity_status": "Verified",
       "sha256": "28f7580e23c480abbab8811d5f29eeec1eb0227a0cefa52f246f5592ed52e8cb",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0092",
@@ -1543,7 +1565,8 @@
       "integrity_status": "Verified",
       "sha256": "c7a87b6b339fa70cbebfb06a3062d15cb33c961b56e430d5afffdb3895e5430f",
       "classification": "Research Data Integrity Investigation",
-      "review_status": "Pending Analyst Review"
+      "review_status": "Reviewed",
+      "reviewed_at": "2027-01-02T02:01:35Z"
     },
     {
       "evidence_id": "BID-2026-9053-EV-0093",
@@ -2235,11 +2258,11 @@
     }
   ],
   "lifecycle_processing": {
-    "reviewed_count": 69,
+    "reviewed_count": 92,
     "total_evidence_count": 135,
     "last_review_batch_size": 23,
-    "last_reviewed_at": "2027-01-01T13:42:46Z",
+    "last_reviewed_at": "2027-01-02T02:01:35Z",
     "last_updated_by": "process_active_case_stage"
   },
-  "updated_at": "2027-01-01T13:42:46Z"
+  "updated_at": "2027-01-02T02:01:35Z"
 }
